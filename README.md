@@ -1,5 +1,7 @@
 # Test TAI
 
+**👉 Abrir la web: https://yosoydani.github.io/oposiciones-tai-/**
+
 Web estática para preparar la oposición TAI (Técnico Auxiliar de Informática del Estado). Sirve para hacer tests por tema o exámenes oficiales, corregidos como en el examen (acierto +1, fallo −1/3, blanco 0), con la explicación de cada respuesta y el nivel por tema.
 
 No necesita servidor ni base de datos. Es HTML, JavaScript y archivos JSON, y se publica en GitHub Pages con cada push a `main`.
