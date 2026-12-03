@@ -34,6 +34,25 @@ for (const f of bancos) {
   });
 }
 
+// Guiones de audio: data/podcast/tNN.txt -> data/podcast/index.json
+const podcast = {};
+try {
+  for (const f of readdirSync("data/podcast").filter((x) => /^t\d{2}\.txt$/.test(x)).sort()) {
+    const txt = readFileSync(join("data/podcast", f), "utf8");
+    const n = Number(f.slice(1, 3));
+    const titulo = (txt.match(/^#\s*(.+)$/m) || [, ""])[1].trim();
+    const lineas = txt.split(/\r?\n/).map((l) => l.trim()).filter((l) => /^[A-ZÁÉÍÓÚÑ]+:\s/.test(l));
+    const malas = lineas.filter((l) => !/^(LUCÍA|JAVIER):\s/.test(l));
+    if (!titulo) errores.push(`${f}: falta el título en la primera línea («# Tema NN. …»)`);
+    if (!lineas.length) errores.push(`${f}: no tiene intervenciones («LUCÍA: …» / «JAVIER: …»)`);
+    malas.forEach((l) => errores.push(`${f}: hablante desconocido en «${l.slice(0, 40)}»`));
+    if (!temas.has(n)) errores.push(`${f}: el tema ${n} no existe en temario.json`);
+    const palabras = lineas.reduce((t, l) => t + l.split(/\s+/).length - 1, 0);
+    podcast[n] = { titulo, palabras, minutos: Math.round(palabras / 150) };
+  }
+} catch (e) { if (e.code !== "ENOENT") throw e; }
+
 if (errores.length) { console.error(errores.join("\n")); process.exit(1); }
+writeFileSync("data/podcast/index.json", JSON.stringify(podcast, null, 1) + "\n");
 writeFileSync("data/manifest.json", JSON.stringify({ temario: "temario.json", bancos }, null, 2) + "\n");
 console.log(`manifest.json: ${bancos.length} bancos`);

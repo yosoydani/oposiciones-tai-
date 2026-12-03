@@ -60,6 +60,12 @@ Antes de hacer push puedes validar con `node scripts/build-manifest.mjs`. El wor
 - `scripts/temas.py` asigna a cada pregunta su tema (`"tema_auto": true`): por palabras clave y aprovechando que el cuestionario sigue el orden del temario. Acierta en la gran mayoría, pero es automático: si ves una mal asignada, corrige su `tema` y borra `tema_auto`.
 - Las preguntas oficiales aún no tienen `explicacion`: la web muestra la respuesta de la plantilla definitiva.
 
+## Temario en audio (podcast)
+
+`data/podcast/tNN.txt` es el guion hablado de cada tema: un diálogo entre LUCÍA (voz femenina) y JAVIER (voz masculina), con `@seccion` para los capítulos. Siglas y cifras se escriben como se pronuncian («ce pe u», «dos elevado a diez»). `build-manifest.mjs` valida los guiones y genera `data/podcast/index.json`.
+
+El audio no se genera en el servidor: `podcast.js` usa Piper en el navegador (bibliotecas en `vendor/`, ver `vendor/LICENCIAS.md`), codifica a MP3 y lo guarda en IndexedDB. La primera vez descarga la voz (~77 MB).
+
 ## Probar en local
 
 ```

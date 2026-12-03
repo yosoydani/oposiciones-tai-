@@ -1,0 +1,89 @@
+# Tema 10. Informática básica y arquitectura de ordenadores
+# Guion hablado para el podcast. LUCÍA = voz femenina, JAVIER = voz masculina.
+# Siglas y cifras escritas como se pronuncian, para que la voz sintética las lea bien.
+
+@seccion Presentación
+LUCÍA: Hola, bienvenido a un nuevo episodio de repaso para la oposición de Técnico Auxiliar de Informática. Soy Lucía.
+JAVIER: Y yo soy Javier. Hoy toca el tema diez: informática básica, representación de la información y arquitectura de ordenadores.
+LUCÍA: Es un tema muy agradecido, porque cae siempre en el examen y casi todo son conceptos que, una vez entendidos, no se olvidan.
+JAVIER: Vamos a ir por partes: primero qué es un sistema de información, luego cómo se representan los datos en binario, después la arquitectura del ordenador, la memoria y, al final, los componentes de la placa base. Y cerramos con un repaso rápido.
+
+@seccion 1. Dato, información y sistema de información
+LUCÍA: Empecemos por lo básico. ¿Qué diferencia hay entre dato e información?
+JAVIER: Un dato es una representación simbólica de un hecho, sin significado por sí solo. Por ejemplo, el número treinta y ocho coma cinco. La información es ese dato procesado y con contexto: el paciente tiene treinta y ocho coma cinco grados de fiebre. Y el conocimiento es la información interpretada con experiencia: hay que darle un antitérmico.
+LUCÍA: Y aquí viene una trampa típica del examen: no es lo mismo un sistema de información que un sistema informático.
+JAVIER: Exacto. Un sistema de información es el conjunto de personas, datos, procedimientos y medios que recogen, procesan, almacenan y distribuyen información en una organización. Puede existir sin ordenadores: un archivo de expedientes en papel es un sistema de información.
+LUCÍA: Y el sistema informático es solo la parte automatizada: hardware, software y las personas que lo usan y lo mantienen.
+JAVIER: Las cuatro funciones básicas de un sistema de información son entrada, almacenamiento, procesamiento y salida. Y se añade la retroalimentación, que es la salida que vuelve como entrada para corregir el sistema.
+LUCÍA: Un truco para recordarlas: piensa en una cocina. Entra la compra, se guarda en la nevera, se cocina y sale el plato. Y si el plato está soso, esa queja es la retroalimentación.
+JAVIER: Sobre tipos de sistemas, recuerda la pirámide de la organización. Abajo, en el nivel operativo, los te pe ese, que registran las transacciones del día a día, como nóminas o facturas. En el nivel táctico, los sistemas de información de gestión, que dan informes periódicos, y los sistemas de soporte a la decisión, que simulan escenarios. Y arriba, en la alta dirección, los sistemas para directivos, con indicadores resumidos.
+
+@seccion 2. Representación de la información
+LUCÍA: Segunda parte: cómo guarda el ordenador la información. Todo se reduce a señales digitales, ceros y unos, frente a las analógicas, que son continuas.
+JAVIER: La unidad mínima es el bit. Cuatro bits forman un nibble, y ocho bits, un byte u octeto. La palabra es el número de bits que la ce pe u procesa de una vez, hoy treinta y dos o sesenta y cuatro.
+LUCÍA: Y ahora una de las preguntas más repetidas: los múltiplos. Hay dos sistemas y en el test los mezclan a propósito.
+JAVIER: El sistema decimal, del Sistema Internacional, usa potencias de diez: un kilobyte son mil bytes, un megabyte un millón. Y el sistema binario, de la norma i e ce, usa potencias de dos: un kibibyte son dos elevado a diez, es decir, mil veinticuatro bytes. Un mebibyte, dos elevado a veinte.
+LUCÍA: Por eso un disco de un terabyte aparece en Windows como unos novecientos treinta y un gigas: Windows en realidad está contando gibibytes.
+JAVIER: Y ojo con bits frente a bytes. Cien megabits por segundo son doce coma cinco megabytes por segundo: divides entre ocho.
+LUCÍA: Pasemos a los sistemas de numeración. Binario, base dos; octal, base ocho; decimal, base diez; y hexadecimal, base dieciséis, que usa del cero al nueve y de la A a la F.
+JAVIER: El truco clave: para pasar de binario a hexadecimal, agrupa los bits de cuatro en cuatro desde la derecha. Para pasar a octal, de tres en tres. Y para pasar de decimal a binario, divides entre dos y lees los restos de abajo arriba.
+LUCÍA: Un ejemplo que suele caer: el cuarenta y cinco. En binario es uno cero uno uno cero uno, porque cuarenta y cinco es treinta y dos más ocho más cuatro más uno. En octal es cincuenta y cinco, y en hexadecimal, dos de.
+JAVIER: Y con ene bits puedes representar dos elevado a ene valores. Con ocho bits, doscientos cincuenta y seis valores, del cero al doscientos cincuenta y cinco.
+LUCÍA: Ahora, los números negativos. Hay cuatro métodos, pero el importante es el complemento a dos, que es el que usan los ordenadores.
+JAVIER: En complemento a dos, para obtener un negativo inviertes todos los bits y sumas uno. Con ocho bits, el rango va de menos ciento veintiocho a más ciento veintisiete. Tiene un solo cero, y por eso le cabe un número negativo más.
+LUCÍA: En cambio, signo y magnitud y complemento a uno tienen dos ceros, el más cero y el menos cero, y su rango con ocho bits es de menos ciento veintisiete a más ciento veintisiete.
+JAVIER: Fórmula general del complemento a dos: de menos dos elevado a ene menos uno, hasta dos elevado a ene menos uno, menos uno. Suena a trabalenguas, pero con ocho bits es simplemente menos ciento veintiocho a ciento veintisiete.
+LUCÍA: Para los números reales se usa la coma flotante de la norma i triple e siete cinco cuatro. En simple precisión son treinta y dos bits: uno de signo, ocho de exponente y veintitrés de mantisa, con un sesgo de ciento veintisiete.
+JAVIER: Y en doble precisión, sesenta y cuatro bits: uno de signo, once de exponente y cincuenta y dos de mantisa, con sesgo mil veintitrés. Truco: uno, ocho, veintitrés suman treinta y dos; uno, once, cincuenta y dos suman sesenta y cuatro.
+LUCÍA: Códigos de caracteres. El asqui usa siete bits y ciento veintiocho caracteres, sin eñe ni tildes. El u te efe ocho usa de uno a cuatro bytes, es compatible con asqui y es el más usado en la web. El u te efe dieciséis usa dos o cuatro bytes, y lo usan internamente Windows y Java. Y el ebsidic es el código de I be eme para grandes ordenadores.
+JAVIER: Y para terminar este bloque, la detección de errores. El bit de paridad detecta errores de un bit, pero no los corrige. El ce erre ce detecta errores en ráfagas y se usa en redes y discos. Y el código Hamming detecta y además corrige errores de un bit; por eso se usa en las memorias con corrección de errores.
+
+@seccion 3. Arquitectura de ordenadores
+LUCÍA: Entramos en la arquitectura. La gran pregunta: Von Neumann frente a Harvard.
+JAVIER: En la arquitectura Von Neumann, programa y datos están en la misma memoria. Es sencilla y flexible, pero tiene un problema famoso: el cuello de botella de Von Neumann, porque solo hay un camino entre la ce pe u y la memoria.
+LUCÍA: En la arquitectura Harvard, instrucciones y datos tienen memorias y buses separados, así que puede leer ambos a la vez. Se usa en microcontroladores y procesadores de señal.
+JAVIER: Y los procesadores actuales son un híbrido, la Harvard modificada: memoria principal común, pero la caché de primer nivel separada en instrucciones y datos.
+LUCÍA: Dentro de la ce pe u hay dos piezas: la unidad de control, que busca las instrucciones, las decodifica y coordina todo; y la unidad aritmético lógica, que hace las cuentas y las operaciones lógicas.
+JAVIER: Y los registros, que son el examen puro. El contador de programa guarda la dirección de la siguiente instrucción. El registro de instrucción guarda la que se está ejecutando. El registro de dirección de memoria guarda la dirección que se va a leer o escribir. Y el registro de datos de memoria guarda el dato leído o por escribir.
+LUCÍA: Truco: el contador de programa mira al futuro, la siguiente; el registro de instrucción vive en el presente, la actual.
+JAVIER: El ciclo de instrucción tiene tres fases: búsqueda, decodificación y ejecución. Y al acabar, la ce pe u comprueba si hay interrupciones pendientes.
+LUCÍA: Sobre los juegos de instrucciones: cisc frente a risc. Cisc tiene muchas instrucciones complejas y de longitud variable; es la familia equis ochenta y seis de Intel y A eme de. Risc tiene pocas instrucciones, simples y de longitud fija, y solo las de carga y almacenamiento acceden a memoria. Ejemplos de risc: arm y risc cinco.
+JAVIER: Y la taxonomía de Flynn, que clasifica por flujos de instrucciones y de datos. Uno y uno, el procesador clásico. Una instrucción sobre muchos datos, la tarjeta gráfica y las instrucciones vectoriales. Varias instrucciones sobre un dato, un caso raro. Y varias instrucciones sobre varios datos, los multinúcleo y los clústeres.
+LUCÍA: Si te preguntan qué es una tarjeta gráfica según Flynn, la respuesta es una instrucción, múltiples datos.
+
+@seccion 4. La memoria
+LUCÍA: Cuarto bloque, la memoria. La jerarquía va de lo más rápido y caro a lo más lento y barato: registros, caché, memoria principal, almacenamiento secundario como discos y es ese de, y almacenamiento terciario como las cintas.
+JAVIER: Y funciona gracias al principio de localidad: temporal, lo que has usado hace poco lo volverás a usar; y espacial, usarás lo que está al lado.
+LUCÍA: Dos tipos de memoria ram que siempre preguntan. La ese ram, estática, guarda cada bit en biestables, es muy rápida, cara y no necesita refresco: se usa en la caché.
+JAVIER: Y la de ram, dinámica, guarda cada bit en un condensador que se descarga, así que necesita refresco periódico. Es más lenta y barata, y es la memoria principal. Las de de erre, de la uno a la cinco, transfieren en los dos flancos del reloj y no son compatibles entre sí.
+LUCÍA: Y las memorias no volátiles, de la más antigua a la moderna. La rom de máscara se graba en fábrica. La prom se programa una sola vez. La e prom se borra con luz ultravioleta, entera. La e e prom se borra eléctricamente, byte a byte. Y la flash se borra eléctricamente, por bloques.
+JAVIER: Truco: ultravioleta, e prom; byte a byte, e e prom; por bloques, flash.
+LUCÍA: Sobre la caché: la de primer nivel va por núcleo y separada en instrucciones y datos; la de segundo nivel, por núcleo; y la de tercer nivel la comparten todos los núcleos.
+JAVIER: Y las políticas de escritura. Escritura inmediata, o write through, escribe a la vez en caché y en memoria principal. Escritura diferida, o write back, solo en la caché, y lleva el dato a la memoria cuando se sustituye el bloque. Para elegir qué bloque se expulsa, la política más conocida es la del menos usado recientemente.
+
+@seccion 5. Componentes internos
+LUCÍA: Último bloque: los componentes del equipo. La placa base tiene varios formatos: el estándar de sobremesa es el A te equis; el micro A te equis, para equipos de oficina; y el mini I te equis, para equipos compactos.
+JAVIER: El chipset coordina la comunicación. Clásicamente había un puente norte para lo rápido, ce pe u, memoria y gráfica, y un puente sur para lo lento. Hoy el controlador de memoria va dentro de la ce pe u y queda un único chip.
+LUCÍA: Los buses. El bus de datos es bidireccional. El bus de direcciones es unidireccional, porque las direcciones solo salen de la ce pe u. Y el bus de control lleva órdenes y estados.
+JAVIER: Con ene líneas de dirección puedes direccionar dos elevado a ene posiciones. Con treinta y dos líneas, cuatro gibibytes. Esa es la famosa limitación de los sistemas de treinta y dos bits.
+LUCÍA: Las ranuras de expansión actuales son pe ce i express, un bus serie que se agrupa en carriles, de uno a dieciséis, y cada versión duplica la velocidad de la anterior.
+JAVIER: Para el almacenamiento: sata tres llega a seis gigabits por segundo. Ene ve eme e es el protocolo de los es ese de rápidos, sobre pe ce i express. Y cuidado con esto: eme punto dos no es un protocolo, es un formato. Un disco eme punto dos puede ser sata o ene ve eme e.
+LUCÍA: Y el firmware. La bios, al encender, hace el post, la autoprueba del hardware, y carga el sistema operativo. La configuración se guarda en una memoria cemos alimentada por una pila de botón.
+JAVIER: Y la u e efe i sustituye a la bios. Admite la tabla de particiones ge pe te, para discos de más de dos tebibytes, y el arranque seguro. La bios usa eme be erre, que se queda en dos tebibytes y cuatro particiones primarias.
+
+@seccion Repaso final
+LUCÍA: Vamos con el repaso de lo más preguntado. Te lo digo rápido y tú intenta anticiparte.
+JAVIER: Un kibibyte: mil veinticuatro bytes. Un kilobyte: mil.
+LUCÍA: Complemento a dos con ocho bits: de menos ciento veintiocho a ciento veintisiete, con un solo cero.
+JAVIER: Coma flotante simple: uno, ocho, veintitrés, sesgo ciento veintisiete. Doble: uno, once, cincuenta y dos, sesgo mil veintitrés.
+LUCÍA: Paridad detecta; Hamming detecta y corrige un bit.
+JAVIER: Von Neumann, memoria única y cuello de botella. Harvard, memorias separadas.
+LUCÍA: Contador de programa, la siguiente instrucción. Registro de instrucción, la actual.
+JAVIER: Tarjeta gráfica, una instrucción y múltiples datos.
+LUCÍA: Ese ram, caché y sin refresco. De ram, memoria principal y con refresco.
+JAVIER: E prom, ultravioleta. E e prom, byte a byte. Flash, por bloques.
+LUCÍA: Bus de direcciones, unidireccional. Treinta y dos líneas, cuatro gibibytes.
+JAVIER: Eme punto dos es un formato; ene ve eme e, el protocolo.
+LUCÍA: Y bios con eme be erre frente a u e efe i con ge pe te.
+JAVIER: Pues hasta aquí el tema diez. Ahora te toca hacer el test del tema en la web para fijarlo.
+LUCÍA: ¡Mucho ánimo con el estudio, y hasta el próximo episodio!
