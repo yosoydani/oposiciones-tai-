@@ -431,7 +431,7 @@
   },
   {
    "id": "p31",
-   "tema": 15,
+   "tema": 16,
    "enunciado": "De acuerdo con Métrica v3, en el Modelo Entidad/Relación Extendido, ¿cuál es el término que representa la participación en la relación de cada una de las entidades afectadas?",
    "opciones": [
     "Atributo.",
@@ -445,7 +445,7 @@
   },
   {
    "id": "p32",
-   "tema": 15,
+   "tema": 16,
    "enunciado": "Señale la respuesta correcta sobre la normalización de bases de datos en Métrica v3:",
    "opciones": [
     "Un atributo tiene dependencia funcional completa de otro si, y sólo si, depende de él a través de otro atributo.",
@@ -459,7 +459,7 @@
   },
   {
    "id": "p33",
-   "tema": 15,
+   "tema": 16,
    "enunciado": "Señale, de entre las siguientes opciones, el mecanismo en el Modelo Entidad/Relación Extendido que recoge Métrica v3 consistente en relacionar dos tipos de entidades que normalmente son de dominios independientes, pero coyunturalmente se asocian:",
    "opciones": [
     "Asociación.",
@@ -473,7 +473,7 @@
   },
   {
    "id": "p34",
-   "tema": 16,
+   "tema": 17,
    "enunciado": "Para las variables a=1, b=2, c=3, d=1 ¿cuál es la operación lógica que da un resultado true?",
    "opciones": [
     "((a>b) or (a<c)) and ((a==c) or (a>=b))",
@@ -486,7 +486,7 @@
   },
   {
    "id": "p35",
-   "tema": 16,
+   "tema": 17,
    "enunciado": "Señale la respuesta correcta en relación con las funciones y los procedimientos:",
    "opciones": [
     "Una llamada a un procedimiento puede aparecer como operando de una expresión.",
@@ -500,7 +500,7 @@
   },
   {
    "id": "p36",
-   "tema": 16,
+   "tema": 17,
    "enunciado": "Suponga el siguiente programa escrito en un lenguaje de programación estándar: integer x=0; while x<100 do (x=x+1; print x; x=x-1;)",
    "opciones": [
     "Este programa imprime los números enteros del 1 al 100.",
@@ -514,7 +514,7 @@
   },
   {
    "id": "p37",
-   "tema": 17,
+   "tema": 18,
    "enunciado": "Referente a los comandos DML del lenguaje SQL, señale la respuesta correcta:",
    "opciones": [
     "DML es acrónimo de Data Manager Language.",
@@ -528,7 +528,7 @@
   },
   {
    "id": "p38",
-   "tema": 17,
+   "tema": 18,
    "enunciado": "Referente al comando DROP de SQL, es correcto decir:",
    "opciones": [
     "Es un comando DCL.",
@@ -542,7 +542,7 @@
   },
   {
    "id": "p39",
-   "tema": 17,
+   "tema": 18,
    "enunciado": "Señale la respuesta INCORRECTA referente a los disparadores o triggers de una base de datos:",
    "opciones": [
     "Son procedimientos que se ejecutan o activan cada vez que ocurre un evento determinado sobre una tabla determinada.",
@@ -556,7 +556,7 @@
   },
   {
    "id": "p40",
-   "tema": 18,
+   "tema": 19,
    "enunciado": "En diseño y programación orientada a objetos, una relación de generalización entre clases:",
    "opciones": [
     "Implica que la subclase hereda las propiedades, el comportamiento y las relaciones de la superclase, a la vez que puede añadir sus propias propiedades, relaciones y comportamiento.",
@@ -570,7 +570,7 @@
   },
   {
    "id": "p41",
-   "tema": 18,
+   "tema": 19,
    "enunciado": "Señale la respuesta INCORRECTA respecto al Lenguaje de Modelado Unificado (UML):",
    "opciones": [
     "Es un lenguaje basado en diagramas para la especificación, visualización, construcción y documentación de cualquier sistema software.",
@@ -584,7 +584,7 @@
   },
   {
    "id": "p42",
-   "tema": 18,
+   "tema": 19,
    "enunciado": "Señale la respuesta INCORRECTA. El patrón de diseño “Composite”:",
    "opciones": [
     "Es un patrón de diseño estructural que permite componer objetos en estructuras de árbol.",
@@ -598,7 +598,7 @@
   },
   {
    "id": "p43",
-   "tema": 19,
+   "tema": 20,
    "enunciado": "¿Qué es .NET MAUI?",
    "opciones": [
     ".NET MAUI es un marco multiplataforma para crear aplicaciones móviles y de escritorio nativas con C# y XAML.",
@@ -612,7 +612,7 @@
   },
   {
    "id": "p44",
-   "tema": 19,
+   "tema": 20,
    "enunciado": "En el ámbito de ASP.NET Core, señale la respuesta correcta respecto a Razor:",
    "opciones": [
     "Razor es la sintaxis de plantillas utilizada en ASP.NET Core para crear vistas dinámicas en aplicaciones web.",
@@ -626,7 +626,7 @@
   },
   {
    "id": "p45",
-   "tema": 19,
+   "tema": 20,
    "enunciado": "La persistencia en Jakarta EE se gestiona principalmente a través de la especificación Jakarta Persistence API (JPA). Indique la respuesta correcta:",
    "opciones": [
     "Una de sus ventajas es que no necesita utilizar un proveedor de JPA.",
@@ -640,7 +640,7 @@
   },
   {
    "id": "p46",
-   "tema": 20,
+   "tema": 21,
    "enunciado": "¿Cuál es una característica de los sistemas distribuidos?",
    "opciones": [
     "Falta de transparencia: un nodo no puede acceder a otros nodos del sistema y comunicarse con ellos.",
@@ -653,7 +653,7 @@
   },
   {
    "id": "p47",
-   "tema": 20,
+   "tema": 21,
    "enunciado": "Señale la opción correcta sobre la arquitectura de servicios web REST:",
    "opciones": [
     "En la arquitectura REST, el servicio no almacena información sobre el estado del cliente entre peticiones.",
@@ -667,7 +667,7 @@
   },
   {
    "id": "p48",
-   "tema": 21,
+   "tema": 22,
    "enunciado": "¿Cuál de las siguientes es una diferencia entre HTML y XHTML?",
    "opciones": [
     "HTML exige que las etiquetas se escriban en minúscula, mientras que XHTML no.",
@@ -681,7 +681,7 @@
   },
   {
    "id": "p49",
-   "tema": 21,
+   "tema": 22,
    "enunciado": "¿Qué evento de HTML utilizaría para producir un efecto al situar el puntero del ratón sobre un elemento?",
    "opciones": [
     "onclick.",
@@ -695,7 +695,7 @@
   },
   {
    "id": "p50",
-   "tema": 22,
+   "tema": 23,
    "enunciado": "Con respecto a las solicitudes de información accesible y quejas, el Real Decreto 1112/2018, de 7 de septiembre, sobre accesibilidad de los sitios web y aplicaciones para dispositivos móviles del sector público establece que:",
    "opciones": [
     "Recibidas las solicitudes de información accesible y quejas, la entidad obligada deberá responder a la persona interesada en el plazo de veinte días naturales.",
@@ -709,7 +709,7 @@
   },
   {
    "id": "p51",
-   "tema": 22,
+   "tema": 23,
    "enunciado": "En relación a los principios del Diseño Universal, señale cuál es uno de ellos:",
    "opciones": [
     "Seguridad.",
@@ -724,7 +724,7 @@
   },
   {
    "id": "p52",
-   "tema": 22,
+   "tema": 23,
    "enunciado": "Señale la respuesta correcta referente al término ATAG:",
    "opciones": [
     "Son Pautas de Accesibilidad que explican cómo hacer que el contenido web sea más accesible para las personas con discapacidades.",
@@ -738,7 +738,7 @@
   },
   {
    "id": "p53",
-   "tema": 23,
+   "tema": 24,
    "enunciado": "¿Cuál de las siguientes opciones se utilizan para el control de versiones?",
    "opciones": [
     "Mercurial, CVS y Selenium.",
@@ -752,7 +752,7 @@
   },
   {
    "id": "p54",
-   "tema": 23,
+   "tema": 24,
    "enunciado": "Según establece Métrica V3, en la construcción de un sistema de información, las pruebas que permiten verificar que los componentes o subsistemas interactúan correctamente a través de sus interfaces, tanto internas como externas, cubren la funcionalidad establecida y se ajustan a los requisitos especificados en las verificaciones correspondientes son:",
    "opciones": [
     "Pruebas unitarias.",
@@ -794,7 +794,7 @@
   },
   {
    "id": "p57",
-   "tema": 33,
+   "tema": 34,
    "enunciado": "¿Cuánta carga útil puede almacenar un jumboframe?",
    "opciones": [
     "7.000 bytes.",
@@ -807,7 +807,7 @@
   },
   {
    "id": "p58",
-   "tema": 30,
+   "tema": 31,
    "enunciado": "¿Qué protocolo hay que utilizar para obtener una dirección física a partir de una dirección lógica?",
    "opciones": [
     "RARP.",
@@ -820,7 +820,7 @@
   },
   {
    "id": "p59",
-   "tema": 33,
+   "tema": 34,
    "enunciado": "¿Qué topología de red consiste en conectar todos los nodos directamente a un nodo central?",
    "opciones": [
     "Estrella.",
@@ -833,7 +833,7 @@
   },
   {
    "id": "p60",
-   "tema": 25,
+   "tema": 26,
    "enunciado": "La regla 3-2-1 de las copias de seguridad consiste en:",
    "opciones": [
     "Conservar 3 copias de los datos, en 2 medios diferentes con 1 copia almacenada en un lugar externo a la organización.",
@@ -847,7 +847,7 @@
   },
   {
    "id": "p61",
-   "tema": 25,
+   "tema": 26,
    "enunciado": "Señale la respuesta correcta referente a los sistemas de almacenamiento SAN y NAS:",
    "opciones": [
     "SAN es más económico y fácil de configurar.",
@@ -861,7 +861,7 @@
   },
   {
    "id": "p62",
-   "tema": 25,
+   "tema": 26,
    "enunciado": "Señale la respuesta correcta:",
    "opciones": [
     "Los backups utilizan poca capacidad de almacenamiento.",
@@ -875,7 +875,7 @@
   },
   {
    "id": "p63",
-   "tema": 26,
+   "tema": 27,
    "enunciado": "¿Cuál es una ventaja del uso del protocolo IMAP en lugar de POP3?",
    "opciones": [
     "Permite visualizar los correos directamente en el servidor sin descargarlos.",
@@ -889,7 +889,7 @@
   },
   {
    "id": "p64",
-   "tema": 26,
+   "tema": 27,
    "enunciado": "Señale cuáles de las siguientes son tecnologías relacionadas con la contenerización y la gestión de contenedores:",
    "opciones": [
     "Docker, Containerd y Podman.",
@@ -903,7 +903,7 @@
   },
   {
    "id": "p65",
-   "tema": 27,
+   "tema": 28,
    "enunciado": "Indique la respuesta INCORRECTA respecto a PoE (Power over Ethernet):",
    "opciones": [
     "Power over Ethernet (PoE) es una tecnología que permite que los conmutadores de red transmitan energía y datos a través de un cable Ethernet simultáneamente.",
@@ -916,7 +916,7 @@
   },
   {
    "id": "p66",
-   "tema": 29,
+   "tema": 30,
    "enunciado": "La norma IEEE 802.11 se refiere a:",
    "opciones": [
     "Redes inalámbricas.",
@@ -957,7 +957,7 @@
   },
   {
    "id": "p69",
-   "tema": 32,
+   "tema": 33,
    "enunciado": "Indique la respuesta correcta sobre tipos de ataque a un sistema de información:",
    "opciones": [
     "El sniffing es la generación de tráfico utilizando un origen falseado.",
@@ -971,7 +971,7 @@
   },
   {
    "id": "p70",
-   "tema": 33,
+   "tema": 34,
    "enunciado": "¿Cuál de las siguientes categorías de cable Ethernet tiene 10.000 Mbps como tope de velocidad de transferencia?",
    "opciones": [
     "Categoría 6A.",
@@ -986,7 +986,7 @@
   },
   {
    "id": "p71",
-   "tema": 29,
+   "tema": 30,
    "enunciado": "Señale cuál de las siguientes tecnologías NO es una tecnología LPWAN:",
    "opciones": [
     "LoRaWAN.",
@@ -1000,7 +1000,7 @@
   },
   {
    "id": "p72",
-   "tema": 30,
+   "tema": 31,
    "enunciado": "¿Cuál de las siguientes respuestas es correcta respecto al modelo OSI de ISO?",
    "opciones": [
     "Las capas o niveles del modelo OSI son: Física, de red, de transporte, de sesión, de presentación y de aplicación.",
@@ -1014,7 +1014,7 @@
   },
   {
    "id": "p73",
-   "tema": 30,
+   "tema": 31,
    "enunciado": "¿Cuál es la respuesta correcta con respecto modelo TCP/IP?",
    "opciones": [
     "La arquitectura TCP/IP tiene cinco capas o niveles: Acceso a red, Internet, Transporte, Sesión y Aplicación.",
@@ -1028,7 +1028,7 @@
   },
   {
    "id": "p74",
-   "tema": 30,
+   "tema": 31,
    "enunciado": "Relativa al direccionamiento IPv4, indique la respuesta INCORRECTA:",
    "opciones": [
     "La dirección 172.16.52.63 es una dirección de clase B.",
@@ -1042,7 +1042,7 @@
   },
   {
    "id": "p75",
-   "tema": 31,
+   "tema": 32,
    "enunciado": "¿Qué código de respuesta HTTP se devuelve si el usuario que hace la petición NO tiene autorización para obtener la información?",
    "opciones": [
     "401",
@@ -1056,7 +1056,7 @@
   },
   {
    "id": "p76",
-   "tema": 31,
+   "tema": 32,
    "enunciado": "Indique la respuesta correcta sobre el IETF (Internet Engineering Task Force):",
    "opciones": [
     "Es un organismo creador de estándares en Internet.",
@@ -1070,7 +1070,7 @@
   },
   {
    "id": "p77",
-   "tema": 31,
+   "tema": 32,
    "enunciado": "Sobre tipos de transferencia de archivos en el servicio FTP (File Transfer Protocol), es CORRECTO decir que:",
    "opciones": [
     "El tipo ASCII es adecuado para transferir archivos de texto plano.",
@@ -1084,7 +1084,7 @@
   },
   {
    "id": "p78",
-   "tema": 32,
+   "tema": 33,
    "enunciado": "¿Cuál de los siguientes ataques consiste en suplantar a una entidad legítima por medio de llamadas telefónicas?",
    "opciones": [
     "Pharming.",
@@ -1098,7 +1098,7 @@
   },
   {
    "id": "p79",
-   "tema": 32,
+   "tema": 33,
    "enunciado": "La creación de un señuelo atractivo para potenciales atacantes con el objetivo de aprender sus ataques y poder prevenirlos o defenderlos en el futuro se hace mediante un:",
    "opciones": [
     "IPS.",
@@ -1112,7 +1112,7 @@
   },
   {
    "id": "p80",
-   "tema": 32,
+   "tema": 33,
    "enunciado": "La herramienta del CCN que proporciona visibilidad y control sobre la red es:",
    "opciones": [
     "CARMEN.",
@@ -1156,7 +1156,7 @@
   },
   {
    "id": "pr03",
-   "tema": 33,
+   "tema": 34,
    "enunciado": "El protocolo de IEEE para Rapid Spanning Tree Protocol es:",
    "opciones": [
     "802.1w.",
@@ -1171,7 +1171,7 @@
   },
   {
    "id": "pr04",
-   "tema": 21,
+   "tema": 22,
    "enunciado": "En CSS3, ¿cuál de las siguientes unidades de medida NO es relativa?",
    "opciones": [
     "Q",

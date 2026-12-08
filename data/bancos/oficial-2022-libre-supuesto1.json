@@ -15,7 +15,7 @@
  "preguntas": [
   {
    "id": "s101",
-   "tema": 18,
+   "tema": 19,
    "enunciado": "En el diagrama de clases la relación existente entre “Solicitud Representación” y “Trámite”, ¿qué multiplicidades serían compatibles con los requisitos planteados en el enunciado?",
    "opciones": [
     "‘1’ en el recuadro “SR>T” y ‘1’ en el recuadro “T>SR”.",
@@ -30,7 +30,7 @@
   },
   {
    "id": "s102",
-   "tema": 19,
+   "tema": 20,
    "enunciado": "En Java SE 17, ¿con qué visibilidad se deben generar los atributos de la clase Data Access Object Solicitudes si se quiere tener acceso directamente desde cualquier otro objeto, sin mediación de métodos?",
    "opciones": [
     "Se usará el modificador \"public\".",
@@ -45,7 +45,7 @@
   },
   {
    "id": "s103",
-   "tema": 19,
+   "tema": 20,
    "enunciado": "En Java SE 17, ¿cuál de los siguientes tipos de colección no admite duplicados?",
    "opciones": [
     "List",
@@ -60,7 +60,7 @@
   },
   {
    "id": "s104",
-   "tema": 17,
+   "tema": 18,
    "enunciado": "Para crear una tabla llamada Usuario, ¿qué sentencia SQL debemos ejecutar?",
    "opciones": [
     "ALTER TABLE Usuario (idUsuario bigint PRIMARY KEY, nombre varchar(255));",
@@ -75,7 +75,7 @@
   },
   {
    "id": "s105",
-   "tema": 17,
+   "tema": 18,
    "enunciado": "Si fuese el motor de Base de Datos ORACLE, indique cuál de los siguientes es un lenguaje de procedimiento cuya sintaxis permite insertar sentencias SQL y se almacena compilado dentro de la base de datos:",
    "opciones": [
     "TRANSACT SQL",
@@ -90,7 +90,7 @@
   },
   {
    "id": "s106",
-   "tema": 18,
+   "tema": 19,
    "enunciado": "Se ha heredado una librería compilada que realiza la conexión a un importante servicio de comprobación de Cl@ve PIN, ¿qué patrón de diseño permite reutilizar este objeto?",
    "opciones": [
     "Adaptador (Adapter)",
@@ -105,7 +105,7 @@
   },
   {
    "id": "s107",
-   "tema": 18,
+   "tema": 19,
    "enunciado": "La última versión del estándar de UML es:",
    "opciones": [
     "2.5",
@@ -120,7 +120,7 @@
   },
   {
    "id": "s108",
-   "tema": 18,
+   "tema": 19,
    "enunciado": "En UML un diagrama de componentes:",
    "opciones": [
     "Describe la estructura del sistema mostrando las clases del sistema, sus atributos y relaciones entre ellas.",
@@ -134,7 +134,7 @@
   },
   {
    "id": "s109",
-   "tema": 19,
+   "tema": 20,
    "enunciado": "¿Qué framework se puede usar para aplicaciones de escritorio nativas .NET?",
    "opciones": [
     ".NET MAUI",
@@ -149,7 +149,7 @@
   },
   {
    "id": "s110",
-   "tema": 22,
+   "tema": 23,
    "enunciado": "¿Cuál es la normativa que define los requisitos de accesibilidad de los sitios web y aplicaciones móviles de los organismos del sector público?",
    "opciones": [
     "Orden Ministerial 1112/2018, de 7 de septiembre.",
@@ -164,7 +164,7 @@
   },
   {
    "id": "s111",
-   "tema": 19,
+   "tema": 20,
    "enunciado": "En nuestra aplicación Java, ¿qué paquetes usaríamos para establecer la conexión a la base de datos de NOTIFICACION?",
    "opciones": [
     "java.database",
@@ -179,7 +179,7 @@
   },
   {
    "id": "s112",
-   "tema": 19,
+   "tema": 20,
    "enunciado": "Se quiere desarrollar un microservicio para que el personal funcionario pueda consultar el estado de una notificación enviada. ¿Qué especificación de la comunidad, alineada con Jakarta EE Core Profile, es la indicada para desarrollarlo?",
    "opciones": [
     "Jakarta Authentication",
@@ -194,7 +194,7 @@
   },
   {
    "id": "s113",
-   "tema": 23,
+   "tema": 24,
    "enunciado": "En el equipo de desarrollo se ha decidido usar Selenium WebDriver para:",
    "opciones": [
     "Mejorar la accesibilidad de las páginas web facilitando audios a partir del texto.",
@@ -208,7 +208,7 @@
   },
   {
    "id": "s114",
-   "tema": 23,
+   "tema": 24,
    "enunciado": "¿Cuál es una herramienta de análisis de seguridad y calidad de código?",
    "opciones": [
     "SonarQube",
@@ -254,7 +254,7 @@
   },
   {
    "id": "s117",
-   "tema": 21,
+   "tema": 22,
    "enunciado": "¿Cuál de los siguientes lenguajes de estilos emplearía si le piden modificar el color de un botón en el frontal web?",
    "opciones": [
     "XML",
@@ -269,7 +269,7 @@
   },
   {
    "id": "s118",
-   "tema": 22,
+   "tema": 23,
    "enunciado": "¿Cómo se conoce el conjunto de pautas, componentes y herramientas que respaldan las mejores prácticas de diseño de la interfaz de usuario, perteneciente a Google?",
    "opciones": [
     "WCAG 2.1",
@@ -284,7 +284,7 @@
   },
   {
    "id": "s119",
-   "tema": 22,
+   "tema": 23,
    "enunciado": "¿A qué corresponde el ataque conocido por el acrónimo CSRF, que permite al atacante forzar al usuario a ejecutar acciones no deseadas en la aplicación web en la que está actualmente autenticado?",
    "opciones": [
     "Cross Site Request Forgery",
@@ -299,7 +299,7 @@
   },
   {
    "id": "s120",
-   "tema": 23,
+   "tema": 24,
    "enunciado": "Señale el software que permite automatizar la construcción y despliegue de un proyecto utilizando el concepto de pipelines:",
    "opciones": [
     "Jenkins",
@@ -331,7 +331,7 @@
   },
   {
    "id": "s1r02",
-   "tema": 21,
+   "tema": 22,
    "enunciado": "¿Qué característica o atributo de seguridad de las cookies, permite que el navegador solo envíe la cookie al servidor si ésta se originó en el mismo sitio web al que estamos intentando contactar?",
    "opciones": [
     "Domain",
@@ -347,7 +347,7 @@
   },
   {
    "id": "s1r03",
-   "tema": 16,
+   "tema": 17,
    "enunciado": "En PHP, señale qué variable de entorno se puede usar para almacenar datos del inicio de sesión de un usuario:",
    "opciones": [
     "$_SESSION",
@@ -363,7 +363,7 @@
   },
   {
    "id": "s1r04",
-   "tema": 21,
+   "tema": 22,
    "enunciado": "¿Qué conjunto de herramientas de presentación y comportamiento ofrece componentes para trabajar en la parte dinámica del frontal web HTML?",
    "opciones": [
     "NumPy",
@@ -379,7 +379,7 @@
   },
   {
    "id": "s1r05",
-   "tema": 16,
+   "tema": 17,
    "enunciado": "¿Qué método estático usaría para convertir una cadena JSON en un valor u objeto javascript?:",
    "opciones": [
     "JSON.parse()",

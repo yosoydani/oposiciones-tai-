@@ -15,7 +15,7 @@
  "preguntas": [
   {
    "id": "s101",
-   "tema": 18,
+   "tema": 19,
    "enunciado": "En el diagrama de clases la relación existente entre “Solicitud Representación” y “Trámite”, ¿qué multiplicidades serían compatibles con los requisitos planteados en el enunciado?",
    "opciones": [
     "‘1’ en el recuadro “SR>T” y ‘1’ en el recuadro “T>SR”.",
@@ -45,7 +45,7 @@
   },
   {
    "id": "s103",
-   "tema": 19,
+   "tema": 20,
    "enunciado": "En Java SE 17, ¿cuál de los siguientes tipos de colección no admite duplicados?",
    "opciones": [
     "List",
@@ -60,7 +60,7 @@
   },
   {
    "id": "s104",
-   "tema": 17,
+   "tema": 18,
    "enunciado": "Si fuese el motor de Base de Datos ORACLE, indique cuál de los siguientes es un lenguaje de procedimiento cuya sintaxis permite insertar sentencias SQL y se almacena compilado dentro de la base de datos:",
    "opciones": [
     "TRANSACT SQL",
@@ -75,7 +75,7 @@
   },
   {
    "id": "s105",
-   "tema": 18,
+   "tema": 19,
    "enunciado": "Si se solicitara un diagrama “centrándose en un objeto de la clase Notificación, analizando sus estados, transiciones entre estados y los eventos que los provocan”, ¿qué tipo de diagrama UML debería elaborar según METRICA v3?",
    "opciones": [
     "Diagrama de clases.",
@@ -90,7 +90,7 @@
   },
   {
    "id": "s106",
-   "tema": 18,
+   "tema": 19,
    "enunciado": "Indique cuál es la última versión del estándar de UML:",
    "opciones": [
     "2.5",
@@ -105,7 +105,7 @@
   },
   {
    "id": "s107",
-   "tema": 19,
+   "tema": 20,
    "enunciado": "¿A qué definición, de entre las siguientes, se ajusta el término \"Jakarta EE\"?",
    "opciones": [
     "Un conjunto de especificaciones para el desarrollo de software tiempo real en sistemas embebidos.",
@@ -120,7 +120,7 @@
   },
   {
    "id": "s108",
-   "tema": 19,
+   "tema": 20,
    "enunciado": "Seleccione la opción correcta aplicable a .NET:",
    "opciones": [
     "No se puede ejecutar en entornos Linux.",
@@ -135,7 +135,7 @@
   },
   {
    "id": "s109",
-   "tema": 23,
+   "tema": 24,
    "enunciado": "¿Cuál es una herramienta de análisis de seguridad y calidad de código?",
    "opciones": [
     "SonarQube",
@@ -150,7 +150,7 @@
   },
   {
    "id": "s110",
-   "tema": 20,
+   "tema": 21,
    "enunciado": "Para conectar con los servicios de validación de Cl@ve PIN nos ofrecen una interfaz SOAP, ¿qué tipo de mensajes estaríamos intercambiando con el sistema Cl@ve PIN?",
    "opciones": [
     "Mensajes JSON",
@@ -164,7 +164,7 @@
   },
   {
    "id": "s111",
-   "tema": 22,
+   "tema": 23,
    "enunciado": "¿Qué característica o atributo de seguridad de las cookies, permite que JavaScript NO tenga acceso a la cookie?",
    "opciones": [
     "Domain",
@@ -178,7 +178,7 @@
   },
   {
    "id": "s112",
-   "tema": 23,
+   "tema": 24,
    "enunciado": "Dos programadores están trabajando en funcionalidades y ramas distintas. ¿Qué operación del sistema de control de versiones Git permitirá mezclar ambas funcionalidades?",
    "opciones": [
     "git reset",
@@ -193,7 +193,7 @@
   },
   {
    "id": "s1r01",
-   "tema": 22,
+   "tema": 23,
    "enunciado": "¿Cuál es la normativa que define los requisitos de accesibilidad de los sitios web y aplicaciones móviles de los organismos del sector público?",
    "opciones": [
     "Orden Ministerial 1112/2018, de 7 de septiembre.",
@@ -209,7 +209,7 @@
   },
   {
    "id": "s1r02",
-   "tema": 21,
+   "tema": 22,
    "enunciado": "En PHP, señale que variable de entorno se puede usar para almacenar datos del inicio de sesión de un usuario:",
    "opciones": [
     "$_SESSION",
@@ -224,7 +224,7 @@
   },
   {
    "id": "s1r03",
-   "tema": 23,
+   "tema": 24,
    "enunciado": "¿Qué tienen en común las siguientes tecnologías y/o programas: GIT, SVN, Mercurial, CVS?",
    "opciones": [
     "Todos son sistemas de gestión de publicación web (Gestores de contenidos).",

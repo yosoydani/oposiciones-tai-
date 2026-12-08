@@ -238,7 +238,7 @@
   },
   {
    "id": "p17",
-   "tema": 15,
+   "tema": 16,
    "enunciado": "Entre las restricciones aplicables al modelo relacional de datos, \"la integridad de la entidad\" hace referencia a que:",
    "opciones": [
     "El conjunto de valores que pueden asociarse a esa entidad está acotado.",
@@ -252,7 +252,7 @@
   },
   {
    "id": "p18",
-   "tema": 15,
+   "tema": 16,
    "enunciado": "Según Métrica v3, en un diagrama de flujo de datos, ¿qué componente representa una funcionalidad que tiene que llevar a cabo el sistema para transformar o manipular datos?",
    "opciones": [
     "Entidad externa.",
@@ -266,7 +266,7 @@
   },
   {
    "id": "p19",
-   "tema": 15,
+   "tema": 16,
    "enunciado": "En diseño de bases de datos, al conjunto de valores que puede tomar un atributo se le denomina:",
    "opciones": [
     "Entidad",
@@ -280,7 +280,7 @@
   },
   {
    "id": "p20",
-   "tema": 15,
+   "tema": 16,
    "enunciado": "¿Cuál es uno de los motivos para aplicar la desnormalización en una base de datos?",
    "opciones": [
     "Mejorar el rendimiento.",
@@ -307,7 +307,7 @@
   },
   {
    "id": "p22",
-   "tema": 16,
+   "tema": 17,
    "enunciado": "En el lenguaje C++, si hablamos de un bucle con estructura do…while:",
    "opciones": [
     "Sólo se ejecuta si la condición del bucle es verdadera.",
@@ -321,7 +321,7 @@
   },
   {
    "id": "p23",
-   "tema": 17,
+   "tema": 18,
    "enunciado": "En SQL, ¿cuál es la sentencia correcta para actualizar la columna 'City' de la tabla 'Customers' con el valor 'PARIS'?",
    "opciones": [
     "UPDATE_TABLE SET TABLE='Customers' AND City='PARIS'",
@@ -335,7 +335,7 @@
   },
   {
    "id": "p24",
-   "tema": 17,
+   "tema": 18,
    "enunciado": "En relación al lenguaje SQL, ¿cuál de las siguientes afirmaciones es verdadera?",
    "opciones": [
     "CREATE es una sentencia de Lenguaje de Manipulación de Datos (DML).",
@@ -349,7 +349,7 @@
   },
   {
    "id": "p25",
-   "tema": 17,
+   "tema": 18,
    "enunciado": "Indique cuáles de las siguientes etiquetas NO fueron introducidas como novedad en HTML5.",
    "opciones": [
     "<footer> y <details>",
@@ -364,7 +364,7 @@
   },
   {
    "id": "p26",
-   "tema": 18,
+   "tema": 19,
    "enunciado": "En relación a la representación de los diagramas de casos de uso del Lenguaje de Modelado Unificado (UML), indique la correcta.",
    "opciones": [
     "Los diagramas de casos de uso contienen actores, relaciones y casos de usos.",
@@ -378,7 +378,7 @@
   },
   {
    "id": "p27",
-   "tema": 18,
+   "tema": 19,
    "enunciado": "En lo referente a los patrones de diseño GoF (Gang of Four), indique cuál de los siguientes se corresponde con un patrón de comportamiento:",
    "opciones": [
     "Adapter",
@@ -392,7 +392,7 @@
   },
   {
    "id": "p28",
-   "tema": 20,
+   "tema": 21,
    "enunciado": "Indique cuál de las siguientes opciones corresponde a una API de Java para el procesamiento de documentos en formato XML.",
    "opciones": [
     "JNA",
@@ -406,7 +406,7 @@
   },
   {
    "id": "p29",
-   "tema": 23,
+   "tema": 24,
    "enunciado": "¿Cuál de los siguientes NO es un principio del Manifiesto Ágil?",
    "opciones": [
     "El software funcionando es la medida principal de progreso.",
@@ -419,7 +419,7 @@
   },
   {
    "id": "p30",
-   "tema": 20,
+   "tema": 21,
    "enunciado": "¿Cuál de los siguientes protocolos está asociado al descubrimiento de servicios web?",
    "opciones": [
     "LLDP (Link Layer Discovery Protocol).",
@@ -433,7 +433,7 @@
   },
   {
    "id": "p31",
-   "tema": 21,
+   "tema": 22,
    "enunciado": "Señale la respuesta correcta en relación a las tecnologías y herramientas de desarrollo front-end:",
    "opciones": [
     "Sass, Less y Stylus, son preprocesadores de CSS.",
@@ -447,7 +447,7 @@
   },
   {
    "id": "p32",
-   "tema": 22,
+   "tema": 23,
    "enunciado": "Según el WCAG 2.1, ¿qué pauta de las siguientes pertenece al principio Comprensible?",
    "opciones": [
     "Adaptable",
@@ -461,7 +461,7 @@
   },
   {
    "id": "p33",
-   "tema": 22,
+   "tema": 23,
    "enunciado": "Las siglas UI y UX hacen referencia a:",
    "opciones": [
     "Interfaz de usuario (User Interface) y experiencia de usuario (User eXperience).",
@@ -475,7 +475,7 @@
   },
   {
    "id": "p34",
-   "tema": 24,
+   "tema": 25,
    "enunciado": "En los sistemas Linux, el comando pwd permite:",
    "opciones": [
     "Mostrar el nombre del directorio de trabajo actual.",
@@ -489,7 +489,7 @@
   },
   {
    "id": "p35",
-   "tema": 24,
+   "tema": 25,
    "enunciado": "En Linux, ¿cuál de las siguientes opciones utilizaría para conocer qué puertos tiene abiertos un servidor?",
    "opciones": [
     "ntpq",
@@ -503,7 +503,7 @@
   },
   {
    "id": "p36",
-   "tema": 25,
+   "tema": 26,
    "enunciado": "¿Cuál de los siguientes NO es un tipo de backup?",
    "opciones": [
     "Compartimental",
@@ -517,7 +517,7 @@
   },
   {
    "id": "p37",
-   "tema": 25,
+   "tema": 26,
    "enunciado": "En relación a los sistemas RAID, indique qué configuración permite acceso independiente con paridad distribuida:",
    "opciones": [
     "RAID 1",
@@ -531,7 +531,7 @@
   },
   {
    "id": "p38",
-   "tema": 26,
+   "tema": 27,
    "enunciado": "El protocolo SMTP es acrónimo de:",
    "opciones": [
     "Secure Mail Transfer Protocol.",
@@ -559,7 +559,7 @@
   },
   {
    "id": "p40",
-   "tema": 27,
+   "tema": 28,
    "enunciado": "Indique cuál de los siguientes es un protocolo orientado a la gestión de los dispositivos de una red:",
    "opciones": [
     "SMTP",
@@ -572,7 +572,7 @@
   },
   {
    "id": "p41",
-   "tema": 22,
+   "tema": 23,
    "enunciado": "En relación a los riesgos de seguridad en aplicaciones, según OWASP, ¿qué tipo de fallo ocurre cuando datos no confiables son enviados a un intérprete como parte de un comando o consulta?",
    "opciones": [
     "Secuencia de comandos en sitios cruzados (XSS).",
@@ -586,7 +586,7 @@
   },
   {
    "id": "p42",
-   "tema": 28,
+   "tema": 29,
    "enunciado": "¿Qué tipo de ataque lleva a cabo el virus Ryuk?",
    "opciones": [
     "Sniffing",
@@ -600,7 +600,7 @@
   },
   {
    "id": "p43",
-   "tema": 28,
+   "tema": 29,
    "enunciado": "¿Cuál de los siguientes algoritmos de cifrado es de clave pública?",
    "opciones": [
     "RSA",
@@ -614,7 +614,7 @@
   },
   {
    "id": "p44",
-   "tema": 28,
+   "tema": 29,
    "enunciado": "Sobre redes inalámbricas, indique cuál de las siguientes afirmaciones es INCORRECTA:",
    "opciones": [
     "La frecuencia de 2,4 GHz presenta interferencias con algunas versiones de Bluetooth.",
@@ -628,7 +628,7 @@
   },
   {
    "id": "p45",
-   "tema": 29,
+   "tema": 30,
    "enunciado": "El estándar comercializado con el nombre de Wi-Fi 6 se corresponde con el estándar de IEEE:",
    "opciones": [
     "802.11ax",
@@ -642,7 +642,7 @@
   },
   {
    "id": "p46",
-   "tema": 30,
+   "tema": 31,
    "enunciado": "¿Cuál de los siguientes es un protocolo de nivel de transporte de TCP/IP?",
    "opciones": [
     "SMTP",
@@ -656,7 +656,7 @@
   },
   {
    "id": "p47",
-   "tema": 30,
+   "tema": 31,
    "enunciado": "El orden ascendente que siguen las capas del modelo OSI es:",
    "opciones": [
     "Física, Enlace, Red, Transporte, Sesión, Presentación y Aplicación.",
@@ -670,7 +670,7 @@
   },
   {
    "id": "p48",
-   "tema": 31,
+   "tema": 32,
    "enunciado": "¿Cuál de los siguientes registros DNS proporciona información sobre las características básicas del dominio y de la zona en la que se encuentra?",
    "opciones": [
     "AAAA",
@@ -684,7 +684,7 @@
   },
   {
    "id": "p49",
-   "tema": 32,
+   "tema": 33,
    "enunciado": "¿Cuál de las siguientes herramientas del CCN-CERT se utiliza para la detección de amenazas complejas en el puesto del usuario?",
    "opciones": [
     "MARIA",
@@ -698,7 +698,7 @@
   },
   {
    "id": "p50",
-   "tema": 32,
+   "tema": 33,
    "enunciado": "En el contexto de la gestión de dispositivos móviles, qué significan las siglas BYOD:",
    "opciones": [
     "Bring Your Own Device.",
@@ -770,7 +770,7 @@
   },
   {
    "id": "pr05",
-   "tema": 21,
+   "tema": 22,
    "enunciado": "En el contexto de HTML5, si queremos ocultar una parte de la pantalla hasta que un usuario haya hecho \"log in\", utilizaremos:",
    "opciones": [
     "El atributo hidden.",

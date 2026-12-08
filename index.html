@@ -327,7 +327,31 @@ code { font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; 
   function pendientes() { const last = lastAnswers(), m = qMap(), out = []; for (const [k, v] of last) if (v !== "ok" && m.has(k)) out.push(k); return out; }
 
   // ---------- Progreso (en este navegador) ----------
-  function loadLocal() { try { const v = JSON.parse(localStorage.getItem(LS_KEY) || "[]"); return Array.isArray(v) ? v : []; } catch (e) { return []; } }
+  // Programa de 2026 (34 temas): los temas 15-33 pasaron a 16-34. Migra el historial guardado una sola vez.
+  function migrar34(list) {
+    const sube = (n) => (typeof n === "number" && n >= 15 ? n + 1 : n);
+    return list.map((it) => Object.assign({}, it, {
+      respuestas: (it.respuestas || []).map((r) => {
+        let k = r.k;
+        const m = /^t(\d{2})-propio:(.+)$/.exec(k || "");
+        if (m && Number(m[1]) >= 15) k = "t" + String(Number(m[1]) + 1).padStart(2, "0") + "-propio:" + m[2];
+        return Object.assign({}, r, { k, tema: sube(r.tema) });
+      }),
+      titulo: String(it.titulo || "").replace(/\b(Temas?) ([\d, ]+)/, (all, w, nums) => w + " " + nums.replace(/\d+/g, (x) => String(sube(Number(x))))),
+    }));
+  }
+  function loadLocal() {
+    try {
+      let v = JSON.parse(localStorage.getItem(LS_KEY) || "[]");
+      if (!Array.isArray(v)) return [];
+      if (localStorage.getItem("test-tai-esquema") !== "34") {
+        v = migrar34(v);
+        localStorage.setItem(LS_KEY, JSON.stringify(v));
+        localStorage.setItem("test-tai-esquema", "34");
+      }
+      return v;
+    } catch (e) { return []; }
+  }
   function saveLocal() { try { localStorage.setItem(LS_KEY, JSON.stringify(S.intentos)); return true; } catch (e) { return false; } }
   function guardarIntento(it) { S.intentos = S.intentos.concat([it]); if (!saveLocal()) S.msg = "Este navegador no permite guardar datos: el resultado se perderá al cerrar la página. Exporta tu progreso desde el historial."; }
   function borrarIntento(id) { S.intentos = S.intentos.filter((x) => x.id !== id); saveLocal(); render(); }
@@ -813,9 +837,11 @@ code { font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; 
         .catch(() => { S.temaHtml[n] = false; if (temaHash() === n) render(); });
     }
     const st = temaStats().get(n) || { total: 0 };
-    const prev = S.temas.find((x) => x.n === n - 1 && S.temasIdx[x.n]), next = S.temas.find((x) => x.n === n + 1 && S.temasIdx[x.n]);
+    const conTexto = S.temas.filter((x) => S.temasIdx[x.n]);
+    const prev = conTexto.filter((x) => x.n < n).pop(), next = conTexto.find((x) => x.n > n);
     let h = '<section class="sheet"><div class="spread"><span class="muted small"><a href="#temario">Temario</a> · Bloque ' + esc(t.bloque) + " · actualizado " + esc(meta.actualizado) + '</span><div class="row">' + (st.total ? '<button class="btn sm go" data-action="test-tema" data-tema="' + n + '">Test del tema · ' + st.total + "</button>" : "") + (S.podIdx[n] ? '<a class="btn sm" href="#podcast-' + n + '">Escuchar</a>' : "") + '<button class="btn sm" data-action="print">Imprimir</button></div></div>';
     h += "<h1>" + esc(meta.titulo || ("Tema " + n)) + "</h1>";
+    if (t.nota) h += '<div class="notice">' + esc(t.nota) + "</div>";
     let art = "";
     if (cuerpo === null || cuerpo === undefined) art = '<p class="muted">Cargando el tema…</p>';
     else if (cuerpo === false) art = '<div class="notice error">No se pudo cargar el tema. Comprueba la conexión y recarga.</div>';

@@ -234,7 +234,7 @@
   },
   {
    "id": "p17",
-   "tema": 28,
+   "tema": 29,
    "enunciado": "Señale qué afirmación es correcta con respecto a las soluciones de Ciberseguridad proporcionadas por el Centro Criptológico Nacional (CCN):",
    "opciones": [
     "CLARA, protección y trazabilidad del dato.",
@@ -275,7 +275,7 @@
   },
   {
    "id": "p20",
-   "tema": 22,
+   "tema": 23,
    "enunciado": "¿Qué es WCAG?",
    "opciones": [
     "Unas pautas de accesibilidad de contenidos web promovidas por el W3C.",
@@ -302,7 +302,7 @@
   },
   {
    "id": "p22",
-   "tema": 17,
+   "tema": 18,
    "enunciado": "Con respecto a las sentencias del lenguaje SQL, indique la respuesta INCORRECTA:",
    "opciones": [
     "Sentencia DELETE sirve para borrar en forma sencilla distintos objetos como por ejemplo base de datos, tablas o índices.",
@@ -316,7 +316,7 @@
   },
   {
    "id": "p23",
-   "tema": 26,
+   "tema": 27,
    "enunciado": "Cuál de los siguientes son los objetos básicos de Kubernetes:",
    "opciones": [
     "Pod, State, Volume, Namespace.",
@@ -485,7 +485,7 @@
   },
   {
    "id": "p35",
-   "tema": 14,
+   "tema": 15,
    "enunciado": "Señale qué es el Machine Learning Services para SQL Server:",
    "opciones": [
     "Es un conjunto de tecnologías destinadas a la copia y distribución de datos y objetos de base de datos desde una base de datos a otra, para luego sincronizar ambas bases de datos y mantener su coherencia.",
@@ -499,7 +499,7 @@
   },
   {
    "id": "p36",
-   "tema": 15,
+   "tema": 16,
    "enunciado": "Señale la respuesta correcta relativa al Modelo Entidad/Relación Extendido según establece METRICA v3:",
    "opciones": [
     "Un atributo se define sobre diversos dominios.",
@@ -513,7 +513,7 @@
   },
   {
    "id": "p37",
-   "tema": 15,
+   "tema": 16,
    "enunciado": "La arquitectura ANSI/SPARC define para un sistema de gestión de bases de datos tres niveles de abstracción. Indicar la afirmación INCORRECTA:",
    "opciones": [
     "El nivel externo contiene las vistas externas de la base de datos y permite a cada tipo de usuario ver sólo aquella parte del esquema que le interesa.",
@@ -528,7 +528,7 @@
   },
   {
    "id": "p38",
-   "tema": 16,
+   "tema": 17,
    "enunciado": "Cuál de las siguientes afirmaciones es FALSA:",
    "opciones": [
     "Un intérprete es un programa que ejecuta directamente las instrucciones escritas en un lenguaje de programación dado.",
@@ -542,7 +542,7 @@
   },
   {
    "id": "p39",
-   "tema": 16,
+   "tema": 17,
    "enunciado": "C++ permite especificar más de una función con el mismo nombre en el mismo ámbito. ¿Cómo se denominan estas funciones?",
    "opciones": [
     "Funciones dobles.",
@@ -556,7 +556,7 @@
   },
   {
    "id": "p40",
-   "tema": 16,
+   "tema": 17,
    "enunciado": "Indica, de las siguientes afirmaciones, cuál es verdadera:",
    "opciones": [
     "Un array o vector es un tipo de dato estructurado que permite almacenar un conjunto de datos homogéneo donde cada elemento se almacena de forma consecutiva en memoria.",
@@ -570,7 +570,7 @@
   },
   {
    "id": "p41",
-   "tema": 16,
+   "tema": 17,
    "enunciado": "Señale la respuesta correcta sobre los tipos de controladores (drivers) JDBC:",
    "opciones": [
     "Los drivers tipo 1 utilizan Java puro para implementar un protocolo de red de proveedores del Sistema Gestor de Base de Datos.",
@@ -597,7 +597,7 @@
   },
   {
    "id": "p43",
-   "tema": 17,
+   "tema": 18,
    "enunciado": "En SQL, ¿cómo se pueden eliminar los datos en una tabla, pero no la propia definición de la tabla?",
    "opciones": [
     "DROP TABLE",
@@ -611,7 +611,7 @@
   },
   {
    "id": "p44",
-   "tema": 18,
+   "tema": 19,
    "enunciado": "¿Cuál de los siguientes términos hace referencia a patrones generales de software para asignación de responsabilidades en el diseño orientado a objetos?",
    "opciones": [
     "OOD",
@@ -624,7 +624,7 @@
   },
   {
    "id": "p45",
-   "tema": 18,
+   "tema": 19,
    "enunciado": "Según METRICA v3, la relación jerárquica entre un objeto que representa la totalidad de ese objeto y las partes que lo componen, es una relación entre clases de tipo:",
    "opciones": [
     "Herencia.",
@@ -639,7 +639,7 @@
   },
   {
    "id": "p46",
-   "tema": 18,
+   "tema": 19,
    "enunciado": "Según METRICA v3, ¿cuál es diagrama que describe en detalle un determinado escenario de un caso de uso?",
    "opciones": [
     "Diagrama de Interacción.",
@@ -653,7 +653,7 @@
   },
   {
    "id": "p47",
-   "tema": 19,
+   "tema": 20,
    "enunciado": "Indique cuál de las siguientes NO es una librería de Java proporcionada por la Apache Foundation:",
    "opciones": [
     "Log4J",
@@ -667,7 +667,7 @@
   },
   {
    "id": "p48",
-   "tema": 19,
+   "tema": 20,
    "enunciado": "Seleccione la respuesta correcta sobre .NET:",
    "opciones": [
     ".NET es un marco multiplataforma gratuito de Google para compilar aplicaciones y servicios en la nube.",
@@ -681,7 +681,7 @@
   },
   {
    "id": "p49",
-   "tema": 19,
+   "tema": 20,
    "enunciado": "Señale la respuesta INCORRECTA referente al objeto POCO en .NET:",
    "opciones": [
     "Es una estructura de datos de .NET que solo contiene propiedades o campos públicos.",
@@ -695,7 +695,7 @@
   },
   {
    "id": "p50",
-   "tema": 20,
+   "tema": 21,
    "enunciado": "Cuál de las siguientes afirmaciones sobre REST es FALSA:",
    "opciones": [
     "REST es el acrónimo de Representational State Transfer.",
@@ -710,7 +710,7 @@
   },
   {
    "id": "p51",
-   "tema": 20,
+   "tema": 21,
    "enunciado": "Señale cuál es un estándar OASIS que define los mecanismos para establecer y compartir contextos de seguridad, y para obtener claves de contextos de seguridad:",
    "opciones": [
     "WS-Addressing",
@@ -724,7 +724,7 @@
   },
   {
    "id": "p52",
-   "tema": 20,
+   "tema": 21,
    "enunciado": "Señale la afirmación correcta con respecto a WSIL:",
    "opciones": [
     "Es un método alternativo al descubrimiento de servicios Web.",
@@ -738,7 +738,7 @@
   },
   {
    "id": "p53",
-   "tema": 21,
+   "tema": 22,
    "enunciado": "¿Cuál es el motor web desarrollado por The Mozilla Foundation?",
    "opciones": [
     "WebKit",
@@ -751,7 +751,7 @@
   },
   {
    "id": "p54",
-   "tema": 21,
+   "tema": 22,
    "enunciado": "¿Qué término está relacionado con XML-binary Optimized Packaging (XOP)?",
    "opciones": [
     "Reconstituted XML Infoset",
@@ -766,7 +766,7 @@
   },
   {
    "id": "p55",
-   "tema": 21,
+   "tema": 22,
    "enunciado": "¿Cuál de los siguientes NO es un framework para javascript?",
    "opciones": [
     "Angular",
@@ -780,7 +780,7 @@
   },
   {
    "id": "p56",
-   "tema": 22,
+   "tema": 23,
    "enunciado": "Para detectar, eliminar y/o mitigar las debilidades de una aplicación se pueden realizar diferentes análisis de seguridad durante el ciclo de vida del desarrollo de software, entre los que NO se encuentra:",
    "opciones": [
     "SAST (Static Application Security Testing).",
@@ -793,7 +793,7 @@
   },
   {
    "id": "p57",
-   "tema": 22,
+   "tema": 23,
    "enunciado": "El principio de la accesibilidad web que exige que los componentes y la navegación de la interfaz de usuario se puedan utilizar por cualquier persona usuaria es:",
    "opciones": [
     "La perceptibilidad.",
@@ -807,7 +807,7 @@
   },
   {
    "id": "p58",
-   "tema": 23,
+   "tema": 24,
    "enunciado": "Según METRICA v3, ¿qué tipo de pruebas son las que tienen como objetivo verificar el correcto ensamblaje entre los distintos componentes para comprobar que interactúan correctamente a través de sus interfaces, cubren la funcionalidad establecida y se ajustan a los requisitos no funcionales especificados?",
    "opciones": [
     "Pruebas del sistema.",
@@ -821,7 +821,7 @@
   },
   {
    "id": "p59",
-   "tema": 23,
+   "tema": 24,
    "enunciado": "Según establece METRICA v3, ¿qué participantes están presentes en la tarea de “Elaboración de los Manuales de Usuario”?",
    "opciones": [
     "Usuarios Expertos.",
@@ -835,7 +835,7 @@
   },
   {
    "id": "p60",
-   "tema": 23,
+   "tema": 24,
    "enunciado": "¿Cuál de las siguientes herramientas NO es un software para el control de versiones?",
    "opciones": [
     "JMeter",
@@ -876,7 +876,7 @@
   },
   {
    "id": "p63",
-   "tema": 25,
+   "tema": 26,
    "enunciado": "Respecto a la virtualización de máquinas, indique la opción FALSA:",
    "opciones": [
     "Facilita el despliegue de entornos.",
@@ -890,7 +890,7 @@
   },
   {
    "id": "p64",
-   "tema": 25,
+   "tema": 26,
    "enunciado": "Una copia de seguridad (backup) diferencial:",
    "opciones": [
     "Realiza una copia fiel de los datos, lo que implica que un archivo eliminado en el origen, también se eliminará en la copia de seguridad.",
@@ -904,7 +904,7 @@
   },
   {
    "id": "p65",
-   "tema": 26,
+   "tema": 27,
    "enunciado": "¿En qué campo del objeto de Kubernetes hay que incluir los valores que permiten identificar unívocamente al objeto?",
    "opciones": [
     "kind",
@@ -918,7 +918,7 @@
   },
   {
    "id": "p66",
-   "tema": 26,
+   "tema": 27,
    "enunciado": "¿Cuál de los siguientes NO es un protocolo de correo electrónico?",
    "opciones": [
     "IMAP",
@@ -932,7 +932,7 @@
   },
   {
    "id": "p67",
-   "tema": 26,
+   "tema": 27,
    "enunciado": "De los siguientes protocolos, ¿cuál se utiliza para administrar dispositivos de una red?",
    "opciones": [
     "SMTP",
@@ -946,7 +946,7 @@
   },
   {
    "id": "p68",
-   "tema": 27,
+   "tema": 28,
    "enunciado": "¿Cuál es el comando usado por el administrador SNMP que se utiliza para recuperar datos voluminosos de una tabla MIB grande?",
    "opciones": [
     "GET",
@@ -960,7 +960,7 @@
   },
   {
    "id": "p69",
-   "tema": 28,
+   "tema": 29,
    "enunciado": "¿Qué es ECDSA?",
    "opciones": [
     "Un algoritmo de firma.",
@@ -986,7 +986,7 @@
   },
   {
    "id": "p71",
-   "tema": 27,
+   "tema": 28,
    "enunciado": "¿Cuál de estos equipos de interconexión trabaja a nivel de red (nivel 3 del modelo OSI)?",
    "opciones": [
     "Enrutadores (Routers).",
@@ -1000,7 +1000,7 @@
   },
   {
    "id": "p72",
-   "tema": 29,
+   "tema": 30,
    "enunciado": "Cuál es la respuesta INCORRECTA acerca de la fibra óptica plástica (POF):",
    "opciones": [
     "Está hecha esencialmente de plástico, construida de polimetilmetacrilato envuelto en polímeros fluoruros.",
@@ -1014,7 +1014,7 @@
   },
   {
    "id": "p73",
-   "tema": 30,
+   "tema": 31,
    "enunciado": "¿Cuál es el prefijo de dirección de Multicast en IPv6?",
    "opciones": [
     "::1/128",
@@ -1028,7 +1028,7 @@
   },
   {
    "id": "p74",
-   "tema": 30,
+   "tema": 31,
    "enunciado": "Seleccione la respuesta correcta sobre los niveles y servicios del modelo OSI:",
    "opciones": [
     "El modelo OSI se compone de 7 niveles, pero se pude asimilar a un modelo de referencia simplificado de solamente 2 niveles: TCP (Niveles 1 a 4) e IP (Niveles 5, 6 y 7).",
@@ -1042,7 +1042,7 @@
   },
   {
    "id": "p75",
-   "tema": 30,
+   "tema": 31,
    "enunciado": "¿Cuál de los siguientes organismos está especializado en telecomunicaciones de la Organización de las Naciones Unidas (ONU), encargado de regular las telecomunicaciones a nivel internacional entre las distintas administraciones y empresas operadoras?",
    "opciones": [
     "ICANN",
@@ -1056,7 +1056,7 @@
   },
   {
    "id": "p76",
-   "tema": 31,
+   "tema": 32,
    "enunciado": "¿Qué parte de un certificado de sitio web necesita un navegador para establecer una conexión segura HTTPS?",
    "opciones": [
     "La clave pública del certificado del sitio web, para que el navegador descifre los mensajes enviados por ese sitio web.",
@@ -1070,7 +1070,7 @@
   },
   {
    "id": "p77",
-   "tema": 31,
+   "tema": 32,
    "enunciado": "¿Qué es un portal cautivo?",
    "opciones": [
     "Un sitio web bloqueado por un ransomware, cuyo acceso no se recupera hasta que se paga un rescate.",
@@ -1084,7 +1084,7 @@
   },
   {
    "id": "p78",
-   "tema": 32,
+   "tema": 33,
    "enunciado": "Entre los protocolos que puede usar una VPN para proporcionar cifrado NO se encuentra:",
    "opciones": [
     "PPTP/MPPE",
@@ -1098,7 +1098,7 @@
   },
   {
    "id": "p79",
-   "tema": 33,
+   "tema": 34,
    "enunciado": "¿Qué significa CSMA/CD?",
    "opciones": [
     "Acceso múltiple por servicio de portadora y múltiples colisiones.",
@@ -1112,7 +1112,7 @@
   },
   {
    "id": "p80",
-   "tema": 33,
+   "tema": 34,
    "enunciado": "¿Qué dispositivo tiene como objetivo principal filtrar el tráfico de una LAN para que el trafico local continúe siendo local pero permitiendo conectividad a otros segmentos?",
    "opciones": [
     "Switch",
@@ -1127,7 +1127,7 @@
   },
   {
    "id": "pr01",
-   "tema": 33,
+   "tema": 34,
    "enunciado": "¿A qué se corresponden las siglas de Red SOHO?",
    "opciones": [
     "Small Own, Home Own.",
@@ -1156,7 +1156,7 @@
   },
   {
    "id": "pr03",
-   "tema": 14,
+   "tema": 15,
    "enunciado": "Señale qué paquete R en SQL Server Machine Learning Services permite realizar transformaciones y manipulaciones de datos, resúmenes estadísticos, visualizaciones y muchas formas de modelado:",
    "opciones": [
     "Revoscalepy",
@@ -1170,7 +1170,7 @@
   },
   {
    "id": "pr04",
-   "tema": 21,
+   "tema": 22,
    "enunciado": "¿Cuál de los siguientes lenguajes está relacionado con el desarrollo en backend?",
    "opciones": [
     "GO",
@@ -1185,7 +1185,7 @@
   },
   {
    "id": "pr05",
-   "tema": 29,
+   "tema": 30,
    "enunciado": "Indique cuáles son los diferentes tipos de configuración contemplados para WPS:",
    "opciones": [
     "PIN, PBC, USB",

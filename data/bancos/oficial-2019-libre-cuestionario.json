@@ -449,7 +449,7 @@
   },
   {
    "id": "p32",
-   "tema": 24,
+   "tema": 25,
    "enunciado": "En los sistemas Linux, si se ejecuta el comando chmod 640 para modificar los permisos de un archivo, ¿qué permisos estoy asignando?",
    "opciones": [
     "Acceso de lectura, escritura y ejecución al propietario, acceso de lectura al grupo y ningún acceso al resto de usuarios.",
@@ -491,7 +491,7 @@
   },
   {
    "id": "p35",
-   "tema": 15,
+   "tema": 16,
    "enunciado": "Indique la definición correcta en referencia a los diagramas de flujo de datos de Métrica v3:",
    "opciones": [
     "Almacén de datos: representa la información en movimiento utilizada por el sistema.",
@@ -504,7 +504,7 @@
   },
   {
    "id": "p36",
-   "tema": 15,
+   "tema": 16,
    "enunciado": "Una tabla se encuentra en Tercera Forma Normal (3FN) si:",
    "opciones": [
     "Está en 2FN y todo atributo que no forma parte de una clave candidata depende de ella al completo.",
@@ -518,7 +518,7 @@
   },
   {
    "id": "p37",
-   "tema": 15,
+   "tema": 16,
    "enunciado": "Según Métrica v3, en la teoría de la normalización se define el término de Dependencia Funcional como:",
    "opciones": [
     "Un atributo Y depende funcionalmente respecto de otro X, si depende funcionalmente de él en su totalidad, es decir, no depende de ninguno de los posibles atributos que formen parte de X.",
@@ -532,7 +532,7 @@
   },
   {
    "id": "p38",
-   "tema": 16,
+   "tema": 17,
    "enunciado": "En el lenguaje C++, si hablamos de un bucle con estructura do…while:",
    "opciones": [
     "Sólo se ejecuta si la condición del bucle es verdadera.",
@@ -546,7 +546,7 @@
   },
   {
    "id": "p39",
-   "tema": 21,
+   "tema": 22,
    "enunciado": "Señale la respuesta correcta en relación a las tecnologías y herramientas de desarrollo front-end:",
    "opciones": [
     "Sass, Less y Stylus, son preprocesadores de CSS.",
@@ -559,7 +559,7 @@
   },
   {
    "id": "p40",
-   "tema": 19,
+   "tema": 20,
    "enunciado": "En Java, una clase declarada como 'abstract':",
    "opciones": [
     "Puede no estar implementada o estarlo de manera incompleta.",
@@ -573,7 +573,7 @@
   },
   {
    "id": "p41",
-   "tema": 19,
+   "tema": 20,
    "enunciado": "En la declaración de una clase en java, ¿mediante qué cláusula es posible definir un listado de uno o varios interfaces para la clase en cuestión?",
    "opciones": [
     "Mediante la cláusula 'interfaces'.",
@@ -587,7 +587,7 @@
   },
   {
    "id": "p42",
-   "tema": 17,
+   "tema": 18,
    "enunciado": "Teniendo una base de datos relacional, con una tabla \"Empleados\" con campos {Id, Nombre, Puesto, Salario,....}, indique cuál sería una forma válida de comenzar la creación de un Trigger en ANSI SQL, si lo que se quiere validar es un cambio de valor del campo \"Salario\":",
    "opciones": [
     "CREATE TRIGGER Validar_salario BEFORE UPDATE OF Salario OF TABLE Empleados",
@@ -601,7 +601,7 @@
   },
   {
    "id": "p43",
-   "tema": 17,
+   "tema": 18,
    "enunciado": "Si utilizamos el gestor de base de datos Oracle (v.10g), ¿qué podríamos hacer si dentro de una transacción de la base de datos se quiere establecer un punto de recuperación?",
    "opciones": [
     "Utilizar la sentencia SAVEPOINT y así definir un punto de salvaguarda dentro de una transacción.",
@@ -615,7 +615,7 @@
   },
   {
    "id": "p44",
-   "tema": 18,
+   "tema": 19,
    "enunciado": "Respecto a los patrones de diseño GoF (Gang of Four), indique cuál de las siguientes definiciones se corresponde con el patrón Decorator:",
    "opciones": [
     "Proporciona el poder agregar una nueva funcionalidad a un objeto dinámicamente.",
@@ -629,7 +629,7 @@
   },
   {
    "id": "p45",
-   "tema": 18,
+   "tema": 19,
    "enunciado": "Cuál de las siguientes afirmaciones NO se corresponde con el lenguaje UML:",
    "opciones": [
     "Una clase se representa mediante un rectángulo con tres secciones, la superior contiene el identificador o nombre de la clase, la central contiene los atributos, y la inferior, las operaciones o métodos que tienen asociados.",
@@ -643,7 +643,7 @@
   },
   {
    "id": "p46",
-   "tema": 16,
+   "tema": 17,
    "enunciado": "En JAVA, siendo x=6 e y=3 (ambas variables de tipo int), la operación x^y da como resultado:",
    "opciones": [
     "216",
@@ -656,7 +656,7 @@
   },
   {
    "id": "p47",
-   "tema": 19,
+   "tema": 20,
    "enunciado": "En el entorno de programación .Net, indique que es un NuGet:",
    "opciones": [
     "Una biblioteca de clases base.",
@@ -670,7 +670,7 @@
   },
   {
    "id": "p48",
-   "tema": 19,
+   "tema": 20,
    "enunciado": "Indique cuál de las siguientes opciones corresponde a una API de Java para el procesamiento de documentos en formato XML.",
    "opciones": [
     "JNA",
@@ -684,7 +684,7 @@
   },
   {
    "id": "p49",
-   "tema": 20,
+   "tema": 21,
    "enunciado": "¿Cuál NO es una característica de los servicios REST?",
    "opciones": [
     "Utiliza métodos del protocolo HTTP de forma explícita.",
@@ -698,7 +698,7 @@
   },
   {
    "id": "p50",
-   "tema": 16,
+   "tema": 17,
    "enunciado": "Indique, de entre las siguientes afirmaciones, cuál es relativa a Ruby on Rails (RoR):",
    "opciones": [
     "Es un lenguaje de programación creado por G. Ruby.",
@@ -712,7 +712,7 @@
   },
   {
    "id": "p51",
-   "tema": 16,
+   "tema": 17,
    "enunciado": "En una sentencia \"if\" en el lenguaje de programación Python, ¿cómo se identifica el bloque de código a ejecutar si la condición se cumple?",
    "opciones": [
     "El bloque debe estar delimitado por llaves {}",
@@ -726,7 +726,7 @@
   },
   {
    "id": "p52",
-   "tema": 21,
+   "tema": 22,
    "enunciado": "En el lenguaje XML, ¿cuál de las siguientes sentencias sería correcta para añadir comentarios?",
    "opciones": [
     "<-- Aquí va el comentario /-->",
@@ -740,7 +740,7 @@
   },
   {
    "id": "p53",
-   "tema": 22,
+   "tema": 23,
    "enunciado": "En relación con el Real Decreto 1112/2018, sobre accesibilidad de los sitios web y aplicaciones para dispositivos móviles del sector público, indique qué respuesta es INCORRECTA:",
    "opciones": [
     "Las entidades obligadas deberán ofrecer un mecanismo de comunicación para presentar sugerencias y quejas.",
@@ -754,7 +754,7 @@
   },
   {
    "id": "p54",
-   "tema": 22,
+   "tema": 23,
    "enunciado": "Según las Pautas de Accesibilidad para el Contenido Web (WCAG) 2.1, ¿cuál es el objetivo de que un contenido sea Distinguible?",
    "opciones": [
     "Crear contenido que pueda presentarse de diferentes formas (por ejemplo, con una disposición más simple) sin perder información o estructura.",
@@ -768,7 +768,7 @@
   },
   {
    "id": "p55",
-   "tema": 23,
+   "tema": 24,
    "enunciado": "Según Métrica v3, ¿qué tipo de pruebas consiste en determinar que los tiempos de respuesta están dentro de los intervalos establecidos en las especificaciones del sistema?",
    "opciones": [
     "Pruebas de respuesta.",
@@ -782,7 +782,7 @@
   },
   {
    "id": "p56",
-   "tema": 23,
+   "tema": 24,
    "enunciado": "En el software para control de versiones GIT, hacer un 'commit' es:",
    "opciones": [
     "La acción de introducir comentarios iterativos entre versiones.",
@@ -796,7 +796,7 @@
   },
   {
    "id": "p57",
-   "tema": 23,
+   "tema": 24,
    "enunciado": "Señale cuál de las siguientes herramientas de software libre se utiliza para realizar pruebas de carga y de estrés, permitiendo simular escenarios de concurrencia de usuarios:",
    "opciones": [
     "Cactus",
@@ -810,7 +810,7 @@
   },
   {
    "id": "p58",
-   "tema": 24,
+   "tema": 25,
    "enunciado": "En Linux, ¿cuál de las siguientes opciones utilizaría para conocer qué puertos tiene abiertos un servidor?",
    "opciones": [
     "ntpq",
@@ -824,7 +824,7 @@
   },
   {
    "id": "p59",
-   "tema": 24,
+   "tema": 25,
    "enunciado": "En sistemas Debian, ¿cuál de los siguientes comandos permitiría descargar la información de los paquetes desde todas las fuentes configuradas?",
    "opciones": [
     "apt update",
@@ -838,7 +838,7 @@
   },
   {
    "id": "p60",
-   "tema": 25,
+   "tema": 26,
    "enunciado": "En el contexto de la administración del almacenamiento, ¿qué es el “Thin Provisioning”?",
    "opciones": [
     "Es un mecanismo de despliegue de discos en red para clientes ligeros.",
@@ -852,7 +852,7 @@
   },
   {
    "id": "p61",
-   "tema": 25,
+   "tema": 26,
    "enunciado": "En relación a los sistemas RAID, indique qué configuración permite acceso independiente con paridad distribuida:",
    "opciones": [
     "RAID 1",
@@ -866,7 +866,7 @@
   },
   {
    "id": "p62",
-   "tema": 26,
+   "tema": 27,
    "enunciado": "Considerando que tanto en el punto de origen como en el punto de destino disponemos de un ordenador de usuario con un cliente de correo electrónico instalado y un servidor de correo electrónico, ¿qué papel juegan los protocolos SMTP, POP3 e IMAP durante el envío de uno de estos correos electrónicos?",
    "opciones": [
     "SMTP se usa desde el ordenador del usuario de origen al servidor de correo electrónico en el origen. POP3 o IMAP se usan entre el servidor de correo en el origen y el servidor de correo en el destino. SMTP se usa de nuevo entre el servidor de correo de destino y el destinatario, para enviarle el mensaje cuando se conecte.",
@@ -880,7 +880,7 @@
   },
   {
    "id": "p63",
-   "tema": 26,
+   "tema": 27,
    "enunciado": "En las arquitecturas de microservicios las funcionalidades se implementan mediante la composición de distintos microservicios. Existen dos estrategias para gestionar esta composición, que son:",
    "opciones": [
     "Coreografía y orquestación.",
@@ -894,7 +894,7 @@
   },
   {
    "id": "p64",
-   "tema": 24,
+   "tema": 25,
    "enunciado": "¿Qué comando se debe ejecutar para mostrar un listado de los servicios en ejecución en un ordenador con sistema operativo Windows 10?",
    "opciones": [
     "Net view services",
@@ -907,7 +907,7 @@
   },
   {
    "id": "p65",
-   "tema": 27,
+   "tema": 28,
    "enunciado": "¿Cuál es la última versión del protocolo de administración de red SNMP?",
    "opciones": [
     "SNMP v2",
@@ -921,7 +921,7 @@
   },
   {
    "id": "p66",
-   "tema": 28,
+   "tema": 29,
    "enunciado": "¿Indique la afirmación FALSA con respecto al proceso de firma digital?",
    "opciones": [
     "La aplicación o dispositivo digital utilizados para la firma digital crea un resumen del documento a firmar utilizando una función hash.",
@@ -935,7 +935,7 @@
   },
   {
    "id": "p67",
-   "tema": 28,
+   "tema": 29,
    "enunciado": "Indique cuál de las siguientes opciones se corresponde con el concepto de ITIL:",
    "opciones": [
     "Su origen proviene de la metodología Kaizen y ofrece a las organizaciones un instrumento útil para la sistematización de las actividades que dan soporte al ciclo de vida del software.",
@@ -949,7 +949,7 @@
   },
   {
    "id": "p68",
-   "tema": 31,
+   "tema": 32,
    "enunciado": "¿Cuál es la última versión estable del protocolo TLS?",
    "opciones": [
     "TLS 1.2",
@@ -963,7 +963,7 @@
   },
   {
    "id": "p69",
-   "tema": 28,
+   "tema": 29,
    "enunciado": "Señale cuál de los siguientes NO es un algoritmo asimétrico:",
    "opciones": [
     "RSA",
@@ -977,7 +977,7 @@
   },
   {
    "id": "p70",
-   "tema": 29,
+   "tema": 30,
    "enunciado": "Sobre redes inalámbricas, indique cuál de las siguientes afirmaciones es INCORRECTA:",
    "opciones": [
     "La frecuencia de 2,4 GHz presenta interferencias con algunas versiones de Bluetooth.",
@@ -990,7 +990,7 @@
   },
   {
    "id": "p71",
-   "tema": 29,
+   "tema": 30,
    "enunciado": "El estándar comercializado con el nombre de Wi-Fi 6 se corresponde con el estándar de IEEE:",
    "opciones": [
     "802.11ax",
@@ -1004,7 +1004,7 @@
   },
   {
    "id": "p72",
-   "tema": 30,
+   "tema": 31,
    "enunciado": "¿Cuál es el prefijo para las direcciones multicast en el protocolo IPv6?",
    "opciones": [
     "FF80::/10",
@@ -1018,7 +1018,7 @@
   },
   {
    "id": "p73",
-   "tema": 30,
+   "tema": 31,
    "enunciado": "De los siguientes protocolos de enrutamiento, ¿cuál utiliza un algoritmo de vector de distancia?",
    "opciones": [
     "OSPF",
@@ -1032,7 +1032,7 @@
   },
   {
    "id": "p74",
-   "tema": 31,
+   "tema": 32,
    "enunciado": "En el protocolo HTTP, el código de error que indica que el servicio no está disponible es el:",
    "opciones": [
     "500",
@@ -1046,7 +1046,7 @@
   },
   {
    "id": "p75",
-   "tema": 31,
+   "tema": 32,
    "enunciado": "¿Cuál de los siguientes registros DNS proporciona información sobre las características básicas del dominio y de la zona en la que se encuentra?",
    "opciones": [
     "AAAA",
@@ -1060,7 +1060,7 @@
   },
   {
    "id": "p76",
-   "tema": 32,
+   "tema": 33,
    "enunciado": "¿Qué modalidad de gestión de dispositivos móviles se basa en permitir al usuario usar su propio dispositivo personal para tareas profesionales o educativas?",
    "opciones": [
     "COPE",
@@ -1074,7 +1074,7 @@
   },
   {
    "id": "p77",
-   "tema": 32,
+   "tema": 33,
    "enunciado": "La herramienta del CCN-CERT que permite realizar análisis estático de código dañino a través de múltiples motores antivirus y antimalware para plataformas Windows y Linux es:",
    "opciones": [
     "MARIA",
@@ -1088,7 +1088,7 @@
   },
   {
    "id": "p78",
-   "tema": 32,
+   "tema": 33,
    "enunciado": "En relación con las VPN de nivel de enlace, ¿cuál de los siguientes protocolos NO se utiliza para la implementación de dicha VPN?",
    "opciones": [
     "PPTP (Point-to-Point Tunneling Protocol).",
@@ -1102,7 +1102,7 @@
   },
   {
    "id": "p79",
-   "tema": 29,
+   "tema": 30,
    "enunciado": "¿Qué es una red Scatternet?",
    "opciones": [
     "Es un tipo de red MAN (Metropolitan area network).",
@@ -1115,7 +1115,7 @@
   },
   {
    "id": "p80",
-   "tema": 30,
+   "tema": 31,
    "enunciado": "En relación a TCP y UDP indique cuál de las siguientes características NO es correcta:",
    "opciones": [
     "TCP es fiable.",
@@ -1158,7 +1158,7 @@
   },
   {
    "id": "pr03",
-   "tema": 17,
+   "tema": 18,
    "enunciado": "En JAVA podemos utilizar el interface PreparedStatement para:",
    "opciones": [
     "Inicializar las variables locales del programa con valores preestablecidos.",
@@ -1173,7 +1173,7 @@
   },
   {
    "id": "pr04",
-   "tema": 28,
+   "tema": 29,
    "enunciado": "Para valorar el nivel de disponibilidad y seguridad de un CPD, el estándar ANSI EIA/TIA 942 estableció:",
    "opciones": [
     "Cuatro niveles, siendo TIER I el de mayor disponibilidad y TIER IV el de menor.",
@@ -1188,7 +1188,7 @@
   },
   {
    "id": "pr05",
-   "tema": 16,
+   "tema": 17,
    "enunciado": "Indique cuál de las siguientes característica de JavaScript es INCORRECTA:",
    "opciones": [
     "Es imperativo y dinámico.",

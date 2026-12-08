@@ -15,7 +15,7 @@
  "preguntas": [
   {
    "id": "s201",
-   "tema": 30,
+   "tema": 31,
    "enunciado": "Se le asigna la gestión de la red interna 10.30.16.0/20. Si la VLAN 10 usa la primera subred del rango de direccionamiento de esa red, con 25 bits de máscara de red, ¿cuáles son su dirección de red y broadcast, respectivamente?",
    "opciones": [
     "10.30.16.0 y 10.30.16.191",
@@ -30,7 +30,7 @@
   },
   {
    "id": "s202",
-   "tema": 30,
+   "tema": 31,
    "enunciado": "También se le solicita el número máximo de hosts disponibles de la red interna 10.30.16.0/20, indique la respuesta correcta:",
    "opciones": [
     "254",
@@ -45,7 +45,7 @@
   },
   {
    "id": "s203",
-   "tema": 30,
+   "tema": 31,
    "enunciado": "Se le pide segmentar la subred 10.30.24.0/21 en 4 subredes de igual tamaño. ¿Cuál será la dirección de red y la máscara de la tercera subred?",
    "opciones": [
     "10.30.28.0/22",
@@ -60,7 +60,7 @@
   },
   {
    "id": "s204",
-   "tema": 33,
+   "tema": 34,
    "enunciado": "En un momento determinado, la web del Ministerio deja de estar accesible. A continuación, deberá comprobar posibles problemas de servicio, rutas, puertos y/o filtrado entre máquinas. En la SVI (Switched Virtual Interface) de la VLAN 10 del router de distribución, ¿qué comando de Cisco IOS 15.x habilita el DHCP relay hacia el servidor 10.30.20.5?",
    "opciones": [
     "ip helper-address 10.30.20.5",
@@ -75,7 +75,7 @@
   },
   {
    "id": "s205",
-   "tema": 30,
+   "tema": 31,
    "enunciado": "También le preguntan qué comando usaría para ver la tabla de enrutamiento en el servidor web01 (RHEL):",
    "opciones": [
     "route print",
@@ -90,7 +90,7 @@
   },
   {
    "id": "s206",
-   "tema": 24,
+   "tema": 25,
    "enunciado": "Para habilitar el servicio nginx automáticamente en el arranque del servidor web01, ¿qué orden de systemd resulta adecuada?",
    "opciones": [
     "systemctl enable nginx",
@@ -105,7 +105,7 @@
   },
   {
    "id": "s207",
-   "tema": 26,
+   "tema": 27,
    "enunciado": "En el servidor web01, un contenedor con ID \"3f7\" está consumiendo demasiados recursos y debe interrumpirse inmediatamente. ¿Cuál es el comando que debe ejecutar?",
    "opciones": [
     "docker kill 3f7",
@@ -120,7 +120,7 @@
   },
   {
    "id": "s208",
-   "tema": 26,
+   "tema": 27,
    "enunciado": "Adicionalmente, habiendo comprobado que ya no es necesario, le solicitan eliminarlo también. ¿Cuál es el comando a ejecutar?",
    "opciones": [
     "docker delete 3f7",
@@ -134,7 +134,7 @@
   },
   {
    "id": "s209",
-   "tema": 26,
+   "tema": 27,
    "enunciado": "Se necesita descargar una imagen desde Docker Hub, ¿qué comando utilizaría para descargar la imagen “ImagenA” al equipo local?",
    "opciones": [
     "docker download ImagenA",
@@ -148,7 +148,7 @@
   },
   {
    "id": "s210",
-   "tema": 32,
+   "tema": 33,
    "enunciado": "Se quiere comprobar si el servicio HTTPS está permitido en la zona pública del cortafuegos del servidor web01. ¿Qué comando ofrece la verificación correcta?",
    "opciones": [
     "firewall-cmd --zone=public --list-services",
@@ -163,7 +163,7 @@
   },
   {
    "id": "s211",
-   "tema": 30,
+   "tema": 31,
    "enunciado": "Desde web01 se le pide verificar qué ruta efectiva (interfaz/next hop) usa el kernel para llegar a db01 (10.30.20.30). ¿Qué orden sería la adecuada?",
    "opciones": [
     "ip route neigh 10.30.20.30",
@@ -178,7 +178,7 @@
   },
   {
    "id": "s212",
-   "tema": 30,
+   "tema": 31,
    "enunciado": "Le piden probar conectividad de capa 4 (TCP connect) desde web01 a db01 (10.30.20.30:3306) sin cliente MySQL. ¿Qué sonda simple es adecuada?",
    "opciones": [
     "curl -vk https://10.30.20.30:3306",
@@ -193,7 +193,7 @@
   },
   {
    "id": "s213",
-   "tema": 24,
+   "tema": 25,
    "enunciado": "Le solicitan listar rápidamente los puertos en escucha del sistema. En RHEL, ¿cuál indicaría que es un comando válido?",
    "opciones": [
     "route -n",
@@ -207,7 +207,7 @@
   },
   {
    "id": "s214",
-   "tema": 25,
+   "tema": 26,
    "enunciado": "En los servidores RHEL 8.8 se usa RAID por hardware y LVM para la gestión de volúmenes de datos. Para la gestión de copias de seguridad se usa el producto Veeam Backup y se sigue la política de copias 3-2-1, usando estrategias basadas en snapshots y backups. Los servidores RHEL deberán seguir las recomendaciones de seguridad del CCN-CERT. ¿Qué opción refleja correctamente la estrategia 3-2-1?",
    "opciones": [
     "3 copias de los datos, en 2 soportes fuera de la sede, con 1 copia cifrada.",
@@ -222,7 +222,7 @@
   },
   {
    "id": "s215",
-   "tema": 25,
+   "tema": 26,
    "enunciado": "Se necesita generar una copia de seguridad en formato de compresión .tar.gz, del directorio “/srv/app/config/”, en un fichero llamado “config_backup.tar.gz”. El comando correcto es:",
    "opciones": [
     "tar -xzf config_backup.tar.gz /srv/app/config/",
@@ -237,7 +237,7 @@
   },
   {
    "id": "s216",
-   "tema": 24,
+   "tema": 25,
    "enunciado": "Para el cumplimiento de normativas de seguridad, en RHEL se quiere realizar una auditoría detallada que permita monitorizar accesos y modificaciones a archivos o directorios, basándose en reglas de auditoria preconfiguradas. ¿Qué componente del sistema diría que está diseñado para ello?",
    "opciones": [
     "traceguardian",
@@ -252,7 +252,7 @@
   },
   {
    "id": "s217",
-   "tema": 26,
+   "tema": 27,
    "enunciado": "Se desea reforzar la seguridad en el correo. Para IMAP seguro (IMAPS), ¿qué puerto estándar, indicado por IANA, debe exponerse?",
    "opciones": [
     "143",
@@ -267,7 +267,7 @@
   },
   {
    "id": "s218",
-   "tema": 24,
+   "tema": 25,
    "enunciado": "En el servidor de Windows Server 2019, se quiere agregar un usuario a un grupo global desde el Controlador de Dominio (DC), ¿qué herramienta gráfica nativa usaría?",
    "opciones": [
     "Active Directory Users and Computers (dsa.msc).",
@@ -282,7 +282,7 @@
   },
   {
    "id": "s219",
-   "tema": 24,
+   "tema": 25,
    "enunciado": "Se necesita instalar un nuevo controlador de dominio en un servidor Windows Server 2019, ¿qué comando cmdlet de PowerShell permite instalar el rol de Servicios de Dominio de Active Directory (AD)?",
    "opciones": [
     "Add-ADDSRole AD-Domain-Services -IncludeManagementTools",
@@ -297,7 +297,7 @@
   },
   {
    "id": "s220",
-   "tema": 24,
+   "tema": 25,
    "enunciado": "En Windows 11, le piden copiar todo el contenido de un directorio de origen, “C:\\DirectorioA”, en un directorio de destino existente, “C:\\DirectorioB”, de forma recursiva. ¿Qué comando cmdlet de PowerShell le permite hacer lo solicitado?",
    "opciones": [
     "Copy-Item “C:\\DirectorioA\\*” “C:\\DirectorioB” -Recursive",
@@ -312,7 +312,7 @@
   },
   {
    "id": "s2r01",
-   "tema": 24,
+   "tema": 25,
    "enunciado": "En el servidor db01 (RHEL 8.8), se desea añadir de forma persistente una regla que permita el acceso al puerto 3306/TCP solo desde la DMZ 172.19.50.0/27. La zona efectiva del servidor es public. La activación en tiempo de ejecución se realizará posteriormente según el procedimiento estándar. ¿Qué comando añade la regla persistente correcta en la zona public?",
    "opciones": [
     "firewall-cmd --permanent --zone=public --add-rich-rule='rule family=\"ipv4\" address=\"172.19.50.0/27\" port protocol=\"tcp\" port number=\"3306\" accept'",
@@ -328,7 +328,7 @@
   },
   {
    "id": "s2r02",
-   "tema": 30,
+   "tema": 31,
    "enunciado": "¿Qué ajuste de sysctl del kernel resulta adecuado para mitigar ataques de suplantación de IP (IP spoofing) mediante filtrado de ruta inversa en RHEL 8.8?",
    "opciones": [
     "Activar net.ipv4.ip_forward",
@@ -344,7 +344,7 @@
   },
   {
    "id": "s2r03",
-   "tema": 32,
+   "tema": 33,
    "enunciado": "En un equipo Windows 11 de la red de usuarios, necesita añadir una regla de firewall de Windows Defender llamada \"Puerto8443\" para permitir conexiones entrantes TCP al puerto 8443. ¿Cuál es el comando correcto que ejecutaría desde la línea de comandos con privilegios de administrador?",
    "opciones": [
     "netsh advfirewall firewall create rule name=\"Puerto8443\" dir=in action=permit protocol=TCP localport=8443",
@@ -360,7 +360,7 @@
   },
   {
    "id": "s2r04",
-   "tema": 24,
+   "tema": 25,
    "enunciado": "Tras la instalación del nuevo controlador de dominio en Windows Server 2019, se observa que presenta errores de replicación. ¿Qué comando le permitiría obtener un resumen del estado de replicación entre controladores de dominio?",
    "opciones": [
     "dcdiag /q",
@@ -376,7 +376,7 @@
   },
   {
    "id": "s2r05",
-   "tema": 25,
+   "tema": 26,
    "enunciado": "En db01 (RHEL 8.8) existe un grupo de volúmenes LVM2 llamado vg_datos con 200 GiB libres. El volumen lógico lv_contenido (actualmente 500 GiB) contiene un sistema de ficheros XFS montado en /contenido. No hay snapshots activos. Se requiere ampliar la capacidad disponible en /contenido hasta 600 GiB, sin cambiar el punto de montaje ni la estructura del volumen y sin añadir discos nuevos. ¿Cuál es la secuencia de acciones correcta a nivel lógico para realizar la ampliación?",
    "opciones": [
     "Crear un volumen lógico nuevo de 600 GiB, formatearlo y sustituir el actual en /etc/fstab.",

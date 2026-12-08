@@ -70,7 +70,7 @@
   },
   {
    "id": "p05",
-   "tema": 28,
+   "tema": 29,
    "enunciado": "Señale qué afirmación es correcta con respecto a las soluciones de Ciberseguridad proporcionadas por el Centro Criptológico Nacional (CCN):",
    "opciones": [
     "CLARA, protección y trazabilidad del dato.",
@@ -239,7 +239,7 @@
   },
   {
    "id": "p17",
-   "tema": 15,
+   "tema": 16,
    "enunciado": "Según describe METRICA v3 referente al Modelo Entidad/Relación Extendido, el número máximo de ocurrencias de cada tipo de entidad que pueden intervenir en una ocurrencia de la relación que se está tratando se llama:",
    "opciones": [
     "Tipo de correspondencia.",
@@ -253,7 +253,7 @@
   },
   {
    "id": "p18",
-   "tema": 15,
+   "tema": 16,
    "enunciado": "Señale la respuesta correcta relativa al Modelo Entidad/Relación Extendido según establece METRICA v3:",
    "opciones": [
     "Un atributo se define sobre diversos dominios.",
@@ -267,7 +267,7 @@
   },
   {
    "id": "p19",
-   "tema": 15,
+   "tema": 16,
    "enunciado": "Relacionado con las bases de datos, cuál es el significado del término CRUD:",
    "opciones": [
     "Create, Rename, Used and Delete.",
@@ -281,7 +281,7 @@
   },
   {
    "id": "p20",
-   "tema": 16,
+   "tema": 17,
    "enunciado": "Indique, de las siguientes afirmaciones, cuál es verdadera:",
    "opciones": [
     "Un array o vector es un tipo de dato estructurado que permite almacenar un conjunto de datos homogéneo donde cada elemento se almacena de forma consecutiva en memoria.",
@@ -308,7 +308,7 @@
   },
   {
    "id": "p22",
-   "tema": 17,
+   "tema": 18,
    "enunciado": "La cláusula que se utiliza para especificar el criterio de ordenación de la respuesta a una consulta en SQL es:",
    "opciones": [
     "ORDER TO",
@@ -322,7 +322,7 @@
   },
   {
    "id": "p23",
-   "tema": 18,
+   "tema": 19,
    "enunciado": "¿Cuál de las siguientes características NO se corresponde con el modelo orientado a objetos?",
    "opciones": [
     "Abstracción.",
@@ -335,7 +335,7 @@
   },
   {
    "id": "p24",
-   "tema": 18,
+   "tema": 19,
    "enunciado": "¿Cuál de los siguientes términos hace referencia a patrones generales de software para asignación de responsabilidades en el diseño orientado a objetos?",
    "opciones": [
     "OOD",
@@ -348,7 +348,7 @@
   },
   {
    "id": "p25",
-   "tema": 19,
+   "tema": 20,
    "enunciado": "¿Qué es ADO.NET?",
    "opciones": [
     "La web oficial de la Asociación de Deportes Olímpicos.",
@@ -362,7 +362,7 @@
   },
   {
    "id": "p26",
-   "tema": 19,
+   "tema": 20,
    "enunciado": "Indique la respuesta correcta relativa al lenguaje Java 2:",
    "opciones": [
     "Los comentarios multilínea empiezan con //",
@@ -376,7 +376,7 @@
   },
   {
    "id": "p27",
-   "tema": 20,
+   "tema": 21,
    "enunciado": "En una arquitectura cliente/servidor, cuál de las siguientes afirmaciones es INCORRECTA en el ámbito de las arquitecturas multinivel:",
    "opciones": [
     "Mayor flexibilidad y modularidad.",
@@ -390,7 +390,7 @@
   },
   {
    "id": "p28",
-   "tema": 20,
+   "tema": 21,
    "enunciado": "Señale la afirmación correcta con respecto a WSIL:",
    "opciones": [
     "Es un método alternativo al descubrimiento de servicios Web.",
@@ -404,7 +404,7 @@
   },
   {
    "id": "p29",
-   "tema": 21,
+   "tema": 22,
    "enunciado": "¿Cuál de estos elementos permiten definir la presentación y estilos de una página web?",
    "opciones": [
     "CSS",
@@ -417,7 +417,7 @@
   },
   {
    "id": "p30",
-   "tema": 21,
+   "tema": 22,
    "enunciado": "Cuál es una de las restricciones básicas que introduce XHTML referente a la sintaxis de sus etiquetas:",
    "opciones": [
     "Los nombres de las etiquetas y de los atributos se pueden escribir en letras mayúsculas o minúsculas.",
@@ -430,7 +430,7 @@
   },
   {
    "id": "p31",
-   "tema": 22,
+   "tema": 23,
    "enunciado": "Indique cuántos son los principios generales de usabilidad Web definidos por Jakob Nielsen:",
    "opciones": [
     "7",
@@ -444,7 +444,7 @@
   },
   {
    "id": "p32",
-   "tema": 32,
+   "tema": 33,
    "enunciado": "En cuanto a las conexiones de acceso remoto, ¿cuál NO sería una recomendación para mitigar el riesgo?",
    "opciones": [
     "Los privilegios de acceso remoto a recursos por parte del teletrabajador serán los mismos que cuando se trabaja en local.",
@@ -472,7 +472,7 @@
   },
   {
    "id": "p34",
-   "tema": 24,
+   "tema": 25,
    "enunciado": "¿Cuál de los siguientes NO es un algoritmo de planificación utilizado en sistemas Windows y Linux?",
    "opciones": [
     "Algoritmo de agrupación",
@@ -486,7 +486,7 @@
   },
   {
    "id": "p35",
-   "tema": 25,
+   "tema": 26,
    "enunciado": "Señale la opción FALSA respecto a la virtualización del escritorio:",
    "opciones": [
     "Optimiza aspectos como la aceleración de los gráficos, mejorando la experiencia del usuario para que sea similar a la que puede ofrecer un equipo físico.",
@@ -500,7 +500,7 @@
   },
   {
    "id": "p36",
-   "tema": 25,
+   "tema": 26,
    "enunciado": "Una copia de seguridad (backup) diferencial:",
    "opciones": [
     "Realiza una copia fiel de los datos, lo que implica que un archivo eliminado en el origen, también se eliminará en la copia de seguridad.",
@@ -514,7 +514,7 @@
   },
   {
    "id": "p37",
-   "tema": 26,
+   "tema": 27,
    "enunciado": "Señale la respuesta correcta acerca del concepto de Kubernetes:",
    "opciones": [
     "Hace deployment de código fuente y compila tu aplicación.",
@@ -528,7 +528,7 @@
   },
   {
    "id": "p38",
-   "tema": 26,
+   "tema": 27,
    "enunciado": "¿Cuál de los siguientes NO es un protocolo de correo electrónico?",
    "opciones": [
     "IMAP",
@@ -542,7 +542,7 @@
   },
   {
    "id": "p39",
-   "tema": 33,
+   "tema": 34,
    "enunciado": "Dentro de la topología de las redes de área local, aquella que se caracteriza por existir un enlace punto a punto directo entre los Equipos Terminal de Datos (DTE) vecinos que operan en un solo sentido, se denomina:",
    "opciones": [
     "Topología en estrella.",
@@ -555,7 +555,7 @@
   },
   {
    "id": "p40",
-   "tema": 27,
+   "tema": 28,
    "enunciado": "De los siguientes protocolos, ¿cuál se utiliza para administrar dispositivos de una red?",
    "opciones": [
     "SMTP",
@@ -568,7 +568,7 @@
   },
   {
    "id": "p41",
-   "tema": 32,
+   "tema": 33,
    "enunciado": "Los protocolos AAA se descomponen en tres procesos entrelazados. Señale la respuesta correcta:",
    "opciones": [
     "Autenticación, Autorización, Aislamiento.",
@@ -594,7 +594,7 @@
   },
   {
    "id": "p43",
-   "tema": 29,
+   "tema": 30,
    "enunciado": "¿Qué es una red POLAN?",
    "opciones": [
     "Es un tipo de red que permite la conexión de dispositivos en una zona geográfica extensa.",
@@ -608,7 +608,7 @@
   },
   {
    "id": "p44",
-   "tema": 29,
+   "tema": 30,
    "enunciado": "¿Cuál de estos tipos de cable NO ofrece ningún tipo de apantallamiento?",
    "opciones": [
     "FTP",
@@ -622,7 +622,7 @@
   },
   {
    "id": "p45",
-   "tema": 30,
+   "tema": 31,
    "enunciado": "¿Cuál de los siguientes NO es un protocolo de nivel de Red (OSI nivel 3)?",
    "opciones": [
     "BGP",
@@ -636,7 +636,7 @@
   },
   {
    "id": "p46",
-   "tema": 30,
+   "tema": 31,
    "enunciado": "¿Cuál es la el prefijo de dirección de Multicast en IPv6?",
    "opciones": [
     "::1/128",
@@ -650,7 +650,7 @@
   },
   {
    "id": "p47",
-   "tema": 31,
+   "tema": 32,
    "enunciado": "¿Qué información NO contiene un certificado SSL/TLS?",
    "opciones": [
     "El nombre de dominio asociado al certificado emitido.",
@@ -664,7 +664,7 @@
   },
   {
    "id": "p48",
-   "tema": 31,
+   "tema": 32,
    "enunciado": "¿Qué parte de un certificado de sitio web necesita un navegador para establecer una conexión segura HTTPS?",
    "opciones": [
     "La clave pública del certificado del sitio web, para que el navegador descifre los mensajes enviados por ese sitio web.",
@@ -678,7 +678,7 @@
   },
   {
    "id": "p49",
-   "tema": 32,
+   "tema": 33,
    "enunciado": "¿Cuál de las siguientes Guias de Seguridad CCN-STIC trata sobre la “Seguridad en Redes Privadas Virtuales”?",
    "opciones": [
     "837",
@@ -691,7 +691,7 @@
   },
   {
    "id": "p50",
-   "tema": 32,
+   "tema": 33,
    "enunciado": "De los siguientes protocolos de seguridad, indique cuál es el más empleado por las VPN de nivel de transporte:",
    "opciones": [
     "TLS",
@@ -705,7 +705,7 @@
   },
   {
    "id": "pr01",
-   "tema": 28,
+   "tema": 29,
    "enunciado": "Señale la respuesta INCORRECTA con respecto al ataque KRACK:",
    "opciones": [
     "Son las siglas de \"Key Reinstallation Attack\".",
@@ -721,7 +721,7 @@
   },
   {
    "id": "pr02",
-   "tema": 26,
+   "tema": 27,
    "enunciado": "En Linux, ¿qué es LXC?",
    "opciones": [
     "Es una tecnología de virtualización en el nivel de sistema operativo para Linux.",
@@ -736,7 +736,7 @@
   },
   {
    "id": "pr03",
-   "tema": 28,
+   "tema": 29,
    "enunciado": "¿Cuál de las siguientes herramientas se utiliza para la detección y prevención de intrusiones (HIDS)?",
    "opciones": [
     "OSSEC",
@@ -750,7 +750,7 @@
   },
   {
    "id": "pr04",
-   "tema": 33,
+   "tema": 34,
    "enunciado": "Indique la respuesta correcta respecto a correspondencia entre los grupos de trabajo de la familia IEEE 802 y su nomenclatura:",
    "opciones": [
     "802.1 – Ethernet",
@@ -765,7 +765,7 @@
   },
   {
    "id": "pr05",
-   "tema": 30,
+   "tema": 31,
    "enunciado": "Señale cuál es el valor del campo Tipo del protocolo ICMPv6 cuyo mensaje de error es “Paquete demasiado Grande”:",
    "opciones": [
     "2",

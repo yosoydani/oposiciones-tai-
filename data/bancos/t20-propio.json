@@ -1,791 +1,791 @@
 {
-  "titulo": "Tema 20 · test",
-  "fuente": "propio",
-  "tema": 20,
-  "convocatoria": null,
-  "minutos": 45,
-  "origen": "Doc «Tema 20. Arquitectura cliente/servidor, multicapa y servicios web»: test del doc (01-20) y preguntas nuevas sobre su contenido (21-60)",
-  "actualizado": "2026-11-12",
-  "preguntas": [
-    {
-      "id": "01",
-      "tema": 20,
-      "enunciado": "En el modelo cliente/servidor, ¿quién inicia la comunicación?",
-      "opciones": [
-        "El servidor",
-        "El cliente",
-        "El middleware",
-        "Cualquiera de los dos indistintamente"
-      ],
-      "correcta": 1,
-      "explicacion": "En C/S **el cliente inicia** la petición y el **servidor espera** de forma pasiva, la procesa y responde. El middleware solo intermedia y, si cualquiera pudiera iniciar, sería un modelo *peer-to-peer*."
-    },
-    {
-      "id": "02",
-      "tema": 20,
-      "enunciado": "En una arquitectura de tres niveles, la lógica de negocio reside en:",
-      "opciones": [
-        "El cliente",
-        "El servidor de base de datos",
-        "El servidor de aplicaciones",
-        "El servidor DNS"
-      ],
-      "correcta": 2,
-      "explicacion": "En 3 niveles, la presentación está en el cliente, la **lógica de negocio en el servidor de aplicaciones** y los datos en el SGBD. Poner la lógica en el cliente o en la BD (procedimientos almacenados) es propio de las variantes de 2 niveles; el DNS solo resuelve nombres."
-    },
-    {
-      "id": "03",
-      "tema": 20,
-      "enunciado": "Un cliente ligero (*thin client*) se caracteriza porque:",
-      "opciones": [
-        "Incluye la lógica de negocio y datos locales",
-        "Requiere instalación en cada puesto",
-        "Puede trabajar sin conexión",
-        "Solo se encarga de la presentación"
-      ],
-      "correcta": 3,
-      "explicacion": "El **cliente ligero solo se encarga de la presentación** (un navegador, un terminal VDI) y la lógica está en el servidor. Las otras tres opciones describen al **cliente pesado**: lógica y datos locales, instalación en cada puesto y trabajo sin conexión."
-    },
-    {
-      "id": "04",
-      "tema": 20,
-      "enunciado": "El middleware orientado a mensajes (MOM) se caracteriza por:",
-      "opciones": [
-        "Comunicación síncrona bloqueante",
-        "Comunicación asíncrona mediante colas",
-        "Invocación de métodos de objetos remotos",
-        "Acceso uniforme a bases de datos"
-      ],
-      "correcta": 1,
-      "explicacion": "El **MOM** comunica de forma **asíncrona mediante colas** y desacopla emisor y receptor en el tiempo. La comunicación síncrona es la del RPC, la invocación de objetos remotos es la del ORB (CORBA, RMI) y el acceso uniforme a BD es el de ODBC/JDBC."
-    },
-    {
-      "id": "05",
-      "tema": 20,
-      "enunciado": "En RPC, el proceso de empaquetar los parámetros para enviarlos por la red se denomina:",
-      "opciones": [
-        "*Marshalling*",
-        "*Binding*",
-        "*Caching*",
-        "*Hashing*"
-      ],
-      "correcta": 0,
-      "explicacion": "El ***marshalling*** (aplanamiento o serialización) lo hace el *stub* del cliente; el inverso, en el servidor, es el *unmarshalling*. El *binding* es el enlace entre cliente y servidor, y *caching* y *hashing* no tienen relación con el envío de parámetros."
-    },
-    {
-      "id": "06",
-      "tema": 20,
-      "enunciado": "El protocolo de CORBA para la comunicación entre ORB sobre TCP/IP es:",
-      "opciones": [
-        "JRMP",
-        "IIOP",
-        "AMQP",
-        "MQTT"
-      ],
-      "correcta": 1,
-      "explicacion": "**IIOP** (*Internet Inter-ORB Protocol*) es GIOP sobre TCP/IP. JRMP es el protocolo nativo de Java RMI, y AMQP y MQTT son protocolos de mensajería."
-    },
-    {
-      "id": "07",
-      "tema": 20,
-      "enunciado": "Además del `Envelope`, ¿qué elemento es obligatorio en un mensaje SOAP?",
-      "opciones": [
-        "`Header`",
-        "`Fault`",
-        "`Body`",
-        "`Attachment`"
-      ],
-      "correcta": 2,
-      "explicacion": "Son obligatorios **`Envelope` y `Body`**. El `Header` es opcional, `Fault` solo aparece dentro del Body cuando hay un error y `Attachment` no es un elemento de SOAP (los adjuntos se envían con MTOM/XOP)."
-    },
-    {
-      "id": "08",
-      "tema": 20,
-      "enunciado": "En WSDL 2.0, el elemento `portType` de WSDL 1.1 pasa a llamarse:",
-      "opciones": [
-        "`endpoint`",
-        "`service`",
-        "`binding`",
-        "`interface`"
-      ],
-      "correcta": 3,
-      "explicacion": "En WSDL 2.0, **`portType` → `interface`** y `port` → `endpoint`; además desaparece `message`. `service` y `binding` conservan su nombre. El distractor típico es `endpoint`, que sustituye a `port`, no a `portType`."
-    },
-    {
-      "id": "09",
-      "tema": 20,
-      "enunciado": "El tipo de contenido HTTP de un mensaje SOAP 1.2 es:",
-      "opciones": [
-        "`text/xml`",
-        "`application/soap+xml`",
-        "`application/json`",
-        "`multipart/related`"
-      ],
-      "correcta": 1,
-      "explicacion": "SOAP 1.2 usa **`application/soap+xml`** (con el parámetro `action`). `text/xml` con la cabecera `SOAPAction` es de SOAP 1.1, `application/json` es lo habitual en REST y `multipart/related` se usa para mensajes con adjuntos."
-    },
-    {
-      "id": "10",
-      "tema": 20,
-      "enunciado": "¿Cuál de las restricciones de REST es opcional?",
-      "opciones": [
-        "Sin estado",
-        "Cacheable",
-        "Código bajo demanda",
-        "Sistema en capas"
-      ],
-      "correcta": 2,
-      "explicacion": "El **código bajo demanda** (*code on demand*, el servidor envía código ejecutable como JavaScript) es **la única restricción opcional** de las definidas por Fielding. Sin estado, cacheable y sistema en capas son obligatorias."
-    },
-    {
-      "id": "11",
-      "tema": 20,
-      "enunciado": "¿Qué método HTTP no es ni seguro ni idempotente?",
-      "opciones": [
-        "GET",
-        "PUT",
-        "DELETE",
-        "POST"
-      ],
-      "correcta": 3,
-      "explicacion": "**POST** no es seguro (modifica el estado) ni idempotente (repetirlo crea un recurso nuevo cada vez). GET es seguro e idempotente; PUT y DELETE son idempotentes, aunque no seguros."
-    },
-    {
-      "id": "12",
-      "tema": 20,
-      "enunciado": "Tras crear correctamente un recurso con POST, la API REST debería responder:",
-      "opciones": [
-        "200 OK",
-        "201 Created",
-        "202 Accepted",
-        "204 No Content"
-      ],
-      "correcta": 1,
-      "explicacion": "**201 Created**, con la URI del nuevo recurso en la cabecera **`Location`**. 200 es un éxito genérico, 202 indica que la petición se ha aceptado para procesarla de forma asíncrona y 204, éxito sin cuerpo de respuesta (por ejemplo, tras un DELETE)."
-    },
-    {
-      "id": "13",
-      "tema": 20,
-      "enunciado": "Un usuario autenticado intenta acceder a un recurso para el que no tiene permiso. El código adecuado es:",
-      "opciones": [
-        "403",
-        "401",
-        "404",
-        "407"
-      ],
-      "correcta": 0,
-      "explicacion": "**403 Forbidden** = **autenticado pero sin permiso**. 401 Unauthorized significa que **falta autenticarse** (a pesar de su nombre), 404 que el recurso no existe y 407 que hay que autenticarse ante un *proxy*."
-    },
-    {
-      "id": "14",
-      "tema": 20,
-      "enunciado": "HTTP/3 se apoya en:",
-      "opciones": [
-        "TCP",
-        "SCTP",
-        "QUIC sobre UDP",
-        "TLS sobre TCP"
-      ],
-      "correcta": 2,
-      "explicacion": "**HTTP/3** (RFC 9114) funciona sobre **QUIC, que va sobre UDP**, y así evita el bloqueo de cabeza de línea del transporte. HTTP/1.1 y HTTP/2 usan TCP (con TLS en HTTPS); SCTP no se usa para HTTP."
-    },
-    {
-      "id": "15",
-      "tema": 20,
-      "enunciado": "gRPC utiliza:",
-      "opciones": [
-        "HTTP/2 y Protocol Buffers",
-        "HTTP/1.1 y XML",
-        "WebSocket y JSON",
-        "AMQP y Avro"
-      ],
-      "correcta": 0,
-      "explicacion": "gRPC usa **HTTP/2** como transporte y **Protocol Buffers** (binario) para serializar, con el contrato en ficheros `.proto`. XML es propio de SOAP, JSON de REST y GraphQL, y AMQP es un protocolo de mensajería."
-    },
-    {
-      "id": "16",
-      "tema": 20,
-      "enunciado": "En GraphQL, la operación que modifica datos es:",
-      "opciones": [
-        "`query`",
-        "`subscription`",
-        "`fragment`",
-        "`mutation`"
-      ],
-      "correcta": 3,
-      "explicacion": "**`mutation`** es la operación de escritura. `query` lee, `subscription` recibe notificaciones en tiempo real y `fragment` no es una operación, sino un trozo reutilizable de selección de campos."
-    },
-    {
-      "id": "17",
-      "tema": 20,
-      "enunciado": "Al establecer una conexión WebSocket, el servidor acepta el cambio de protocolo con el código:",
-      "opciones": [
-        "200",
-        "101",
-        "301",
-        "426"
-      ],
-      "correcta": 1,
-      "explicacion": "El cliente envía una petición HTTP con `Upgrade: websocket` y el servidor responde **101 Switching Protocols**. 200 es éxito normal, 301 redirección permanente y 426 *Upgrade Required* indica que el cliente debe cambiar de protocolo, no que se acepta el cambio."
-    },
-    {
-      "id": "18",
-      "tema": 20,
-      "enunciado": "OAuth 2.0 es un marco para:",
-      "opciones": [
-        "La autenticación de usuarios",
-        "El cifrado del canal",
-        "La autorización delegada",
-        "La firma de documentos XML"
-      ],
-      "correcta": 2,
-      "explicacion": "**OAuth 2.0 es un marco de autorización delegada**: emite *access tokens* para que un cliente acceda a recursos en nombre del usuario. La autenticación la añade **OpenID Connect**, el cifrado del canal es TLS y la firma XML es XML Signature (WS-Security). Truco: OAuth **autoriza**, OIDC **autentica**."
-    },
-    {
-      "id": "19",
-      "tema": 20,
-      "enunciado": "El patrón de microservicios que deja de llamar temporalmente a un servicio que falla para evitar fallos en cascada es:",
-      "opciones": [
-        "Saga",
-        "CQRS",
-        "*Strangler fig*",
-        "*Circuit breaker*"
-      ],
-      "correcta": 3,
-      "explicacion": "El ***circuit breaker*** pasa a estado **abierto** ante fallos repetidos y deja de llamar al servicio; después prueba en semiabierto y vuelve a cerrado si funciona. Saga gestiona transacciones distribuidas, CQRS separa lectura y escritura y *Strangler fig* sirve para migrar un monolito."
-    },
-    {
-      "id": "20",
-      "tema": 20,
-      "enunciado": "Los servicios web de la Plataforma de Intermediación de Datos de la AGE siguen el protocolo:",
-      "opciones": [
-        "SCSP",
-        "SIR",
-        "CORBA",
-        "GraphQL"
-      ],
-      "correcta": 0,
-      "explicacion": "La PID usa el protocolo **SCSP** (*Sustitución de Certificados en Soporte Papel*), con servicios web **SOAP** firmados con WS-Security. SIR es el Sistema de Interconexión de Registros, y CORBA y GraphQL no se usan en la PID."
-    },
-    {
-      "id": "21",
-      "tema": 20,
-      "enunciado": "¿Cuál de los siguientes es un inconveniente típico del modelo cliente/servidor?",
-      "opciones": [
-        "El control de los datos y de la seguridad queda centralizado",
-        "Permite integrar plataformas heterogéneas",
-        "El servidor puede convertirse en un punto único de fallo y en un cuello de botella",
-        "Los cambios se hacen en el servidor, lo que simplifica el mantenimiento"
-      ],
-      "correcta": 2,
-      "explicacion": "El principal inconveniente es que el **servidor es un punto único de fallo** y un posible **cuello de botella**, además de la congestión de red y la dependencia de la conexión. El control centralizado, la integración de plataformas heterogéneas y el mantenimiento en el servidor son ventajas."
-    },
-    {
-      "id": "22",
-      "tema": 20,
-      "enunciado": "Un servidor que atiende cada petición en un hilo o proceso distinto (o mediante un *pool*) mientras sigue aceptando otras se denomina:",
-      "opciones": [
-        "Iterativo",
-        "Sin estado",
-        "Concurrente",
-        "*Peer-to-peer*"
-      ],
-      "correcta": 2,
-      "explicacion": "Un servidor **concurrente** atiende varias peticiones a la vez con hilos, procesos o un *pool*. El **iterativo** atiende una petición cada vez. Ser con estado o sin estado es otra clasificación distinta (si recuerda la sesión), y P2P es un modelo sin servidor central."
-    },
-    {
-      "id": "23",
-      "tema": 20,
-      "enunciado": "Señale cuál NO es uno de los cinco modelos de reparto cliente/servidor definidos por Gartner:",
-      "opciones": [
-        "Presentación remota",
-        "Lógica distribuida",
-        "Gestión de datos remota",
-        "Replicación de datos"
-      ],
-      "correcta": 3,
-      "explicacion": "Los cinco modelos de **Gartner (1995)** son: **presentación distribuida, presentación remota, lógica distribuida, gestión de datos remota y base de datos distribuida**. La «replicación de datos» no es uno de ellos."
-    },
-    {
-      "id": "24",
-      "tema": 20,
-      "enunciado": "En el modelo *peer-to-peer* (P2P):",
-      "opciones": [
-        "Un servidor central reparte las peticiones entre los clientes",
-        "Solo el servidor puede iniciar la comunicación",
-        "Los clientes se conectan siempre a través de un ESB",
-        "Todos los nodos actúan a la vez como clientes y como servidores, sin servidor central"
-      ],
-      "correcta": 3,
-      "explicacion": "En **P2P** todos los nodos son **a la vez cliente y servidor** y no hay servidor central (BitTorrent, *blockchain*). Un servidor central es propio del modelo C/S y el ESB es una pieza de integración de SOA."
-    },
-    {
-      "id": "25",
-      "tema": 20,
-      "enunciado": "Un servidor sin estado (*stateless*), como un servicio REST:",
-      "opciones": [
-        "Recuerda la sesión de cada cliente entre una petición y la siguiente",
-        "No guarda información de la sesión entre peticiones, lo que facilita escalar",
-        "Solo puede atender una petición cada vez",
-        "No puede acceder a una base de datos"
-      ],
-      "correcta": 1,
-      "explicacion": "Un servidor **sin estado** no conserva datos de sesión entre peticiones: cada una lleva toda la información necesaria, así que cualquier instancia puede atenderla y el sistema **escala mejor**. Recordar la sesión es lo propio del servidor con estado; atender una petición cada vez es ser iterativo."
-    },
-    {
-      "id": "26",
-      "tema": 20,
-      "enunciado": "En arquitecturas de software, el término inglés *tier* se refiere a:",
-      "opciones": [
-        "Una capa lógica de la aplicación, como la presentación o el negocio",
-        "Un patrón de diseño para separar modelo, vista y controlador",
-        "Un protocolo de comunicación entre capas",
-        "Un nivel físico: la máquina o el proceso en que se despliega una parte de la aplicación"
-      ],
-      "correcta": 3,
-      "explicacion": "Un ***tier*** es un **nivel físico** (dónde se despliega); un ***layer*** es una **capa lógica** (presentación, negocio y datos). En el examen se usa «capa» para ambos, pero conviene distinguirlos: una aplicación de 3 capas lógicas puede desplegarse en 2 niveles físicos."
-    },
-    {
-      "id": "27",
-      "tema": 20,
-      "enunciado": "¿Cuál es un inconveniente característico de la arquitectura de 2 niveles frente a la de 3?",
-      "opciones": [
-        "Mayor tráfico de red entre los niveles",
-        "Más puntos de fallo en la infraestructura",
-        "Mayor complejidad de despliegue y operación",
-        "Escalabilidad limitada, porque cada cliente mantiene su propia conexión con la base de datos"
-      ],
-      "correcta": 3,
-      "explicacion": "En **2 niveles** cada cliente abre su conexión con el SGBD, lo que **limita la escalabilidad**; además, actualizar la lógica obliga a redistribuir el cliente a cada puesto. Más tráfico entre niveles, más puntos de fallo y más complejidad son los inconvenientes de las arquitecturas de **3 y n niveles**."
-    },
-    {
-      "id": "28",
-      "tema": 20,
-      "enunciado": "En la variante de «servidor pesado» de la arquitectura de 2 niveles, la lógica de negocio se sitúa:",
-      "opciones": [
-        "En la aplicación instalada en el puesto del cliente",
-        "En procedimientos almacenados y *triggers* del SGBD",
-        "En un servidor de aplicaciones intermedio",
-        "En el código JavaScript del navegador"
-      ],
-      "correcta": 1,
-      "explicacion": "Con **servidor pesado** la lógica está en el **SGBD**, en **procedimientos almacenados y *triggers***. Si está en la aplicación del puesto es la variante de **cliente pesado**, y un servidor de aplicaciones intermedio ya sería una arquitectura de 3 niveles."
-    },
-    {
-      "id": "29",
-      "tema": 20,
-      "enunciado": "Una aplicación SPA hecha con Angular o React, que se ejecuta en el navegador y obtiene los datos de una API, se considera un cliente:",
-      "opciones": [
-        "Enriquecido o híbrido (RIA)",
-        "Ligero, porque solo muestra la información",
-        "Pesado, porque debe instalarse en cada puesto",
-        "Tonto, conectado a un *mainframe*"
-      ],
-      "correcta": 0,
-      "explicacion": "Las **SPA, RIA y PWA** son clientes **enriquecidos o híbridos**: interfaz rica en el navegador con **lógica de presentación en JavaScript** y datos por API, sin instalación. No son ligeros puros (llevan lógica en el cliente) ni pesados (no se instalan en cada puesto)."
-    },
-    {
-      "id": "30",
-      "tema": 20,
-      "enunciado": "En un balanceador de carga, las sesiones persistentes (*sticky sessions*) consisten en:",
-      "opciones": [
-        "Repartir las peticiones por turnos entre los servidores (*round robin*)",
-        "Enviar cada petición al servidor con menos conexiones abiertas",
-        "Guardar la sesión en una base de datos compartida por todos los servidores",
-        "Enviar todas las peticiones de un mismo usuario al mismo servidor"
-      ],
-      "correcta": 3,
-      "explicacion": "Con ***sticky sessions*** el balanceador **mantiene a cada usuario en el mismo servidor**, útil cuando la sesión está en memoria de ese servidor. *Round robin* y «menos conexiones» son algoritmos de reparto, y guardar la sesión en un almacén compartido es justo la alternativa que evita necesitar sesiones persistentes."
-    },
-    {
-      "id": "31",
-      "tema": 20,
-      "enunciado": "ODBC, JDBC y ADO.NET son ejemplos de middleware:",
-      "opciones": [
-        "De acceso a datos",
-        "Orientado a mensajes (MOM)",
-        "Orientado a objetos (ORB)",
-        "De monitores de transacciones"
-      ],
-      "correcta": 0,
-      "explicacion": "Son **middleware de acceso a datos**: ofrecen una API común para trabajar con distintos SGBD. Ejemplos de MOM son JMS, RabbitMQ o Kafka; de ORB, CORBA y Java RMI; y de monitores de transacciones, CICS y Tuxedo."
-    },
-    {
-      "id": "32",
-      "tema": 20,
-      "enunciado": "El registro de Java RMI (`rmiregistry`) escucha por defecto en el puerto:",
-      "opciones": [
-        "1521",
-        "1099",
-        "8080",
-        "443"
-      ],
-      "correcta": 1,
-      "explicacion": "El **registro RMI** usa por defecto el puerto **1099**. 1521 es el puerto habitual del *listener* de Oracle, 8080 el típico de servidores de aplicaciones o Tomcat en desarrollo y 443 el de HTTPS."
-    },
-    {
-      "id": "33",
-      "tema": 20,
-      "enunciado": "En RPC, la interfaz a partir de la cual se generan el *stub* del cliente y el *skeleton* del servidor se describe con:",
-      "opciones": [
-        "Una DTD",
-        "Un esquema JSON Schema",
-        "Una hoja XSLT",
-        "Un IDL (*Interface Definition Language*)"
-      ],
-      "correcta": 3,
-      "explicacion": "La interfaz remota se describe con un **IDL** y de ella se generan *stubs* y *skeletons* (por ejemplo, el IDL de OMG en CORBA). DTD y JSON Schema validan documentos XML o JSON, y XSLT transforma XML."
-    },
-    {
-      "id": "34",
-      "tema": 20,
-      "enunciado": "En una llamada RPC, si el cliente reenvía la petición hasta recibir respuesta y el servidor no filtra los duplicados, la semántica de invocación resultante es:",
-      "opciones": [
-        "Como mucho una vez",
-        "Al menos una vez",
-        "Exactamente una vez",
-        "Quizás"
-      ],
-      "correcta": 1,
-      "explicacion": "Al **reintentar sin filtrar duplicados**, el procedimiento se ejecuta una o varias veces: semántica **al menos una vez** (válida solo para operaciones idempotentes). «Como mucho una vez» exige que el servidor detecte duplicados, «exactamente una vez» es el ideal y «quizás» no reintenta."
-    },
-    {
-      "id": "35",
-      "tema": 20,
-      "enunciado": "¿Qué protocolo de mensajería ligero, normalizado por OASIS, está pensado especialmente para dispositivos IoT?",
-      "opciones": [
-        "AMQP",
-        "MQTT",
-        "STOMP",
-        "IIOP"
-      ],
-      "correcta": 1,
-      "explicacion": "**MQTT** es el protocolo ligero de publicación/suscripción para **IoT**, estándar de OASIS. AMQP es el estándar general de mensajería (OASIS e ISO/IEC 19464, el de RabbitMQ), STOMP es un protocolo de texto e IIOP es el de CORBA."
-    },
-    {
-      "id": "36",
-      "tema": 20,
-      "enunciado": "CICS de IBM y Tuxedo de Oracle son ejemplos de:",
-      "opciones": [
-        "Middleware orientado a mensajes",
-        "Buses de servicio empresarial (ESB)",
-        "Monitores de transacciones (TP)",
-        "Intermediarios de objetos (ORB)"
-      ],
-      "correcta": 2,
-      "explicacion": "**CICS** y **Tuxedo** son **monitores de transacciones (TP)**, que coordinan transacciones distribuidas (estándar X/Open XA). Ejemplos de MOM son IBM MQ o RabbitMQ; de ESB, MuleSoft o WSO2; y de ORB, CORBA."
-    },
-    {
-      "id": "37",
-      "tema": 20,
-      "enunciado": "En la composición de servicios, ¿cómo se llama el enfoque en el que un coordinador central, por ejemplo un proceso WS-BPEL, dirige la secuencia de llamadas?",
-      "opciones": [
-        "Orquestación",
-        "Coreografía",
-        "Mediación",
-        "Federación"
-      ],
-      "correcta": 0,
-      "explicacion": "En la **orquestación** un **coordinador central** dirige el proceso (WS-BPEL). En la **coreografía** no hay director: cada servicio reacciona a eventos (WS-CDL, arquitecturas de eventos). Truco: la orquesta tiene director; en una coreografía cada bailarín sabe su papel."
-    },
-    {
-      "id": "38",
-      "tema": 20,
-      "enunciado": "¿Qué característica es propia de los microservicios frente a la SOA clásica?",
-      "opciones": [
-        "La comunicación pasa por un ESB «inteligente» que transforma los mensajes",
-        "Los servicios son de grano grueso, a escala de toda la empresa",
-        "Cada servicio gestiona su propia base de datos",
-        "El gobierno de los servicios está centralizado"
-      ],
-      "correcta": 2,
-      "explicacion": "Los microservicios siguen el principio de **una base de datos por servicio** (*database per service*), con despliegue independiente y gobierno descentralizado, y prefieren «extremos inteligentes, tuberías tontas». El ESB inteligente, el grano grueso y el gobierno centralizado son rasgos de la **SOA clásica**."
-    },
-    {
-      "id": "39",
-      "tema": 20,
-      "enunciado": "El patrón Saga en microservicios sirve para:",
-      "opciones": [
-        "Cortar las llamadas a un servicio que falla para evitar fallos en cascada",
-        "Separar el modelo de escritura del modelo de lectura",
-        "Migrar un monolito sustituyendo sus funciones poco a poco",
-        "Gestionar una transacción distribuida como una secuencia de transacciones locales con compensaciones, en lugar de usar 2PC"
-      ],
-      "correcta": 3,
-      "explicacion": "Una **Saga** encadena **transacciones locales** y, si una falla, ejecuta **transacciones de compensación** para deshacer las anteriores; evita la confirmación en dos fases (2PC). Cortar llamadas es el *circuit breaker*, separar lectura y escritura es CQRS y migrar poco a poco es *Strangler fig*."
-    },
-    {
-      "id": "40",
-      "tema": 20,
-      "enunciado": "El patrón CQRS consiste en:",
-      "opciones": [
-        "Separar el modelo de escritura (comandos) del modelo de lectura (consultas)",
-        "Guardar el estado de la aplicación como una secuencia de eventos",
-        "Ofrecer un punto de entrada único para todas las peticiones",
-        "Registrar dinámicamente las instancias de cada servicio"
-      ],
-      "correcta": 0,
-      "explicacion": "**CQRS** (*Command Query Responsibility Segregation*) **separa escritura y lectura** en modelos distintos. Guardar el estado como eventos es *event sourcing* (que a menudo se combina con CQRS), el punto de entrada único es el API Gateway y el registro de instancias es el descubrimiento de servicios."
-    },
-    {
-      "id": "41",
-      "tema": 20,
-      "enunciado": "Según el teorema CAP, cuando se produce una partición de red, un sistema distribuido debe elegir entre:",
-      "opciones": [
-        "Consistencia y tolerancia a particiones",
-        "Disponibilidad y baja latencia",
-        "Consistencia y disponibilidad",
-        "Atomicidad y durabilidad"
-      ],
-      "correcta": 2,
-      "explicacion": "El **teorema CAP** (Brewer) dice que no se pueden garantizar a la vez consistencia, disponibilidad y tolerancia a particiones; como la partición ya ha ocurrido, hay que **elegir entre C y A**. En microservicios se suele aceptar la consistencia eventual (BASE). Atomicidad y durabilidad son propiedades ACID."
-    },
-    {
-      "id": "42",
-      "tema": 20,
-      "enunciado": "El patrón *Strangler fig* se utiliza para:",
-      "opciones": [
-        "Limitar el número de peticiones que puede hacer cada cliente",
-        "Comunicar los servicios mediante *sidecars* en una *service mesh*",
-        "Agregar las respuestas de varios servicios para un tipo de cliente concreto",
-        "Migrar un monolito sustituyendo sus funciones por servicios nuevos de forma gradual"
-      ],
-      "correcta": 3,
-      "explicacion": "***Strangler fig*** (higuera estranguladora) **migra un monolito poco a poco**: las funciones nuevas o reescritas se desvían a servicios nuevos hasta que el monolito desaparece. Limitar peticiones es *rate limiting*, los *sidecars* son de la *service mesh* y la agregación por tipo de cliente es el BFF."
-    },
-    {
-      "id": "43",
-      "tema": 20,
-      "enunciado": "En un bloque de la cabecera SOAP, el atributo `mustUnderstand` con valor verdadero indica que:",
-      "opciones": [
-        "El bloque es opcional y puede ignorarse si no se entiende",
-        "El mensaje debe cifrarse con WS-Security",
-        "El nodo destinatario debe procesar ese bloque y, si no lo entiende, devolver un Fault",
-        "El cuerpo del mensaje debe validarse contra el WSDL"
-      ],
-      "correcta": 2,
-      "explicacion": "Con **`mustUnderstand`** a verdadero, el nodo al que va dirigido el bloque **está obligado a procesarlo**; si no sabe hacerlo, debe responder con un **Fault de tipo MustUnderstand**. Sin ese atributo, el bloque puede ignorarse. No tiene relación con el cifrado ni con la validación."
-    },
-    {
-      "id": "44",
-      "tema": 20,
-      "enunciado": "En SOAP 1.2, el código de Fault que indica que el error se debe a un mensaje incorrecto enviado por el emisor es:",
-      "opciones": [
-        "`Client`",
-        "`Receiver`",
-        "`Sender`",
-        "`VersionMismatch`"
-      ],
-      "correcta": 2,
-      "explicacion": "En **SOAP 1.2** el error del emisor es **`Sender`** y el del receptor, `Receiver`; en SOAP 1.1 se llamaban `Client` y `Server` (de ahí el distractor). `VersionMismatch` indica un espacio de nombres de Envelope no válido."
-    },
-    {
-      "id": "45",
-      "tema": 20,
-      "enunciado": "¿Qué estilo y codificación de mensajes SOAP recomienda el WS-I Basic Profile para la interoperabilidad?",
-      "opciones": [
-        "*RPC/encoded*",
-        "*Document/literal*",
-        "*Document/encoded*",
-        "*RPC/SOAP-ENC*"
-      ],
-      "correcta": 1,
-      "explicacion": "El **WS-I Basic Profile** recomienda **document/literal** (y su variante *wrapped*), porque el cuerpo se valida directamente contra el XSD. La codificación *encoded* (SOAP Encoding) daba problemas de interoperabilidad y el perfil la excluye."
-    },
-    {
-      "id": "46",
-      "tema": 20,
-      "enunciado": "En WSDL, ¿qué elemento indica el protocolo y el formato concretos (por ejemplo, SOAP sobre HTTP) con que se invocan las operaciones?",
-      "opciones": [
-        "`binding`",
-        "`portType`",
-        "`types`",
-        "`message`"
-      ],
-      "correcta": 0,
-      "explicacion": "El **`binding`** une la interfaz abstracta con un **protocolo y formato concretos**. `portType` (en 2.0, `interface`) es el conjunto abstracto de operaciones, `types` los tipos XSD y `message`, los mensajes intercambiados (desaparece en WSDL 2.0)."
-    },
-    {
-      "id": "47",
-      "tema": 20,
-      "enunciado": "En un registro UDDI, la información técnica de un servicio, como la referencia a su WSDL, corresponde a las:",
-      "opciones": [
-        "Páginas blancas",
-        "Páginas amarillas",
-        "Páginas azules",
-        "Páginas verdes"
-      ],
-      "correcta": 3,
-      "explicacion": "UDDI organiza la información en **páginas blancas** (datos de la empresa), **amarillas** (clasificación por categorías) y **verdes** (información **técnica**, con la referencia al WSDL). No existen páginas azules."
-    },
-    {
-      "id": "48",
-      "tema": 20,
-      "enunciado": "¿Cuál es la principal diferencia entre proteger un servicio SOAP con TLS y hacerlo con WS-Security?",
-      "opciones": [
-        "WS-Security protege el mensaje de extremo a extremo aunque pase por intermediarios; TLS solo protege el canal punto a punto",
-        "TLS protege el mensaje de extremo a extremo; WS-Security solo protege el canal",
-        "WS-Security solo cifra las cabeceras HTTP del mensaje",
-        "TLS firma el documento XML con XML Signature"
-      ],
-      "correcta": 0,
-      "explicacion": "**WS-Security** firma (XML Signature) y cifra (XML Encryption) **el propio mensaje**, así que la protección se mantiene **extremo a extremo** aunque pase por intermediarios. **TLS** cifra **el canal** entre dos puntos: en cada intermediario el mensaje queda en claro."
-    },
-    {
-      "id": "49",
-      "tema": 20,
-      "enunciado": "Según su definición original, REST es:",
-      "opciones": [
-        "Un protocolo de mensajería normalizado por el W3C",
-        "Un estándar de OASIS para describir servicios web",
-        "Un formato de intercambio de datos basado en JSON",
-        "Un estilo arquitectónico, definido por Roy Fielding en su tesis doctoral de 2000"
-      ],
-      "correcta": 3,
-      "explicacion": "**REST es un estilo arquitectónico**, no un protocolo ni un estándar, definido por **Roy Fielding** en su **tesis de 2000**. El protocolo del W3C es SOAP, el estándar de OASIS para el registro es UDDI y JSON es solo una de las posibles representaciones."
-    },
-    {
-      "id": "50",
-      "tema": 20,
-      "enunciado": "En REST, el principio HATEOAS significa que:",
-      "opciones": [
-        "El servidor guarda el estado de la sesión de cada cliente",
-        "Las respuestas indican si pueden almacenarse en caché",
-        "Las respuestas incluyen enlaces a las acciones y recursos relacionados que el cliente puede usar",
-        "El servidor puede enviar código ejecutable al cliente"
-      ],
-      "correcta": 2,
-      "explicacion": "**HATEOAS** (*Hypermedia As The Engine Of Application State*) hace que la **respuesta incluya enlaces** a las acciones posibles, de modo que el cliente navega por la API sin conocer las URI de antemano. Es parte de la interfaz uniforme y el nivel 3 del modelo de Richardson. Las demás opciones son otras restricciones (o su contrario)."
-    },
-    {
-      "id": "51",
-      "tema": 20,
-      "enunciado": "En el modelo de madurez de Richardson, una API que usa recursos con URI propias y los verbos y códigos de estado HTTP, pero sin hipermedia, está en el nivel:",
-      "opciones": [
-        "2",
-        "1",
-        "3",
-        "0"
-      ],
-      "correcta": 0,
-      "explicacion": "**Nivel 2** = recursos + **verbos HTTP y códigos de estado**. El nivel 0 es un único *endpoint* estilo RPC, el nivel 1 introduce los recursos y el **nivel 3 añade HATEOAS**, el único que Fielding considera REST pleno."
-    },
-    {
-      "id": "52",
-      "tema": 20,
-      "enunciado": "¿Qué método HTTP es idempotente pero NO es seguro?",
-      "opciones": [
-        "GET",
-        "POST",
-        "PUT",
-        "PATCH"
-      ],
-      "correcta": 2,
-      "explicacion": "**PUT** reemplaza el recurso completo: repetirlo deja el mismo resultado (**idempotente**), pero modifica el servidor (**no seguro**); lo mismo ocurre con DELETE. GET es seguro e idempotente, y POST y PATCH no son ni lo uno ni lo otro. Recuerda: todo método seguro es idempotente, pero no al revés."
-    },
-    {
-      "id": "53",
-      "tema": 20,
-      "enunciado": "Un *proxy* inverso reenvía una petición al servidor de origen, pero no recibe su respuesta a tiempo. ¿Qué código debe devolver al cliente?",
-      "opciones": [
-        "504 Gateway Timeout",
-        "502 Bad Gateway",
-        "503 Service Unavailable",
-        "408 Request Timeout"
-      ],
-      "correcta": 0,
-      "explicacion": "**504 Gateway Timeout**: el intermediario **agotó el tiempo esperando** al servidor de origen. **502** es para una respuesta **inválida** del origen, 503 indica que el propio servicio no está disponible (con `Retry-After`) y 408 que fue el **cliente** quien tardó demasiado en enviar la petición."
-    },
-    {
-      "id": "54",
-      "tema": 20,
-      "enunciado": "¿Cuáles son rasgos de HTTP/2 (RFC 9113)?",
-      "opciones": [
-        "Funcionamiento sobre QUIC y UDP, con compresión de cabeceras QPACK",
-        "Formato binario, multiplexación de flujos en una sola conexión y compresión de cabeceras HPACK",
-        "Formato de texto con conexiones persistentes (*keep-alive*)",
-        "Comunicación *full-duplex* iniciada con una cabecera `Upgrade`"
-      ],
-      "correcta": 1,
-      "explicacion": "**HTTP/2** es **binario**, **multiplexa** varios flujos en una conexión TCP y comprime las cabeceras con **HPACK**. QUIC/UDP y QPACK son de **HTTP/3**, el texto con *keep-alive* es de HTTP/1.1 y la comunicación *full-duplex* con `Upgrade` es WebSocket."
-    },
-    {
-      "id": "55",
-      "tema": 20,
-      "enunciado": "La especificación OpenAPI (OAS):",
-      "opciones": [
-        "Describe servicios SOAP en XML y sustituye a WSDL 2.0",
-        "Describe API REST/HTTP en YAML o JSON y procede de Swagger",
-        "Define el lenguaje de consulta de GraphQL",
-        "Es el formato binario de los contratos de gRPC"
-      ],
-      "correcta": 1,
-      "explicacion": "**OpenAPI** describe **API REST/HTTP** (rutas, parámetros, esquemas, seguridad) en **YAML o JSON**, y procede de **Swagger** (donado en 2015). Cumple para REST el papel que tiene WSDL en SOAP, pero no lo sustituye. GraphQL usa su propio esquema SDL y gRPC, ficheros `.proto`."
-    },
-    {
-      "id": "56",
-      "tema": 20,
-      "enunciado": "Una ventaja de GraphQL frente a una API REST es que:",
-      "opciones": [
-        "Aprovecha mejor la caché HTTP, porque cada recurso tiene su propia URI",
-        "Usa un formato binario más compacto que JSON",
-        "El cliente pide exactamente los campos que necesita a través de un único *endpoint*, sin recibir datos de más ni de menos",
-        "No necesita definir ningún esquema"
-      ],
-      "correcta": 2,
-      "explicacion": "En **GraphQL** el cliente indica **exactamente qué campos quiere** en un **único *endpoint***, evitando la sobrecarga (*over-fetching*) y la subcarga (*under-fetching*). Al contrario, aprovecha **peor** la caché HTTP (todo va por POST al mismo *endpoint*), usa JSON y tiene un esquema fuertemente tipado."
-    },
-    {
-      "id": "57",
-      "tema": 20,
-      "enunciado": "¿Qué tecnología permite al servidor enviar eventos al navegador de forma unidireccional sobre HTTP, con el tipo `text/event-stream` y reconexión automática?",
-      "opciones": [
-        "Server-Sent Events (SSE)",
-        "WebSocket",
-        "*Long polling*",
-        "*Webhooks*"
-      ],
-      "correcta": 0,
-      "explicacion": "**SSE** es un canal **servidor → cliente** sobre HTTP con `text/event-stream`. **WebSocket** es bidireccional (*full-duplex*), el *long polling* son peticiones repetidas del cliente y los *webhooks* son llamadas POST de servidor a servidor."
-    },
-    {
-      "id": "58",
-      "tema": 20,
-      "enunciado": "En gRPC, el contrato del servicio (métodos y mensajes) se define en:",
-      "opciones": [
-        "Un documento WSDL",
-        "Ficheros `.proto` de Protocol Buffers",
-        "Un documento OpenAPI en YAML",
-        "Un esquema SDL"
-      ],
-      "correcta": 1,
-      "explicacion": "gRPC define el contrato en ficheros **`.proto`** (el IDL de Protocol Buffers), de los que se genera código cliente y servidor. WSDL es el contrato de SOAP, OpenAPI el de REST y SDL el esquema de GraphQL."
-    },
-    {
-      "id": "59",
-      "tema": 20,
-      "enunciado": "¿Qué añade OpenID Connect a OAuth 2.0?",
-      "opciones": [
-        "Una capa de autenticación con el ID Token, en formato JWT",
-        "El cifrado del canal de comunicación mediante TLS",
-        "La firma de los mensajes SOAP con XML Signature",
-        "Las aserciones XML para el inicio de sesión único con SAML"
-      ],
-      "correcta": 0,
-      "explicacion": "**OpenID Connect** es una **capa de identidad (autenticación)** sobre OAuth 2.0 y añade el **ID Token** (un JWT con los datos del usuario autenticado). El cifrado del canal es TLS, la firma de mensajes SOAP es WS-Security y las aserciones XML para SSO son de SAML 2.0."
-    },
-    {
-      "id": "60",
-      "tema": 20,
-      "enunciado": "Según el artículo 28 de la Ley 39/2015, en relación con los documentos que aporta el interesado:",
-      "opciones": [
-        "Debe aportar siempre copia auténtica de todos los documentos del procedimiento",
-        "No está obligado a aportar documentos que ya obren en poder de las Administraciones o hayan sido elaborados por ellas",
-        "Solo puede aportar documentos originales en papel",
-        "Debe aportarlos en el plazo de tres días desde que se le requieran"
-      ],
-      "correcta": 1,
-      "explicacion": "El **art. 28 de la Ley 39/2015** establece que el interesado **no está obligado a aportar documentos que ya tenga la Administración**; para ello las administraciones se consultan los datos entre sí (art. 155 de la Ley 40/2015), por ejemplo a través de la **PID con servicios SCSP**."
-    }
-  ]
+ "titulo": "Tema 20 · test",
+ "fuente": "propio",
+ "tema": 20,
+ "convocatoria": null,
+ "minutos": 45,
+ "origen": "Doc «Tema 19. Arquitectura Java EE/Jakarta EE y plataforma .NET»: test del doc (01-20) y preguntas nuevas sobre su contenido (21-60)",
+ "actualizado": "2026-11-12",
+ "preguntas": [
+  {
+   "id": "01",
+   "tema": 20,
+   "enunciado": "¿Qué novedad principal introdujo Jakarta EE 9?",
+   "opciones": [
+    "El Core Profile",
+    "El cambio del espacio de nombres `javax.*` a `jakarta.*`",
+    "Jakarta Data",
+    "La especificación CDI"
+   ],
+   "correcta": 1,
+   "explicacion": "Jakarta EE 9 (diciembre de 2020) **renombró los paquetes de `javax.*` a `jakarta.*`**, rompiendo la compatibilidad. El Core Profile llegó en EE 10, Jakarta Data en EE 11 y CDI existe desde Java EE 6."
+  },
+  {
+   "id": "02",
+   "tema": 20,
+   "enunciado": "¿Cuál es la versión mínima de Java SE que exige Jakarta EE 11?",
+   "opciones": [
+    "Java 8",
+    "Java 11",
+    "Java 17",
+    "Java 21"
+   ],
+   "correcta": 2,
+   "explicacion": "Jakarta EE 11 requiere **Java SE 17** o superior. Java 11 era el mínimo de Jakarta EE 10 y Java 21 será el mínimo de Jakarta EE 12, aún en desarrollo."
+  },
+  {
+   "id": "03",
+   "tema": 20,
+   "enunciado": "En el ciclo de vida de un servlet, el método que el contenedor invoca una sola vez al crear la instancia es:",
+   "opciones": [
+    "`init()`",
+    "`service()`",
+    "`doGet()`",
+    "`destroy()`"
+   ],
+   "correcta": 0,
+   "explicacion": "El ciclo es **`init()`** (una vez, al crear la instancia) → `service()` (en cada petición, que despacha a `doGet()`, `doPost()`…) → `destroy()` (una vez, al retirar el servlet). `destroy()` también se llama una sola vez, pero al final, no al crear."
+  },
+  {
+   "id": "04",
+   "tema": 20,
+   "enunciado": "El descriptor de despliegue de una aplicación web (WAR) es:",
+   "opciones": [
+    "`application.xml`",
+    "`persistence.xml`",
+    "`web.xml`",
+    "`ejb-jar.xml`"
+   ],
+   "correcta": 2,
+   "explicacion": "El WAR usa **`WEB-INF/web.xml`** (opcional desde Servlet 3.0 gracias a las anotaciones). `application.xml` es del EAR, `persistence.xml` configura la unidad de persistencia JPA y `ejb-jar.xml` describe los EJB."
+  },
+  {
+   "id": "05",
+   "tema": 20,
+   "enunciado": "¿Qué tipo de EJB consume mensajes asíncronos de JMS?",
+   "opciones": [
+    "*Stateless session bean*",
+    "*Stateful session bean*",
+    "*Singleton bean*",
+    "*Message-driven bean*"
+   ],
+   "correcta": 3,
+   "explicacion": "Los ***message-driven beans*** (`@MessageDriven`) consumen mensajes JMS de forma asíncrona implementando `onMessage()`. Los *session beans* (sin estado, con estado o *singleton*) se invocan de forma síncrona por sus clientes."
+  },
+  {
+   "id": "06",
+   "tema": 20,
+   "enunciado": "En JMS, el modelo en el que cada mensaje lo consume un único receptor es:",
+   "opciones": [
+    "Tema (*topic*)",
+    "Cola (*queue*)",
+    "Suscripción duradera",
+    "Difusión (*multicast*)"
+   ],
+   "correcta": 1,
+   "explicacion": "En la **cola** (modelo **punto a punto**) cada mensaje lo consume **un solo receptor**. En el **tema** (publicación/suscripción) lo reciben todos los suscriptores; la suscripción duradera es una variante del tema."
+  },
+  {
+   "id": "07",
+   "tema": 20,
+   "enunciado": "En Jakarta Persistence, la interfaz que permite persistir, buscar y eliminar entidades es:",
+   "opciones": [
+    "`DataSource`",
+    "`Session`",
+    "`EntityManager`",
+    "`DbContext`"
+   ],
+   "correcta": 2,
+   "explicacion": "**`EntityManager`** ofrece `persist()`, `find()`, `merge()` y `remove()`. `Session` es la interfaz nativa de Hibernate, `DbContext` es su equivalente en Entity Framework y `DataSource` solo proporciona conexiones JDBC."
+  },
+  {
+   "id": "08",
+   "tema": 20,
+   "enunciado": "Las consultas JPQL se formulan sobre:",
+   "opciones": [
+    "Entidades y sus atributos",
+    "Tablas y columnas",
+    "Ficheros XML",
+    "Documentos JSON"
+   ],
+   "correcta": 0,
+   "explicacion": "**JPQL** consulta **entidades y sus atributos**, no tablas: `SELECT e FROM Expediente e WHERE e.estado = :est`. El proveedor JPA traduce la consulta al SQL de la base de datos; trabajar con tablas y columnas es propio de SQL nativo."
+  },
+  {
+   "id": "09",
+   "tema": 20,
+   "enunciado": "¿Cuál es el atributo de transacción por defecto en un EJB con transacciones gestionadas por el contenedor?",
+   "opciones": [
+    "`REQUIRES_NEW`",
+    "`MANDATORY`",
+    "`SUPPORTS`",
+    "`REQUIRED`"
+   ],
+   "correcta": 3,
+   "explicacion": "Por defecto es **`REQUIRED`**: el método se une a la transacción existente o crea una nueva si no la hay. `REQUIRES_NEW` siempre crea una nueva, `MANDATORY` exige una existente y `SUPPORTS` usa la que haya sin crearla."
+  },
+  {
+   "id": "10",
+   "tema": 20,
+   "enunciado": "¿Cuál de los siguientes es solo un contenedor web y no un servidor de aplicaciones Jakarta EE completo?",
+   "opciones": [
+    "WildFly",
+    "Apache Tomcat",
+    "Eclipse GlassFish",
+    "Oracle WebLogic"
+   ],
+   "correcta": 1,
+   "explicacion": "**Apache Tomcat** implementa Servlet, Pages (JSP) y WebSocket, pero **no la plataforma completa** (no tiene EJB ni JMS, por ejemplo). WildFly, GlassFish y WebLogic son servidores de aplicaciones completos."
+  },
+  {
+   "id": "11",
+   "tema": 20,
+   "enunciado": "El método de autenticación web que usa el certificado X.509 del usuario es:",
+   "opciones": [
+    "BASIC",
+    "FORM",
+    "DIGEST",
+    "CLIENT-CERT"
+   ],
+   "correcta": 3,
+   "explicacion": "**CLIENT-CERT** exige TLS mutuo con el **certificado X.509 del cliente** (como el DNIe o los de la FNMT). BASIC envía usuario y contraseña en Base64, DIGEST envía un resumen de la contraseña y FORM usa un formulario propio."
+  },
+  {
+   "id": "12",
+   "tema": 20,
+   "enunciado": "¿Cuál es el ámbito CDI por defecto de un *bean* sin anotación de ámbito?",
+   "opciones": [
+    "`@RequestScoped`",
+    "`@ApplicationScoped`",
+    "`@Dependent`",
+    "`@SessionScoped`"
+   ],
+   "correcta": 2,
+   "explicacion": "El ámbito por defecto es **`@Dependent`**: el *bean* vive lo que vive el objeto en el que se inyecta. Los otros tres hay que declararlos de forma explícita (por petición, por aplicación y por sesión)."
+  },
+  {
+   "id": "13",
+   "tema": 20,
+   "enunciado": "En .NET, el código intermedio al que compilan todos los lenguajes se denomina:",
+   "opciones": [
+    "*Bytecode*",
+    "CIL",
+    "LLVM IR",
+    "*P-code*"
+   ],
+   "correcta": 1,
+   "explicacion": "Todos los lenguajes .NET compilan a **CIL** (*Common Intermediate Language*, antes MSIL), que el JIT del CLR traduce a código máquina. El *bytecode* es el código intermedio de la JVM."
+  },
+  {
+   "id": "14",
+   "tema": 20,
+   "enunciado": "El conjunto de reglas de .NET que garantiza la interoperabilidad entre lenguajes es:",
+   "opciones": [
+    "CTS",
+    "CLR",
+    "BCL",
+    "CLS"
+   ],
+   "correcta": 3,
+   "explicacion": "La **CLS** (*Common Language Specification*) es el subconjunto de reglas que asegura la **interoperabilidad entre lenguajes**. El CTS define el sistema de tipos común, el CLR es el entorno de ejecución y la BCL la biblioteca de clases. Truco: CL**S** = e**S**pecificación."
+  },
+  {
+   "id": "15",
+   "tema": 20,
+   "enunciado": "A noviembre de 2026, la versión LTS vigente de .NET es:",
+   "opciones": [
+    ".NET 8",
+    ".NET 9",
+    ".NET 10",
+    ".NET 11"
+   ],
+   "correcta": 2,
+   "explicacion": "**.NET 10** (noviembre de 2025, soporte hasta noviembre de 2028) es la LTS vigente. En .NET las versiones **pares son LTS** y las impares STS: .NET 9 y .NET 11 son STS, y .NET 8 es la LTS anterior."
+  },
+  {
+   "id": "16",
+   "tema": 20,
+   "enunciado": "El ORM oficial de la plataforma .NET es:",
+   "opciones": [
+    "ADO.NET",
+    "Kestrel",
+    "NuGet",
+    "Entity Framework Core"
+   ],
+   "correcta": 3,
+   "explicacion": "El ORM de .NET es **Entity Framework Core** (equivalente a JPA). ADO.NET es el acceso a datos de bajo nivel (equivalente a JDBC), Kestrel es el servidor web y NuGet el gestor de paquetes."
+  },
+  {
+   "id": "17",
+   "tema": 20,
+   "enunciado": "El servidor web integrado y multiplataforma de ASP.NET Core es:",
+   "opciones": [
+    "Kestrel",
+    "IIS",
+    "Tomcat",
+    "Jetty"
+   ],
+   "correcta": 0,
+   "explicacion": "**Kestrel** es el servidor web integrado y multiplataforma de ASP.NET Core. IIS es solo de Windows y puede ponerse delante como *proxy* inverso; Tomcat y Jetty son contenedores de servlets de Java."
+  },
+  {
+   "id": "18",
+   "tema": 20,
+   "enunciado": "En ADO.NET, el objeto que trabaja en modo desconectado es:",
+   "opciones": [
+    "`DataReader`",
+    "`SqlCommand`",
+    "`DataSet`",
+    "`SqlConnection`"
+   ],
+   "correcta": 2,
+   "explicacion": "El **`DataSet`** (que se llena con un `DataAdapter`) guarda los datos en memoria y trabaja **desconectado**. `DataReader` es conectado, de solo lectura y solo avance; `SqlCommand` y `SqlConnection` también requieren la conexión abierta."
+  },
+  {
+   "id": "19",
+   "tema": 20,
+   "enunciado": "La tecnología de escritorio de .NET basada en XAML y en el patrón MVVM es:",
+   "opciones": [
+    "Windows Forms",
+    "WPF",
+    "ASP.NET Web Forms",
+    "Swing"
+   ],
+   "correcta": 1,
+   "explicacion": "**WPF** usa **XAML**, enlace de datos y el patrón **MVVM**. Windows Forms es la tecnología de escritorio clásica sin XAML, ASP.NET Web Forms es web y Swing es de Java."
+  },
+  {
+   "id": "20",
+   "tema": 20,
+   "enunciado": "En el contenedor de inyección de dependencias de ASP.NET Core, un servicio con una instancia por petición HTTP se registra con:",
+   "opciones": [
+    "`AddScoped`",
+    "`AddSingleton`",
+    "`AddTransient`",
+    "`AddHostedService`"
+   ],
+   "correcta": 0,
+   "explicacion": "**`AddScoped`** crea **una instancia por petición HTTP**. `AddSingleton` crea una para toda la aplicación y `AddTransient` una nueva cada vez que se solicita el servicio; `AddHostedService` registra servicios en segundo plano."
+  },
+  {
+   "id": "21",
+   "tema": 20,
+   "enunciado": "Una diferencia esencial entre Jakarta EE y .NET es que:",
+   "opciones": [
+    "Jakarta EE solo funciona en Windows, y .NET es multiplataforma desde su origen",
+    "Jakarta EE es software propietario de Oracle, y .NET tiene licencia MIT",
+    "Jakarta EE no usa código intermedio, y .NET compila a CIL",
+    "Jakarta EE es un conjunto de especificaciones con varias implementaciones, y .NET una plataforma con una implementación de referencia única"
+   ],
+   "correcta": 3,
+   "explicacion": "**Jakarta EE son especificaciones** que implementan varios productos (GlassFish, WildFly, Open Liberty, Payara…), mientras que **.NET es una plataforma** (*runtime* + SDK) de Microsoft y la .NET Foundation. Java es multiplataforma desde el origen, Jakarta EE lo gestiona la Eclipse Foundation y Java también usa código intermedio (*bytecode*)."
+  },
+  {
+   "id": "22",
+   "tema": 20,
+   "enunciado": "Según la política de soporte de .NET, las versiones con número par (como .NET 8 o .NET 10) son:",
+   "opciones": [
+    "STS, con 24 meses de soporte",
+    "Versiones preliminares sin soporte",
+    "LTS, con 3 años de soporte",
+    "Versiones exclusivas para Windows"
+   ],
+   "correcta": 2,
+   "explicacion": "En .NET, **las versiones pares son LTS** (soporte a largo plazo, **3 años**) y las impares STS (soporte estándar, 24 meses desde .NET 9). Se publica una versión cada noviembre y todas son multiplataforma."
+  },
+  {
+   "id": "23",
+   "tema": 20,
+   "enunciado": "¿Qué organización gestiona actualmente la plataforma Jakarta EE?",
+   "opciones": [
+    "Oracle, a través del JCP",
+    "La Apache Software Foundation",
+    "Red Hat",
+    "La Eclipse Foundation"
+   ],
+   "correcta": 3,
+   "explicacion": "Jakarta EE lo gestiona la **Eclipse Foundation** (Jakarta EE Working Group) desde que Oracle cedió Java EE en 2017. El JCP era el proceso de Sun/Oracle; Apache mantiene Tomcat y TomEE y Red Hat, WildFly, pero ninguno dirige la plataforma."
+  },
+  {
+   "id": "24",
+   "tema": 20,
+   "enunciado": "¿Qué perfil de Jakarta EE, introducido en Jakarta EE 10, está pensado para microservicios y ejecución nativa ligera?",
+   "opciones": [
+    "Web Profile",
+    "Platform (perfil completo)",
+    "Core Profile",
+    "MicroProfile"
+   ],
+   "correcta": 2,
+   "explicacion": "El **Core Profile** llegó con **Jakarta EE 10** (incluye CDI Lite, REST, JSON-P y JSON-B). El Web Profile existe desde Java EE 6, el perfil completo desde J2EE y **MicroProfile** no es un perfil de Jakarta EE, sino un proyecto aparte de la Eclipse Foundation que lo complementa."
+  },
+  {
+   "id": "25",
+   "tema": 20,
+   "enunciado": "Señale la afirmación INCORRECTA sobre el cambio de espacio de nombres `javax.*` → `jakarta.*`:",
+   "opciones": [
+    "También cambiaron los paquetes de Java SE, como `javax.sql` o `javax.swing`",
+    "Se produjo en Jakarta EE 9, publicada en diciembre de 2020",
+    "Se debió a que Oracle conservó la marca «Java» y el espacio de nombres `javax`",
+    "Obliga a cambiar los `import javax.servlet...` por `import jakarta.servlet...`"
+   ],
+   "correcta": 0,
+   "explicacion": "Es falso que cambiara todo `javax`: **los paquetes de Java SE siguen siendo `javax`** (`javax.sql`, `javax.swing`, `javax.crypto`); solo cambiaron los de la plataforma empresarial. Las otras tres afirmaciones son ciertas."
+  },
+  {
+   "id": "26",
+   "tema": 20,
+   "enunciado": "¿Qué archivo de despliegue agrupa varios módulos WAR y JAR y usa el descriptor `META-INF/application.xml`?",
+   "opciones": [
+    "EAR",
+    "RAR",
+    "WAR",
+    "JAR"
+   ],
+   "correcta": 0,
+   "explicacion": "El **EAR** (*Enterprise Archive*) empaqueta una aplicación empresarial completa con varios módulos y el descriptor `application.xml`. El WAR es una aplicación web (`web.xml`), el JAR contiene clases o EJB y el RAR es un adaptador de recursos JCA (`ra.xml`)."
+  },
+  {
+   "id": "27",
+   "tema": 20,
+   "enunciado": "¿Qué incorporó Java EE 5 (2006)?",
+   "opciones": [
+    "CDI 1.0, JAX-RS 1.1 y el Web Profile",
+    "WebSocket, JSON-P y Batch",
+    "Anotaciones, EJB 3.0 y JPA 1.0",
+    "El Core Profile y CDI Lite"
+   ],
+   "correcta": 2,
+   "explicacion": "**Java EE 5** trajo las **anotaciones**, **EJB 3.0** y **JPA 1.0**, que simplificaron los pesados EJB 2.x. CDI, JAX-RS y el Web Profile son de Java EE 6; WebSocket, JSON-P y Batch, de Java EE 7; y el Core Profile, de Jakarta EE 10."
+  },
+  {
+   "id": "28",
+   "tema": 20,
+   "enunciado": "¿Qué proceso se usa para gestionar las especificaciones de Jakarta EE?",
+   "opciones": [
+    "El Java Community Process (JCP), mediante JSR",
+    "El Jakarta EE Specification Process (JESP), que sustituye al JCP",
+    "El Technology Compatibility Kit (TCK)",
+    "El proceso de MicroProfile de la Eclipse Foundation"
+   ],
+   "correcta": 1,
+   "explicacion": "Las especificaciones de Jakarta EE se gestionan con el **JESP**, que **sustituye al JCP** y a sus JSR. El **TCK** no es un proceso, sino el conjunto de pruebas que debe superar un producto para ser compatible; MicroProfile es otro proyecto."
+  },
+  {
+   "id": "29",
+   "tema": 20,
+   "enunciado": "¿Qué API usan los componentes Jakarta EE para localizar recursos del servidor, como un `DataSource` o una cola JMS?",
+   "opciones": [
+    "JCA",
+    "JTA",
+    "JAXB",
+    "JNDI"
+   ],
+   "correcta": 3,
+   "explicacion": "Los contenedores dan acceso a los recursos por **JNDI** (servicio de nombres y directorio). JCA conecta con sistemas EIS, JTA gestiona transacciones y JAXB convierte objetos en XML."
+  },
+  {
+   "id": "30",
+   "tema": 20,
+   "enunciado": "Sobre las instancias de un servlet en el contenedor, es correcto que:",
+   "opciones": [
+    "Una única instancia atiende las peticiones concurrentes en hilos distintos, por lo que no debe guardar el estado de usuario en atributos",
+    "Se crea una instancia nueva por cada petición HTTP",
+    "Se crea una instancia por cada sesión de usuario",
+    "Las peticiones a un mismo servlet se atienden de una en una, sin concurrencia"
+   ],
+   "correcta": 0,
+   "explicacion": "El contenedor suele crear **una sola instancia** del servlet y atiende cada petición en **un hilo distinto**; por eso no se debe guardar estado de usuario en sus atributos (se usa `HttpSession` o variables locales). No hay una instancia por petición ni por sesión."
+  },
+  {
+   "id": "31",
+   "tema": 20,
+   "enunciado": "¿Qué diferencia hay entre `response.sendRedirect()` y `RequestDispatcher.forward()`?",
+   "opciones": [
+    "`forward` hace que el navegador lance una petición nueva; `sendRedirect` reenvía dentro del servidor",
+    "Ambos reenvían la petición dentro del servidor; solo cambia el código de estado",
+    "Ambos obligan al navegador a hacer una petición nueva; solo cambia la URL mostrada",
+    "`sendRedirect` hace que el navegador lance una petición nueva a otra URL; `forward` reenvía la petición dentro del servidor sin que el cliente lo note"
+   ],
+   "correcta": 3,
+   "explicacion": "**`sendRedirect`** es una **redirección en el cliente**: el navegador recibe la respuesta y pide la nueva URL (cambia la barra de direcciones). **`forward`** se resuelve **en el servidor** con el mismo objeto de petición, sin que el cliente lo sepa."
+  },
+  {
+   "id": "32",
+   "tema": 20,
+   "enunciado": "La primera vez que se solicita una página JSP, el contenedor web:",
+   "opciones": [
+    "La interpreta línea a línea en cada petición",
+    "Envía el código Java al navegador para que lo ejecute",
+    "La traduce a un servlet y lo compila",
+    "La convierte en una vista Facelets"
+   ],
+   "correcta": 2,
+   "explicacion": "Una **JSP se traduce a un servlet** y se compila la primera vez; las siguientes peticiones usan ese servlet ya compilado. El código Java nunca llega al navegador, que solo recibe HTML. Facelets es la tecnología de vistas de JSF, no un paso intermedio de JSP."
+  },
+  {
+   "id": "33",
+   "tema": 20,
+   "enunciado": "En el ciclo de vida de JSF, ¿qué fase va inmediatamente después de «Procesar validaciones»?",
+   "opciones": [
+    "Invocar la aplicación",
+    "Aplicar valores de la petición",
+    "Renderizar la respuesta",
+    "Actualizar valores del modelo"
+   ],
+   "correcta": 3,
+   "explicacion": "Las 6 fases de JSF son: 1) Restaurar vista, 2) Aplicar valores de la petición, 3) Procesar validaciones, **4) Actualizar valores del modelo**, 5) Invocar la aplicación y 6) Renderizar la respuesta. Tiene lógica: solo se pasan los valores al modelo una vez validados."
+  },
+  {
+   "id": "34",
+   "tema": 20,
+   "enunciado": "Desde JSF 2.0, la tecnología de vistas por defecto de Jakarta Faces es:",
+   "opciones": [
+    "JSP, con páginas `.jsp`",
+    "Razor, con páginas `.cshtml`",
+    "Thymeleaf, con plantillas `.html`",
+    "Facelets, con páginas `.xhtml`"
+   ],
+   "correcta": 3,
+   "explicacion": "Desde JSF 2.0, las vistas se escriben con **Facelets** (`.xhtml`), que **sustituye a JSP**. Razor es la tecnología de plantillas de ASP.NET Core y Thymeleaf es el motor de plantillas habitual en Spring."
+  },
+  {
+   "id": "35",
+   "tema": 20,
+   "enunciado": "¿Qué anotación hace que un *bean* CDI sea accesible por su nombre desde una expresión EL como `#{expedienteBean.asunto}`?",
+   "opciones": [
+    "`@Inject`",
+    "`@Produces`",
+    "`@Named`",
+    "`@Qualifier`"
+   ],
+   "correcta": 2,
+   "explicacion": "**`@Named`** da al *bean* un nombre utilizable desde EL (por defecto, el de la clase con la inicial en minúscula). `@Inject` sirve para inyectar dependencias, `@Produces` define un método productor y `@Qualifier` crea cualificadores para distinguir implementaciones."
+  },
+  {
+   "id": "36",
+   "tema": 20,
+   "enunciado": "Para implementar un carrito de la compra que conserve el estado conversacional de cada cliente entre llamadas, el tipo de EJB adecuado es:",
+   "opciones": [
+    "`@Stateful`",
+    "`@Stateless`",
+    "`@Singleton`",
+    "`@MessageDriven`"
+   ],
+   "correcta": 0,
+   "explicacion": "El ***session bean* con estado** (**`@Stateful`**) conserva el estado conversacional **por cliente**, como un carrito o un asistente de varios pasos. `@Stateless` no guarda estado entre llamadas, `@Singleton` tiene una instancia compartida por toda la aplicación y `@MessageDriven` consume mensajes."
+  },
+  {
+   "id": "37",
+   "tema": 20,
+   "enunciado": "En el método JAX-RS `@GET @Path(\"/{id}\") public Expediente obtener(@X(\"id\") String id)`, la anotación `@X` que extrae el valor del segmento `{id}` de la URL es:",
+   "opciones": [
+    "`@PathParam`",
+    "`@QueryParam`",
+    "`@FormParam`",
+    "`@HeaderParam`"
+   ],
+   "correcta": 0,
+   "explicacion": "**`@PathParam`** toma el valor de una plantilla de la **ruta** (`/expedientes/2026-001`). `@QueryParam` lee parámetros de la consulta (`?id=...`), `@FormParam` campos de un formulario y `@HeaderParam` cabeceras HTTP."
+  },
+  {
+   "id": "38",
+   "tema": 20,
+   "enunciado": "En JMS, ¿qué modo de entrega garantiza que un mensaje sobreviva a una caída del proveedor de mensajería?",
+   "opciones": [
+    "`NON_PERSISTENT`",
+    "`AUTO_ACKNOWLEDGE`",
+    "`DUPS_OK_ACKNOWLEDGE`",
+    "`PERSISTENT`"
+   ],
+   "correcta": 3,
+   "explicacion": "El modo **`PERSISTENT`** hace que el proveedor guarde el mensaje para que **sobreviva a caídas**; con `NON_PERSISTENT` puede perderse. `AUTO_ACKNOWLEDGE` y `DUPS_OK_ACKNOWLEDGE` son modos de acuse de recibo, no de entrega."
+  },
+  {
+   "id": "39",
+   "tema": 20,
+   "enunciado": "En JDBC, para invocar un procedimiento almacenado de la base de datos se usa:",
+   "opciones": [
+    "`PreparedStatement`",
+    "`Statement`",
+    "`CallableStatement`",
+    "`ResultSet`"
+   ],
+   "correcta": 2,
+   "explicacion": "**`CallableStatement`** sirve para llamar a **procedimientos almacenados**. `PreparedStatement` es una sentencia precompilada con parámetros `?` (la que evita la inyección SQL), `Statement` ejecuta SQL simple y `ResultSet` recoge el resultado de una consulta."
+  },
+  {
+   "id": "40",
+   "tema": 20,
+   "enunciado": "En JPA, ¿qué estrategia de carga se aplica por defecto a una relación `@OneToMany`?",
+   "opciones": [
+    "`EAGER` (ansiosa)",
+    "`LAZY` (perezosa)",
+    "Ninguna: la especificación la deja en manos del proveedor",
+    "Ninguna: la relación solo se carga con `JOIN FETCH`"
+   ],
+   "correcta": 1,
+   "explicacion": "Por defecto, las relaciones **`*ToMany` son `LAZY`** y las `*ToOne` son `EAGER`. Truco: cargar «muchos» por adelantado sería caro, así que se cargan cuando hacen falta. `JOIN FETCH` sirve para forzar la carga y evitar el problema N+1, pero no es la estrategia por defecto."
+  },
+  {
+   "id": "41",
+   "tema": 20,
+   "enunciado": "¿Cuál es la estrategia de herencia por defecto en JPA cuando se usa `@Inheritance` sin indicar estrategia?",
+   "opciones": [
+    "`JOINED`",
+    "`TABLE_PER_CLASS`",
+    "`SINGLE_TABLE`",
+    "`@MappedSuperclass`"
+   ],
+   "correcta": 2,
+   "explicacion": "Por defecto es **`SINGLE_TABLE`**: una sola tabla para toda la jerarquía, con una **columna discriminadora**. `JOINED` usa una tabla por clase unida por la clave y `TABLE_PER_CLASS` una tabla por clase concreta. `@MappedSuperclass` no es una estrategia: sirve para heredar atributos comunes sin crear entidad."
+  },
+  {
+   "id": "42",
+   "tema": 20,
+   "enunciado": "Una entidad JPA que estaba gestionada por un contexto de persistencia que ya se ha cerrado se encuentra en estado:",
+   "opciones": [
+    "Separada (*detached*)",
+    "Gestionada (*managed*)",
+    "Nueva (*new/transient*)",
+    "Eliminada (*removed*)"
+   ],
+   "correcta": 0,
+   "explicacion": "Al cerrarse el contexto de persistencia, la entidad pasa a estar **separada (*detached*)**: tiene identidad, pero sus cambios ya no se sincronizan; se vuelve a gestionar con `merge()`. Nueva es la que nunca se persistió y eliminada, la marcada con `remove()`."
+  },
+  {
+   "id": "43",
+   "tema": 20,
+   "enunciado": "JTA coordina las transacciones distribuidas entre varios recursos XA mediante:",
+   "opciones": [
+    "El bloqueo en dos fases (2PL)",
+    "El control de concurrencia multiversión (MVCC)",
+    "La confirmación en dos fases (2PC)",
+    "El bloqueo optimista con `@Version`"
+   ],
+   "correcta": 2,
+   "explicacion": "JTA usa la **confirmación en dos fases (2PC, *two-phase commit*)**: primero todos los recursos se preparan y luego todos confirman o todos deshacen. El **2PL** (*two-phase locking*) es una técnica de bloqueos para la serializabilidad, no de coordinación distribuida; es la confusión típica."
+  },
+  {
+   "id": "44",
+   "tema": 20,
+   "enunciado": "¿Qué atributo de transacción exige que ya exista una transacción activa y lanza una excepción si no la hay?",
+   "opciones": [
+    "`REQUIRED`",
+    "`MANDATORY`",
+    "`REQUIRES_NEW`",
+    "`NEVER`"
+   ],
+   "correcta": 1,
+   "explicacion": "**`MANDATORY`** exige una transacción existente y, si no la hay, lanza excepción. `REQUIRED` crea una si no existe, `REQUIRES_NEW` siempre crea una nueva y `NEVER` hace lo contrario: lanza excepción si **hay** transacción."
+  },
+  {
+   "id": "45",
+   "tema": 20,
+   "enunciado": "¿Qué especificación, nueva en Jakarta EE 11, permite declarar repositorios (interfaces que extienden `CrudRepository`) cuya implementación genera el proveedor?",
+   "opciones": [
+    "Jakarta Persistence",
+    "Jakarta Data",
+    "Jakarta Batch",
+    "Jakarta Connectors"
+   ],
+   "correcta": 1,
+   "explicacion": "**Jakarta Data** (novedad de **Jakarta EE 11**) define repositorios declarativos con `@Repository`, `CrudRepository` o `BasicRepository`, paginación y su propio lenguaje JDQL; la idea es similar a Spring Data. Jakarta Persistence es el ORM sobre el que puede funcionar, Batch es para procesos por lotes y Connectors para sistemas EIS."
+  },
+  {
+   "id": "46",
+   "tema": 20,
+   "enunciado": "Comprobar qué operaciones puede realizar un usuario ya identificado se denomina:",
+   "opciones": [
+    "Autenticación",
+    "Confidencialidad",
+    "Autorización",
+    "Integridad"
+   ],
+   "correcta": 2,
+   "explicacion": "La **autorización** decide **qué puede hacer** el usuario (en Jakarta EE, control de acceso por roles). La autenticación comprueba **quién** es; la confidencialidad y la integridad del transporte se consiguen cifrando con TLS."
+  },
+  {
+   "id": "47",
+   "tema": 20,
+   "enunciado": "En `web.xml`, una `<user-data-constraint>` con `<transport-guarantee>CONFIDENTIAL</transport-guarantee>`:",
+   "opciones": [
+    "Exige autenticación con certificado de cliente",
+    "Restringe el recurso a los usuarios con rol de administrador",
+    "Obliga a acceder al recurso por HTTPS",
+    "Cifra los datos del recurso cuando se guardan en la base de datos"
+   ],
+   "correcta": 2,
+   "explicacion": "**`CONFIDENTIAL`** obliga a usar un transporte cifrado, es decir, **HTTPS (TLS)**. El certificado de cliente se exige con el método de *login* CLIENT-CERT y los roles se fijan en `<auth-constraint>`; no tiene relación con el cifrado en la base de datos."
+  },
+  {
+   "id": "48",
+   "tema": 20,
+   "enunciado": "Sobre el método de autenticación HTTP BASIC, es correcto que:",
+   "opciones": [
+    "Envía solo un resumen (*hash*) de la contraseña",
+    "Envía usuario y contraseña codificados en Base64, sin cifrar, por lo que solo debe usarse sobre TLS",
+    "Identifica al usuario con su certificado X.509",
+    "Usa un formulario propio que envía los datos a `j_security_check`"
+   ],
+   "correcta": 1,
+   "explicacion": "**BASIC** envía `usuario:contraseña` en **Base64**, que es una codificación, no un cifrado: hay que usarlo **siempre con TLS**. El resumen de la contraseña es DIGEST, el certificado es CLIENT-CERT y el formulario con `j_security_check` es FORM."
+  },
+  {
+   "id": "49",
+   "tema": 20,
+   "enunciado": "¿Qué anotación de Jakarta impide que cualquier rol invoque un método?",
+   "opciones": [
+    "`@PermitAll`",
+    "`@DenyAll`",
+    "`@DeclareRoles`",
+    "`@RunAs`"
+   ],
+   "correcta": 1,
+   "explicacion": "**`@DenyAll`** prohíbe el acceso a todos. `@PermitAll` lo permite a todos, `@DeclareRoles` declara los roles que usa la aplicación y `@RunAs` hace que el componente se ejecute con un rol determinado. Para restringir a ciertos roles se usa `@RolesAllowed`."
+  },
+  {
+   "id": "50",
+   "tema": 20,
+   "enunciado": "En el sistema de tipos común (CTS) de .NET, un `struct` de C# es:",
+   "opciones": [
+    "Un tipo valor",
+    "Un tipo referencia",
+    "Un tipo genérico reificado",
+    "Un delegado"
+   ],
+   "correcta": 0,
+   "explicacion": "En el CTS, **`struct` es un tipo valor** (como `int`), que habitualmente se almacena en la pila y se copia al asignarlo; **`class` es un tipo referencia**, que vive en el *heap*. Los delegados son tipos referencia que apuntan a métodos."
+  },
+  {
+   "id": "51",
+   "tema": 20,
+   "enunciado": "En .NET, un ensamblado (*assembly*) contiene:",
+   "opciones": [
+    "Solo código máquina nativo del procesador",
+    "El código fuente C# y su archivo de proyecto",
+    "Solo la lista de dependencias NuGet de la aplicación",
+    "Código CIL, metadatos y un manifiesto"
+   ],
+   "correcta": 3,
+   "explicacion": "El **ensamblado** (`.dll` o `.exe`) es la unidad de despliegue y versionado de .NET: contiene **CIL + metadatos + manifiesto**. El código máquina lo genera el JIT en ejecución; el fuente y las dependencias NuGet están en el proyecto, no en el ensamblado."
+  },
+  {
+   "id": "52",
+   "tema": 20,
+   "enunciado": "En .NET, Native AOT consiste en:",
+   "opciones": [
+    "Compilar la aplicación por completo a código nativo antes de ejecutarla, sin JIT",
+    "Compilar el código a CIL e interpretarlo instrucción a instrucción",
+    "Precompilar solo una parte del código y dejar el resto al JIT",
+    "Ejecutar el código C# en el navegador mediante JavaScript"
+   ],
+   "correcta": 0,
+   "explicacion": "**Native AOT** (*ahead-of-time*) compila **toda la aplicación a código nativo antes de ejecutarla**, sin JIT, y arranca más rápido. La precompilación parcial que sigue usando JIT es **ReadyToRun**. El CLR no interpreta CIL: lo compila con JIT."
+  },
+  {
+   "id": "53",
+   "tema": 20,
+   "enunciado": "A diferencia de Java, los genéricos de C#:",
+   "opciones": [
+    "Se conservan en tiempo de ejecución (son reificados), mientras que Java aplica borrado de tipos",
+    "Se borran al compilar, mientras que en Java se conservan en ejecución",
+    "No admiten tipos valor como `int`",
+    "Solo pueden usarse en colecciones de la BCL"
+   ],
+   "correcta": 0,
+   "explicacion": "Los genéricos de C# son **reificados**: la información del tipo **se conserva en ejecución**, mientras que Java hace **borrado de tipos** (*type erasure*). Además, C# admite tipos valor como argumentos (`List<int>`) y se pueden usar en cualquier clase o método."
+  },
+  {
+   "id": "54",
+   "tema": 20,
+   "enunciado": "En .NET, LINQ (*Language Integrated Query*) es:",
+   "opciones": [
+    "El servidor web integrado de ASP.NET Core",
+    "Una sintaxis de consultas integrada en el lenguaje para colecciones, XML o bases de datos",
+    "El gestor de paquetes de la plataforma",
+    "El compilador de C# a CIL"
+   ],
+   "correcta": 1,
+   "explicacion": "**LINQ** permite escribir **consultas integradas en el lenguaje** (`from e in expedientes where e.Abierto select e`) sobre colecciones, XML o bases de datos (LINQ to Entities en EF Core). El servidor web es Kestrel, el gestor de paquetes NuGet y el compilador, Roslyn."
+  },
+  {
+   "id": "55",
+   "tema": 20,
+   "enunciado": "Blazor, dentro de ASP.NET Core, permite:",
+   "opciones": [
+    "Definir servicios RPC sobre HTTP/2 con Protocol Buffers",
+    "Crear interfaces web interactivas en C# que se ejecutan en el servidor (con SignalR) o en el navegador con WebAssembly",
+    "Mapear clases C# a tablas de una base de datos relacional",
+    "Desarrollar aplicaciones de escritorio para Windows con XAML"
+   ],
+   "correcta": 1,
+   "explicacion": "**Blazor** sirve para crear **interfaces web interactivas en C#** en lugar de JavaScript, en el servidor (conexión **SignalR**) o en el navegador con **WebAssembly**. Los servicios RPC con Protocol Buffers son gRPC, el mapeo a tablas es EF Core y el escritorio con XAML es WPF."
+  },
+  {
+   "id": "56",
+   "tema": 20,
+   "enunciado": "En ASP.NET Core, la canalización de *middleware* (`UseRouting`, `UseAuthentication`, `UseAuthorization`…) equivale en Java a:",
+   "opciones": [
+    "Los *message-driven beans*",
+    "Las unidades de persistencia de JPA",
+    "Los descriptores `web.xml`",
+    "Los filtros de servlets"
+   ],
+   "correcta": 3,
+   "explicacion": "Cada petición atraviesa los componentes de *middleware* en orden, igual que los **filtros** (`Filter`, `@WebFilter`) de servlets interceptan peticiones y respuestas. Los MDB consumen mensajes, la unidad de persistencia configura JPA y `web.xml` es un descriptor de despliegue."
+  },
+  {
+   "id": "57",
+   "tema": 20,
+   "enunciado": "En Entity Framework Core, la clase equivalente al `EntityManager` de JPA es:",
+   "opciones": [
+    "`DbContext`",
+    "`DbSet<T>`",
+    "`DataAdapter`",
+    "`SqlConnection`"
+   ],
+   "correcta": 0,
+   "explicacion": "**`DbContext`** representa la sesión con la base de datos (como `EntityManager`): consulta, sigue los cambios y guarda con `SaveChanges()`. `DbSet<T>` equivale a una tabla o colección de entidades; `DataAdapter` y `SqlConnection` son de ADO.NET."
+  },
+  {
+   "id": "58",
+   "tema": 20,
+   "enunciado": "¿Cuál de estas tecnologías NO está disponible en .NET moderno (.NET 5 y posteriores)?",
+   "opciones": [
+    "Razor Pages",
+    "ASP.NET Web Forms",
+    "Blazor",
+    "gRPC"
+   ],
+   "correcta": 1,
+   "explicacion": "**ASP.NET Web Forms** se quedó en **.NET Framework** y no pasó a .NET Core ni a .NET moderno (tampoco WCF en servidor ni .NET Remoting). Razor Pages, Blazor y gRPC sí forman parte de ASP.NET Core."
+  },
+  {
+   "id": "59",
+   "tema": 20,
+   "enunciado": "En Java, frente a AWT, los componentes de Swing (paquete `javax.swing`):",
+   "opciones": [
+    "Son «pesados»: usan directamente los componentes nativos del sistema operativo",
+    "Son «ligeros»: se dibujan en Java en lugar de usar los componentes nativos del sistema",
+    "Se definen con FXML y se les da estilo con CSS",
+    "Solo funcionan en Windows"
+   ],
+   "correcta": 1,
+   "explicacion": "Los componentes de **Swing son «ligeros»**, dibujados por Java; los de **AWT son «pesados»**, porque usan los componentes nativos del sistema. FXML y CSS son de JavaFX, y Swing es multiplataforma."
+  },
+  {
+   "id": "60",
+   "tema": 20,
+   "enunciado": "En el patrón MVVM de WPF o .NET MAUI, la VistaModelo avisa a la vista de que una propiedad ha cambiado implementando la interfaz:",
+   "opciones": [
+    "`ICommand`",
+    "`IDisposable`",
+    "`ActionListener`",
+    "`INotifyPropertyChanged`"
+   ],
+   "correcta": 3,
+   "explicacion": "La VistaModelo implementa **`INotifyPropertyChanged`** para que el enlace de datos actualice la vista. **`ICommand`** representa las acciones (comandos) que lanza la vista, `IDisposable` sirve para liberar recursos y `ActionListener` es la interfaz de eventos de Swing."
+  }
+ ]
 }

@@ -30,7 +30,7 @@
   },
   {
    "id": "s102",
-   "tema": 17,
+   "tema": 18,
    "enunciado": "El equipo técnico desea consultar en la base de datos solamente los datos de todos los alumnos que tienen matrículas asociadas. ¿Cuál de las siguientes consultas SQL en Oracle es correcta conforme al modelo de datos?",
    "opciones": [
     "SELECT * FROM ALUMNO, MATRICULA;",
@@ -45,7 +45,7 @@
   },
   {
    "id": "s103",
-   "tema": 17,
+   "tema": 18,
    "enunciado": "El equipo técnico necesita garantizar que cada registro de la tabla MATRICULA tenga un identificador único generado automáticamente en Oracle, evitando conflictos de concurrencia cuando múltiples usuarios insertan matrículas simultáneamente desde la aplicación. Se decide utilizar una SEQUENCE para generar el valor de la clave primaria id_matricula. ¿Cuál de las siguientes sentencias SQL en Oracle es correcta para crear una secuencia que comience en 1 y se incremente en 1?",
    "opciones": [
     "CREATE SEQUENCE seq_matricula START 1 INCREMENT 1;",
@@ -59,7 +59,7 @@
   },
   {
    "id": "s104",
-   "tema": 19,
+   "tema": 20,
    "enunciado": "El equipo técnico necesita definir la clase Alumno como entidad persistente conforme al estándar Jakarta Persistence compatible con Hibernate. ¿Cuál es la anotación correcta que deben emplear para definir esa clase como entidad persistente?",
    "opciones": [
     "@Entity",
@@ -74,7 +74,7 @@
   },
   {
    "id": "s105",
-   "tema": 23,
+   "tema": 24,
    "enunciado": "El sistema implementa un servicio Java que calcula el número total de matrículas de un alumno a partir de los datos recuperados desde la base de datos. El equipo técnico desea verificar mediante una prueba unitaria utilizando JUnit 6 que el método calcularMatriculas() devuelve el valor correcto. La clase a probar es: public class AlumnoService { public int calcularMatriculas(int matriculas) { return matriculas; } } ¿Cuál de las siguientes implementaciones de la prueba unitaria es correcta?",
    "opciones": [
     "@Test void testCalcularMatriculas() { AlumnoService service = new AlumnoService(); assertEquals(3, service.calcularMatriculas(3)); }",
@@ -89,7 +89,7 @@
   },
   {
    "id": "s106",
-   "tema": 19,
+   "tema": 20,
    "enunciado": "Se necesita ejecutar la aplicación Spring Boot. ¿Cuál es el comando de Maven correcto?",
    "opciones": [
     "mvn spring-boot:launch",
@@ -104,7 +104,7 @@
   },
   {
    "id": "s107",
-   "tema": 21,
+   "tema": 22,
    "enunciado": "El equipo técnico necesita definir una estructura HTML5 válida que incluya un contenedor para mostrar el listado de alumnos, cumpliendo el estándar HTML5 W3C y asegurando compatibilidad con navegadores modernos utilizados en el Ministerio. ¿Cuál de las siguientes estructuras es correcta?",
    "opciones": [
     "<html><body><div id=\"alumnos\"></div></body></html>",
@@ -119,7 +119,7 @@
   },
   {
    "id": "s108",
-   "tema": 21,
+   "tema": 22,
    "enunciado": "Se debe garantizar que los documentos XML generados estén bien formados conforme a la especificación XML 1.0 para permitir su procesamiento correcto por sistemas externos. ¿Cuál de los siguientes fragmentos XML está bien formado?",
    "opciones": [
     "<?xml version=\"1.0\" encoding=\"UTF-8\"?><alumno><id_alumno>10</nombre><nombre>Juan Pérez</nombre></alumno>",
@@ -134,7 +134,7 @@
   },
   {
    "id": "s109",
-   "tema": 16,
+   "tema": 17,
    "enunciado": "Se requiere mejorar la experiencia del usuario permitiendo interacción dinámica en EDUCA-DATA 2030. ¿Qué lenguaje permite implementar esta funcionalidad, de forma que los navegadores Google Chrome, Microsoft Edge y Mozilla Firefox la ejecuten de forma nativa?",
    "opciones": [
     "Python 3.11",
@@ -149,7 +149,7 @@
   },
   {
    "id": "s110",
-   "tema": 20,
+   "tema": 21,
    "enunciado": "El sistema implementa un Web Service REST que permite registrar un nuevo alumno en la base de datos. Lo utiliza una aplicación administrativa que envía una solicitud al backend para crear el nuevo registro. Tras crear correctamente el recurso en la base de datos, el Web Service debe devolver el código HTTP adecuado conforme a los estándares REST. ¿Cuál es el código de estado HTTP que existe específicamente para responder a este caso?",
    "opciones": [
     "200 OK",
@@ -163,7 +163,7 @@
   },
   {
    "id": "s111",
-   "tema": 22,
+   "tema": 23,
    "enunciado": "Se debe implementar correctamente la estructura del contenido principal del aplicativo, garantizando accesibilidad a usuarios que utilizan tecnologías de asistencia como lectores de pantalla. ¿Qué actuación se recomienda en las pautas de accesibilidad WCAG 2.1?",
    "opciones": [
     "Utilizar tablas HTML <table> para estructurar todo el contenido.",
@@ -178,7 +178,7 @@
   },
   {
    "id": "s112",
-   "tema": 22,
+   "tema": 23,
    "enunciado": "¿Cuál de estas opciones recomienda OWASP para prevenir ataques XSS en la aplicación?",
    "opciones": [
     "Validar y escapar correctamente los datos antes de mostrarlos en el navegador.",
@@ -193,7 +193,7 @@
   },
   {
    "id": "s1r01",
-   "tema": 19,
+   "tema": 20,
    "enunciado": "Para el mantenimiento de la aplicación, se requiere ejecutar un código de limpieza cuando el motor Catalina de Tomcat se detenga por completo, pero antes de que la máquina virtual de Java finalice. ¿Cuál es la opción correcta para ello?",
    "opciones": [
     "Registrar un shutdown hook.",

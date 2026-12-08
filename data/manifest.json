@@ -42,7 +42,6 @@
     "t12-propio.json",
     "t13-propio.json",
     "t14-propio.json",
-    "t15-propio.json",
     "t16-propio.json",
     "t17-propio.json",
     "t18-propio.json",
@@ -60,6 +59,7 @@
     "t30-propio.json",
     "t31-propio.json",
     "t32-propio.json",
-    "t33-propio.json"
+    "t33-propio.json",
+    "t34-propio.json"
   ]
 }

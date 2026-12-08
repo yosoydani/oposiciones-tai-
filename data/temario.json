@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-12",
+  "actualizado": "2026-12-08",
   "indice": "https://claude.ai/artifact/XW4sESDcBBPBHmUz1BDRLX",
   "bloques": [
     {
@@ -59,14 +59,16 @@
     {
       "n": 7,
       "bloque": "I",
-      "titulo": "Protección de datos personales y derechos digitales",
-      "doc": "https://claude.ai/artifact/A9KvtvthtAY5AiWPmy9zXe"
+      "titulo": "Protección de datos personales, derechos digitales y Reglamento europeo de inteligencia artificial",
+      "doc": "https://claude.ai/artifact/A9KvtvthtAY5AiWPmy9zXe",
+      "nota": "El programa de 2026 añade a este tema el Reglamento europeo de inteligencia artificial. Este texto aún no lo cubre; se ampliará."
     },
     {
       "n": 8,
       "bloque": "I",
-      "titulo": "Acceso electrónico a servicios públicos, ENS e interoperabilidad",
-      "doc": "https://claude.ai/artifact/ReZKQr35XpzF7uN9a2GKJw"
+      "titulo": "Acceso electrónico a servicios públicos, gestión electrónica del procedimiento, ENS, ENI y guías CCN-STIC 800",
+      "doc": "https://claude.ai/artifact/ReZKQr35XpzF7uN9a2GKJw",
+      "nota": "El programa de 2026 añade a este tema las guías CCN-STIC de la serie 800. Este texto aún no lo cubre; se ampliará."
     },
     {
       "n": 9,
@@ -83,8 +85,9 @@
     {
       "n": 11,
       "bloque": "II",
-      "titulo": "Periféricos: conectividad, impresión, almacenamiento, visualización, digitalización",
-      "doc": "https://claude.ai/artifact/KiHNZbif8Xzfpx7NEfQbgf"
+      "titulo": "Periféricos: conectividad, impresión, almacenamiento, visualización, digitalización y videoconferencia",
+      "doc": "https://claude.ai/artifact/KiHNZbif8Xzfpx7NEfQbgf",
+      "nota": "El programa de 2026 añade a este tema los periféricos de videoconferencia. Este texto aún no lo cubre; se ampliará."
     },
     {
       "n": 12,
@@ -106,117 +109,126 @@
     },
     {
       "n": 15,
+      "bloque": "II",
+      "titulo": "Fundamentos de inteligencia artificial, uso responsable, inteligencia de negocio, cuadros de mando, OLTP y OLAP",
+      "doc": null
+    },
+    {
+      "n": 16,
       "bloque": "III",
       "titulo": "Modelado de datos, diseño de BD, modelo relacional y normalización",
       "doc": "https://claude.ai/artifact/FCx7CnPmGrbB6soe79tCrN"
     },
     {
-      "n": 16,
+      "n": 17,
       "bloque": "III",
       "titulo": "Lenguajes de programación: tipos, operadores, control de flujo, funciones",
       "doc": "https://claude.ai/artifact/XC7F1DBnCVkNT9prrPvxK7"
     },
     {
-      "n": 17,
+      "n": 18,
       "bloque": "III",
       "titulo": "SQL estándar, procedimientos almacenados y disparadores",
       "doc": "https://claude.ai/artifact/UZPQk9QqwsF3f9CKEXCy3S"
     },
     {
-      "n": 18,
+      "n": 19,
       "bloque": "III",
       "titulo": "Programación orientada a objetos, patrones de diseño y UML",
       "doc": "https://claude.ai/artifact/HQ7jox2KKzTEeSU7we4ueD"
     },
     {
-      "n": 19,
+      "n": 20,
       "bloque": "III",
       "titulo": "Java EE / Jakarta EE y plataforma .NET",
       "doc": "https://claude.ai/artifact/PKk1aEh5mvuaJh5wtN5gDz"
     },
     {
-      "n": 20,
+      "n": 21,
       "bloque": "III",
       "titulo": "Arquitecturas cliente/servidor y multicapa, servicios web",
       "doc": "https://claude.ai/artifact/XvJ289ofaHVMmsFjEkKzZ9"
     },
     {
-      "n": 21,
+      "n": 22,
       "bloque": "III",
       "titulo": "Aplicaciones web front-end y servidor, marcado, navegadores, scripts",
       "doc": "https://claude.ai/artifact/PHP7r8kn5oe1qj8VWcY6L1"
     },
     {
-      "n": 22,
+      "n": 23,
       "bloque": "III",
       "titulo": "Accesibilidad, diseño universal, usabilidad y desarrollo seguro",
       "doc": "https://claude.ai/artifact/ByKryh5DUdgDpMSwcnafiX"
     },
     {
-      "n": 23,
+      "n": 24,
       "bloque": "III",
-      "titulo": "Repositorios, documentación, metodologías, pruebas y control de versiones",
-      "doc": "https://claude.ai/artifact/AMWAh2STVZeMfoJ2FoiLYM"
+      "titulo": "Repositorios, documentación, metodologías clásicas y ágiles, integración continua, pruebas y control de versiones",
+      "doc": "https://claude.ai/artifact/AMWAh2STVZeMfoJ2FoiLYM",
+      "nota": "El programa de 2026 añade a este tema la integración continua. Este texto aún no lo cubre; se ampliará."
     },
     {
-      "n": 24,
+      "n": 25,
       "bloque": "IV",
       "titulo": "Administración del sistema operativo y software de base",
       "doc": "https://claude.ai/artifact/9MTdzVk2KxU3rBNtYxps74"
     },
     {
-      "n": 25,
+      "n": 26,
       "bloque": "IV",
       "titulo": "Administración de BD, almacenamiento, copias de seguridad y virtualización",
       "doc": "https://claude.ai/artifact/8FnuabY9EaDe1ecbqKYGHr"
     },
     {
-      "n": 26,
+      "n": 27,
       "bloque": "IV",
       "titulo": "Servidores de correo, contenedores y microservicios",
       "doc": "https://claude.ai/artifact/R6zYRECurv3xVAZpZ48Heh"
     },
     {
-      "n": 27,
+      "n": 28,
       "bloque": "IV",
-      "titulo": "Redes de área local: usuarios, dispositivos y monitorización de tráfico",
-      "doc": "https://claude.ai/artifact/JNJD74bT4NeBPuXQqqQdsf"
+      "titulo": "Servidores de correo, contenedores, microservicios y computación en la nube (IaaS, PaaS, SaaS)",
+      "doc": "https://claude.ai/artifact/JNJD74bT4NeBPuXQqqQdsf",
+      "nota": "El programa de 2026 añade a este tema la computación en la nube (IaaS, PaaS, SaaS; nubes privadas, públicas e híbridas). Este texto aún no lo cubre; se ampliará."
     },
     {
-      "n": 28,
+      "n": 29,
       "bloque": "IV",
       "titulo": "Seguridad de sistemas: física, lógica, amenazas, criptografía, CPD, incidencias",
       "doc": "https://claude.ai/artifact/FemAq2CnVFPNMdAbMcNdko"
     },
     {
-      "n": 29,
+      "n": 30,
       "bloque": "IV",
       "titulo": "Comunicaciones: medios, equipos, redes móviles e inalámbricas",
       "doc": "https://claude.ai/artifact/MpeWkGuNp9hu43qjfVbx9G"
     },
     {
-      "n": 30,
+      "n": 31,
       "bloque": "IV",
       "titulo": "Modelos OSI y TCP/IP, protocolos TCP/IP",
       "doc": "https://claude.ai/artifact/K447V9cVT3eFRw4gC7yJhX"
     },
     {
-      "n": 31,
+      "n": 32,
       "bloque": "IV",
       "titulo": "Internet: arquitectura, servicios, HTTP, HTTPS, SSL/TLS",
       "doc": "https://claude.ai/artifact/YNSiaeo5x6TcpAzejs4nsA"
     },
     {
-      "n": 32,
+      "n": 33,
       "bloque": "IV",
       "titulo": "Seguridad en redes: perimetral, acceso remoto, VPN, puesto de usuario",
       "doc": "https://claude.ai/artifact/SeMX75FiEFyBWSS5tobmag"
     },
     {
-      "n": 33,
+      "n": 34,
       "bloque": "IV",
       "titulo": "Redes locales: topología, transmisión, acceso al medio, interconexión",
       "doc": "https://claude.ai/artifact/WZbnaw5T12AGZPoWP1dHYn"
     }
-  ]
+  ],
+  "programa": "Anexo V de la Resolución de 24 de noviembre de 2026 (BOE-A-2026-24839), 34 temas"
 }

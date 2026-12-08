@@ -1,791 +1,791 @@
 {
-  "titulo": "Tema 25 · test",
-  "fuente": "propio",
-  "tema": 25,
-  "convocatoria": null,
-  "minutos": 45,
-  "origen": "Doc «Tema 25. Bases de datos, almacenamiento, backup y virtualización»: test del doc (01-20) y preguntas nuevas sobre su contenido (21-60)",
-  "actualizado": "2026-11-12",
-  "preguntas": [
-    {
-      "id": "01",
-      "tema": 25,
-      "enunciado": "El número mínimo de discos para montar un RAID 5 es:",
-      "opciones": [
-        "2",
-        "3",
-        "4",
-        "5"
-      ],
-      "correcta": 1,
-      "explicacion": "RAID 5 reparte datos y **paridad distribuida** entre los discos, así que necesita **al menos 3**. Con 2 discos solo caben RAID 0 o RAID 1, y 4 es el mínimo de RAID 6 y RAID 10. Truco: RAID 5 = mínimo 3, RAID 6 = mínimo 4."
-    },
-    {
-      "id": "02",
-      "tema": 25,
-      "enunciado": "Con 8 discos de 2 TB en RAID 6, la capacidad útil es:",
-      "opciones": [
-        "16 TB",
-        "14 TB",
-        "12 TB",
-        "8 TB"
-      ],
-      "correcta": 2,
-      "explicacion": "RAID 6 dedica el equivalente a dos discos a la doble paridad: **(n−2) × C = 6 × 2 TB = 12 TB**. 16 TB sería RAID 0 (sin paridad), 14 TB RAID 5 (n−1) y 8 TB RAID 10 (la mitad)."
-    },
-    {
-      "id": "03",
-      "tema": 25,
-      "enunciado": "¿Qué nivel RAID no ofrece ninguna tolerancia a fallos?",
-      "opciones": [
-        "RAID 0",
-        "RAID 1",
-        "RAID 5",
-        "RAID 10"
-      ],
-      "correcta": 0,
-      "explicacion": "**RAID 0** solo hace *striping* sin paridad ni espejo: si falla un disco se pierde todo el conjunto. RAID 1 y RAID 10 tienen espejo y RAID 5 tiene paridad, por lo que toleran al menos un fallo."
-    },
-    {
-      "id": "04",
-      "tema": 25,
-      "enunciado": "Un NAS se caracteriza por:",
-      "opciones": [
-        "Conectarse directamente al servidor por SAS",
-        "Ofrecer acceso por bloques mediante Fibre Channel",
-        "Requerir HBA en cada cliente",
-        "Ofrecer acceso a nivel de ficheros por la red IP mediante NFS o SMB"
-      ],
-      "correcta": 3,
-      "explicacion": "El NAS sirve **ficheros por la red IP** con **NFS o SMB/CIFS** y el sistema de ficheros reside en el propio NAS. La conexión directa por SAS es DAS, y el acceso por bloques con Fibre Channel y HBA es propio de la SAN."
-    },
-    {
-      "id": "05",
-      "tema": 25,
-      "enunciado": "El puerto TCP por defecto de iSCSI es:",
-      "opciones": [
-        "445",
-        "3260",
-        "2049",
-        "3389"
-      ],
-      "correcta": 1,
-      "explicacion": "iSCSI encapsula SCSI sobre TCP/IP en el puerto **3260**. El 445 es SMB, el 2049 es NFS y el 3389 es RDP (escritorio remoto)."
-    },
-    {
-      "id": "06",
-      "tema": 25,
-      "enunciado": "Se hace copia completa el domingo e incrementales de lunes a sábado. Si el viernes por la mañana se pierde todo, hay que restaurar:",
-      "opciones": [
-        "Solo la completa del domingo",
-        "La completa y la incremental del jueves",
-        "La completa y las incrementales de lunes a jueves",
-        "Solo la incremental del jueves"
-      ],
-      "correcta": 2,
-      "explicacion": "Cada incremental guarda solo lo cambiado desde la copia anterior de cualquier tipo, así que hay que restaurar **la completa + todas las incrementales posteriores** (lunes a jueves; la del viernes aún no se ha hecho). Restaurar la completa y solo la última copia es lo que se hace con diferenciales."
-    },
-    {
-      "id": "07",
-      "tema": 25,
-      "enunciado": "La copia diferencial contiene:",
-      "opciones": [
-        "Los cambios desde la última copia completa",
-        "Los cambios desde la última copia de cualquier tipo",
-        "Todos los datos",
-        "Solo los ficheros borrados"
-      ],
-      "correcta": 0,
-      "explicacion": "La diferencial copia lo cambiado **desde la última copia completa**, por eso crece cada día y no desmarca el bit de archivo. Lo cambiado desde la última copia de cualquier tipo es la incremental, y todos los datos es la completa."
-    },
-    {
-      "id": "08",
-      "tema": 25,
-      "enunciado": "El RPO (*Recovery Point Objective*) es:",
-      "opciones": [
-        "El tiempo máximo para restablecer el servicio",
-        "El tiempo medio entre fallos",
-        "La duración de la ventana de backup",
-        "La cantidad máxima de datos, medida en tiempo, que se puede perder"
-      ],
-      "correcta": 3,
-      "explicacion": "El RPO es la **pérdida máxima de datos tolerable, medida en tiempo hacia atrás**, y fija la frecuencia de las copias. El tiempo máximo para restablecer el servicio es el RTO y el tiempo medio entre fallos es el MTBF. Truco: RP**O** = punto (datos), RT**O** = tiempo (servicio)."
-    },
-    {
-      "id": "09",
-      "tema": 25,
-      "enunciado": "La regla 3-2-1 de copias de seguridad indica:",
-      "opciones": [
-        "3 copias diarias, 2 semanales y 1 mensual",
-        "3 copias de los datos, en 2 soportes distintos y 1 fuera de las instalaciones",
-        "3 discos, 2 de paridad y 1 de reserva",
-        "3 sedes, 2 cabinas y 1 cinta"
-      ],
-      "correcta": 1,
-      "explicacion": "La regla es **3 copias** de los datos (original + 2), en **2 soportes** o tipos de almacenamiento distintos y **1 fuera de las instalaciones** (*off-site*). Las copias diarias, semanales y mensuales recuerdan a la rotación GFS, que es otra cosa."
-    },
-    {
-      "id": "10",
-      "tema": 25,
-      "enunciado": "La técnica que asigna espacio físico a un volumen solo cuando se escriben datos es:",
-      "opciones": [
-        "*Thin provisioning*",
-        "*Thick provisioning eager zeroed*",
-        "Deduplicación",
-        "*Tiering*"
-      ],
-      "correcta": 0,
-      "explicacion": "El **thin provisioning** asigna espacio físico **solo al escribir** y permite presentar más capacidad de la que existe. El *thick provisioning* reserva todo al crear el volumen, la deduplicación elimina bloques repetidos y el *tiering* mueve datos entre niveles."
-    },
-    {
-      "id": "11",
-      "tema": 25,
-      "enunciado": "En una *snapshot* de tipo *copy-on-write*:",
-      "opciones": [
-        "Se copia el volumen completo al crearla",
-        "Las nuevas escrituras se redirigen a bloques nuevos",
-        "Antes de sobrescribir un bloque se copia su contenido original al área de la instantánea",
-        "No se puede revertir el volumen"
-      ],
-      "correcta": 2,
-      "explicacion": "En **COW**, **antes de sobrescribir un bloque se copia el original** al área de la *snapshot*, lo que penaliza las escrituras. Redirigir las nuevas escrituras a bloques nuevos es *redirect-on-write* (ROW). Copiar el volumen entero es un clon, no una *snapshot*."
-    },
-    {
-      "id": "12",
-      "tema": 25,
-      "enunciado": "Respecto a la compatibilidad de las unidades LTO-10:",
-      "opciones": [
-        "Leen y escriben LTO-9",
-        "Leen LTO-8 y LTO-9",
-        "Solo leen LTO-9",
-        "No leen ni escriben cartuchos de generaciones anteriores"
-      ],
-      "correcta": 3,
-      "explicacion": "Según el LTO Program, LTO-10 **no tiene compatibilidad hacia atrás**: no lee ni escribe LTO-9. Es una ruptura con la norma de LTO-8 y LTO-9, que sí leen y escriben la generación anterior (por eso las otras opciones parecen razonables)."
-    },
-    {
-      "id": "13",
-      "tema": 25,
-      "enunciado": "Es un hipervisor de tipo 2:",
-      "opciones": [
-        "VMware ESXi",
-        "Oracle VirtualBox",
-        "Microsoft Hyper-V",
-        "KVM"
-      ],
-      "correcta": 1,
-      "explicacion": "**Oracle VirtualBox** se instala como aplicación sobre un SO anfitrión, que es lo que define al tipo 2 (alojado). ESXi, Hyper-V y KVM se ejecutan directamente sobre el hardware o forman parte del núcleo, así que son de tipo 1."
-    },
-    {
-      "id": "14",
-      "tema": 25,
-      "enunciado": "La función de VMware que mueve una VM encendida de un host a otro sin parada es:",
-      "opciones": [
-        "vMotion",
-        "vSphere HA",
-        "Storage DRS",
-        "Site Recovery Manager"
-      ],
-      "correcta": 0,
-      "explicacion": "**vMotion** es la migración en caliente de una VM entre hosts sin parada (en Hyper-V, Live Migration). vSphere HA reinicia la VM en otro host tras un fallo, Storage DRS reparte almacenamiento y Site Recovery Manager orquesta la recuperación en otra sede."
-    },
-    {
-      "id": "15",
-      "tema": 25,
-      "enunciado": "Diferencia entre vSphere HA y Fault Tolerance:",
-      "opciones": [
-        "HA no necesita clúster",
-        "FT reinicia la VM en otro host",
-        "HA reinicia la VM en otro host tras el fallo; FT mantiene una copia sincronizada que toma el relevo sin parada",
-        "Son la misma función"
-      ],
-      "correcta": 2,
-      "explicacion": "**HA reinicia** la VM en otro host, con una breve interrupción; **FT** mantiene una VM secundaria sincronizada que toma el relevo **sin parada**. HA sí necesita clúster, y reiniciar la VM es lo que hace HA, no FT."
-    },
-    {
-      "id": "16",
-      "tema": 25,
-      "enunciado": "En VDI, un escritorio no persistente:",
-      "opciones": [
-        "Conserva todos los cambios del usuario en la VM",
-        "Requiere un hipervisor tipo 2",
-        "Se instala en el equipo local",
-        "Vuelve al estado de la imagen maestra al cerrar sesión"
-      ],
-      "correcta": 3,
-      "explicacion": "El escritorio no persistente (*pooled*) **vuelve al estado de la imagen maestra al cerrar sesión**; el perfil y los datos se guardan aparte (FSLogix, perfiles móviles). Conservar los cambios es propio del persistente, y la VDI no exige un hipervisor tipo 2: los escritorios suelen ejecutarse en hipervisores del CPD."
-    },
-    {
-      "id": "17",
-      "tema": 25,
-      "enunciado": "Las sentencias `GRANT` y `REVOKE` pertenecen al:",
-      "opciones": [
-        "DDL",
-        "DCL",
-        "DML",
-        "TCL"
-      ],
-      "correcta": 1,
-      "explicacion": "`GRANT` y `REVOKE` forman el **DCL** (lenguaje de control de datos), que gestiona permisos. El DDL define estructuras (`CREATE`, `ALTER`), el DML manipula datos (`SELECT`, `INSERT`) y el TCL controla transacciones (`COMMIT`, `ROLLBACK`)."
-    },
-    {
-      "id": "18",
-      "tema": 25,
-      "enunciado": "El tipo de índice más adecuado para una columna con muy pocos valores distintos en un entorno de consulta es:",
-      "opciones": [
-        "Bitmap",
-        "Hash",
-        "Árbol B agrupado",
-        "Texto completo"
-      ],
-      "correcta": 0,
-      "explicacion": "El índice **bitmap** es eficiente con **baja cardinalidad** y pocas escrituras, típico de entornos de consulta. El hash solo sirve para igualdad, el árbol B es el de uso general y el de texto completo es para buscar palabras en textos."
-    },
-    {
-      "id": "19",
-      "tema": 25,
-      "enunciado": "En VMware, la tecnología que permite copias incrementales de VM copiando solo los bloques modificados es:",
-      "opciones": [
-        "VAAI",
-        "EVC",
-        "CBT (*Changed Block Tracking*)",
-        "DRS"
-      ],
-      "correcta": 2,
-      "explicacion": "**CBT** registra los **bloques cambiados** de los discos virtuales para hacer incrementales rápidas (en Hyper-V, RCT). VAAI descarga operaciones de copia en la cabina, EVC hace compatibles las CPU para vMotion y DRS reparte la carga."
-    },
-    {
-      "id": "20",
-      "tema": 25,
-      "enunciado": "En el Esquema Nacional de Seguridad (RD 311/2022), la medida dedicada a las copias de seguridad es:",
-      "opciones": [
-        "op.exp.2",
-        "mp.si.1",
-        "org.1",
-        "mp.info.6"
-      ],
-      "correcta": 3,
-      "explicacion": "La medida es **mp.info.6 «Copias de seguridad»**: medidas de protección (mp), grupo de protección de la información (info). Las de marco organizativo empiezan por org y las del marco operacional por op; mp.si corresponde a los soportes de información."
-    },
-    {
-      "id": "21",
-      "tema": 25,
-      "enunciado": "¿Qué figura define las políticas, el modelo y el significado de los datos a nivel organizativo, sin ocuparse de su implantación técnica?",
-      "opciones": [
-        "El administrador de bases de datos (DBA)",
-        "El administrador de datos (DA)",
-        "El administrador de sistemas",
-        "El desarrollador de aplicaciones"
-      ],
-      "correcta": 1,
-      "explicacion": "El **administrador de datos (DA)** fija políticas, modelo y significado de los datos a nivel organizativo. El **DBA** las implanta técnicamente y vela por la disponibilidad, integridad, seguridad y rendimiento del SGBD. Truco: el DA decide qué datos y para qué; el DBA, cómo funcionan."
-    },
-    {
-      "id": "22",
-      "tema": 25,
-      "enunciado": "¿Qué nivel de aislamiento SQL permite las lecturas sucias?",
-      "opciones": [
-        "READ COMMITTED",
-        "REPEATABLE READ",
-        "SERIALIZABLE",
-        "READ UNCOMMITTED"
-      ],
-      "correcta": 3,
-      "explicacion": "**READ UNCOMMITTED** es el nivel más bajo y permite leer datos aún no confirmados (lecturas sucias). De menor a mayor siguen READ COMMITTED, REPEATABLE READ y SERIALIZABLE, que ya impiden las lecturas sucias."
-    },
-    {
-      "id": "23",
-      "tema": 25,
-      "enunciado": "Tras ejecutar `GRANT SELECT ON expedientes TO ana WITH GRANT OPTION;`, la usuaria ana:",
-      "opciones": [
-        "Puede consultar expedientes y además conceder ese mismo privilegio a otros usuarios",
-        "Obtiene todos los privilegios de objeto sobre la tabla expedientes",
-        "Puede consultar expedientes, pero solo a través de un rol",
-        "Puede consultar y modificar las filas de la tabla expedientes"
-      ],
-      "correcta": 0,
-      "explicacion": "**WITH GRANT OPTION** permite al receptor **conceder a otros** el privilegio recibido; aquí solo es `SELECT`. No otorga todos los privilegios ni permite modificar filas (eso exigiría `UPDATE`), y no tiene nada que ver con roles."
-    },
-    {
-      "id": "24",
-      "tema": 25,
-      "enunciado": "¿Qué tipo de índice solo es útil para búsquedas por igualdad y no sirve para consultas por rango?",
-      "opciones": [
-        "Árbol B+",
-        "Bitmap",
-        "Hash",
-        "Agrupado (*clustered*)"
-      ],
-      "correcta": 2,
-      "explicacion": "El índice **hash** calcula una función sobre la clave y solo resuelve **igualdades**. El árbol B/B+ sirve para igualdad y rangos y es el más común; el bitmap es para columnas con pocos valores distintos, y el agrupado ordena físicamente la tabla."
-    },
-    {
-      "id": "25",
-      "tema": 25,
-      "enunciado": "En PostgreSQL, ¿qué comando recupera el espacio ocupado por las filas muertas?",
-      "opciones": [
-        "ANALYZE",
-        "VACUUM",
-        "UPDATE STATISTICS",
-        "CHECKPOINT"
-      ],
-      "correcta": 1,
-      "explicacion": "**VACUUM** recupera el espacio de las filas muertas en PostgreSQL. `ANALYZE` actualiza las estadísticas para el optimizador, `UPDATE STATISTICS` es el equivalente en SQL Server, y `CHECKPOINT` fuerza el volcado a disco de las páginas modificadas."
-    },
-    {
-      "id": "26",
-      "tema": 25,
-      "enunciado": "Una ventaja de la replicación síncrona de bases de datos frente a la asíncrona es que:",
-      "opciones": [
-        "Añade menos latencia a cada escritura",
-        "Es la más adecuada para largas distancias",
-        "Garantiza un RPO de 0, sin perder las últimas transacciones",
-        "No replica los borrados ni la corrupción lógica"
-      ],
-      "correcta": 2,
-      "explicacion": "La replicación **síncrona** confirma la escritura en ambos extremos, así que da **RPO 0**, a cambio de **más latencia** (por eso es para distancias cortas). La asíncrona tiene menos latencia y sirve para largas distancias, pero puede perder las últimas transacciones. Ninguna de las dos evita replicar borrados o corrupción."
-    },
-    {
-      "id": "27",
-      "tema": 25,
-      "enunciado": "¿Qué es NVMe?",
-      "opciones": [
-        "Una interfaz para discos mecánicos basada en SAS",
-        "Un nivel RAID optimizado para discos flash",
-        "Un protocolo de red para compartir ficheros entre clientes",
-        "Un protocolo para SSD sobre PCIe, con colas múltiples, que sustituye a AHCI"
-      ],
-      "correcta": 3,
-      "explicacion": "**NVMe** es el protocolo para **SSD sobre PCIe**, con múltiples colas y muy baja latencia, que sustituye a AHCI (pensado para discos SATA). No es un nivel RAID ni un protocolo de ficheros; su extensión por red es NVMe-oF, que da acceso por bloques."
-    },
-    {
-      "id": "28",
-      "tema": 25,
-      "enunciado": "¿Cuál es la penalización de escritura de RAID 5, en operaciones de E/S por cada escritura lógica?",
-      "opciones": [
-        "1",
-        "2",
-        "4",
-        "6"
-      ],
-      "correcta": 2,
-      "explicacion": "En RAID 5 cada escritura exige **4 E/S**: leer dato y paridad antiguos y escribir dato y paridad nuevos. RAID 1/10 tiene penalización 2 (se escribe en los dos espejos) y RAID 6 tiene 6 por la doble paridad."
-    },
-    {
-      "id": "29",
-      "tema": 25,
-      "enunciado": "¿Qué capacidad útil se obtiene con 5 discos de 4 TB en RAID 5?",
-      "opciones": [
-        "20 TB",
-        "16 TB",
-        "12 TB",
-        "10 TB"
-      ],
-      "correcta": 1,
-      "explicacion": "En RAID 5 la paridad ocupa el equivalente a un disco: **(n−1) × C = 4 × 4 TB = 16 TB**. 20 TB sería RAID 0, 12 TB RAID 6 (n−2) y 10 TB la mitad, como en un espejo."
-    },
-    {
-      "id": "30",
-      "tema": 25,
-      "enunciado": "¿Qué capacidad útil se obtiene con 8 discos de 2 TB en RAID 10?",
-      "opciones": [
-        "8 TB",
-        "12 TB",
-        "14 TB",
-        "16 TB"
-      ],
-      "correcta": 0,
-      "explicacion": "En RAID 10 cada dato está en un espejo, así que la capacidad es **n/2 × C = 4 × 2 TB = 8 TB**. 12 TB sería RAID 6, 14 TB RAID 5 y 16 TB RAID 0 con esos mismos discos."
-    },
-    {
-      "id": "31",
-      "tema": 25,
-      "enunciado": "En una SAN Fibre Channel, el control realizado en los conmutadores FC para decidir qué servidores ven qué puertos de la cabina se denomina:",
-      "opciones": [
-        "LUN masking",
-        "Multipath (MPIO)",
-        "Thin provisioning",
-        "Zoning"
-      ],
-      "correcta": 3,
-      "explicacion": "El **zoning** se configura **en los conmutadores FC**. El **LUN masking** hace un control parecido pero **en la cabina**, decidiendo qué LUN ve cada servidor. MPIO da varios caminos al mismo LUN y el *thin provisioning* es una técnica de asignación de espacio."
-    },
-    {
-      "id": "32",
-      "tema": 25,
-      "enunciado": "El almacenamiento de objetos se caracteriza por:",
-      "opciones": [
-        "Ofrecer acceso por bloques mediante iSCSI",
-        "Exportar un sistema de ficheros jerárquico por NFS",
-        "Guardar datos, metadatos e identificador en un espacio plano, con acceso por API HTTP como S3",
-        "Presentar LUN a los servidores mediante Fibre Channel"
-      ],
-      "correcta": 2,
-      "explicacion": "El almacenamiento de objetos guarda **datos + metadatos + identificador** en un espacio plano y se accede por **API HTTP**, con **S3** como estándar de facto (MinIO, Ceph). El acceso por bloques con iSCSI o FC es de la SAN, y el sistema de ficheros por NFS es del NAS."
-    },
-    {
-      "id": "33",
-      "tema": 25,
-      "enunciado": "En iSCSI, los iniciadores y los destinos se identifican mediante nombres con formato:",
-      "opciones": [
-        "WWPN",
-        "WWNN",
-        "LUN",
-        "IQN"
-      ],
-      "correcta": 3,
-      "explicacion": "iSCSI identifica iniciadores y destinos con nombres **IQN** y autentica con CHAP. WWPN y WWNN son los identificadores WWN de **Fibre Channel** (por puerto y por nodo), y el LUN es el volumen lógico que presenta la cabina, no un nombre de nodo."
-    },
-    {
-      "id": "34",
-      "tema": 25,
-      "enunciado": "En LVM de Linux, ¿qué efecto tiene la opción `-r` en `lvextend -r -L +50G /dev/datos/lv_bd`?",
-      "opciones": [
-        "Amplía también el sistema de ficheros del volumen lógico",
-        "Reduce el volumen lógico en 50 GB",
-        "Crea una *snapshot* de 50 GB del volumen",
-        "Mueve los datos del volumen a otro volumen físico"
-      ],
-      "correcta": 0,
-      "explicacion": "Con **`-r`** (*resizefs*), `lvextend` **amplía también el sistema de ficheros** además del volumen lógico; `-L +50G` indica que se añaden 50 GB. Reducir sería `lvreduce`, una *snapshot* se crea con `lvcreate -s` y mover datos entre discos es `pvmove`."
-    },
-    {
-      "id": "35",
-      "tema": 25,
-      "enunciado": "¿Cuál es el principal riesgo del *thin provisioning*?",
-      "opciones": [
-        "Que reserva todo el espacio al crear el volumen y lo desperdicia",
-        "Que, si se agota el *pool* físico, fallan las escrituras",
-        "Que impide hacer *snapshots* de los volúmenes",
-        "Que no se puede combinar con la deduplicación"
-      ],
-      "correcta": 1,
-      "explicacion": "Como se presenta más capacidad de la que existe (*overcommit*), **si el pool físico se llena fallan las escrituras**; por eso hay que vigilar su ocupación. Reservar todo al crear el volumen es justo lo contrario: el *thick provisioning*."
-    },
-    {
-      "id": "36",
-      "tema": 25,
-      "enunciado": "La deduplicación que se realiza en el mismo momento en que se escriben los datos se denomina:",
-      "opciones": [
-        "*Inline*",
-        "*Post-process*",
-        "Compresión sin pérdida",
-        "*Tiering* automático"
-      ],
-      "correcta": 0,
-      "explicacion": "La deduplicación **inline** se hace **al escribir**; la *post-process* se hace después, sobre datos ya guardados. La compresión reduce el tamaño con algoritmos, sin buscar bloques repetidos, y el *tiering* mueve datos entre niveles."
-    },
-    {
-      "id": "37",
-      "tema": 25,
-      "enunciado": "La hiperconvergencia (HCI) consiste en:",
-      "opciones": [
-        "Agrupar varias cabinas heterogéneas mediante un *appliance* de virtualización en la red",
-        "Servir acceso por bloques y por ficheros desde una misma cabina",
-        "Integrar cómputo, almacenamiento definido por software y red en los mismos nodos x86, que escalan añadiendo nodos",
-        "Conectar cada servidor a la cabina mediante dos *fabrics* FC redundantes"
-      ],
-      "correcta": 2,
-      "explicacion": "La **HCI** junta **cómputo, almacenamiento SDS y red en los mismos nodos x86** gestionados como un todo, y **escala añadiendo nodos** (vSAN, Nutanix, Azure Local, Proxmox con Ceph). Servir bloques y ficheros desde una cabina es el almacenamiento unificado, y agrupar cabinas con un *appliance* es virtualización en la red."
-    },
-    {
-      "id": "38",
-      "tema": 25,
-      "enunciado": "Las funciones VAAI (VMware) y ODX (Windows) sirven para:",
-      "opciones": [
-        "Cifrar en reposo los datos de la cabina",
-        "Limitar las IOPS de cada volumen",
-        "Replicar los volúmenes a otra sede",
-        "Descargar en la cabina las operaciones de copia"
-      ],
-      "correcta": 3,
-      "explicacion": "**VAAI** y **ODX** integran el hipervisor o el SO con la cabina para que esta **haga las operaciones de copia**, sin pasar los datos por el servidor. Limitar IOPS es la QoS de almacenamiento y el cifrado en reposo lo hacen los discos SED o la controladora."
-    },
-    {
-      "id": "39",
-      "tema": 25,
-      "enunciado": "Una organización establece que no puede perder más de una hora de datos de su sistema de expedientes. Este requisito:",
-      "opciones": [
-        "Es un RTO de 1 hora y determina la tecnología de recuperación",
-        "Es un RPO de 1 hora y obliga a copiar o replicar los datos al menos cada hora",
-        "Es un MTPD de 1 hora y fija la duración de la ventana de backup",
-        "Es una retención de 1 hora para cada copia de seguridad"
-      ],
-      "correcta": 1,
-      "explicacion": "La pérdida máxima de datos tolerable es el **RPO**, y este determina la **frecuencia** de las copias: con RPO de 1 h hay que copiar o replicar al menos cada hora. El RTO es el tiempo para restablecer el servicio, el MTPD el periodo máximo tolerable de interrupción y la retención cuánto se guarda cada copia."
-    },
-    {
-      "id": "40",
-      "tema": 25,
-      "enunciado": "Según el análisis de impacto (BIA), ¿qué relación debe cumplirse?",
-      "opciones": [
-        "El RPO debe ser siempre mayor que el RTO",
-        "El MTPD debe ser menor que el RTO",
-        "El RTO y el RPO deben coincidir",
-        "El RTO debe ser menor que el MTPD"
-      ],
-      "correcta": 3,
-      "explicacion": "El servicio debe recuperarse antes de llegar al periodo máximo tolerable de interrupción: **RTO < MTPD**. RTO y RPO miden cosas distintas (tiempo de recuperación y pérdida de datos) y no tienen por qué coincidir ni guardar un orden fijo."
-    },
-    {
-      "id": "41",
-      "tema": 25,
-      "enunciado": "Se hace copia completa el lunes y diferenciales cada noche de martes a viernes. Si el sábado se pierden los datos, ¿qué hay que restaurar?",
-      "opciones": [
-        "La completa del lunes y la diferencial del viernes",
-        "La completa del lunes y todas las diferenciales de martes a viernes",
-        "Solo la diferencial del viernes",
-        "Solo la completa del lunes"
-      ],
-      "correcta": 0,
-      "explicacion": "Cada diferencial contiene todo lo cambiado desde la última completa, así que basta **la completa + la última diferencial** (la del viernes). Restaurar todas las copias posteriores es lo que exige la incremental. La diferencial sola no sirve porque no incluye lo que no ha cambiado."
-    },
-    {
-      "id": "42",
-      "tema": 25,
-      "enunciado": "Respecto al bit de archivo, señale la afirmación correcta:",
-      "opciones": [
-        "La copia incremental no desmarca el bit de archivo",
-        "La copia completa lo desmarca y la diferencial no lo desmarca",
-        "La copia diferencial desmarca el bit de archivo",
-        "La copia completa no modifica el bit de archivo"
-      ],
-      "correcta": 1,
-      "explicacion": "La **completa y la incremental desmarcan** el bit de archivo; la **diferencial no** lo desmarca, y por eso cada diferencial vuelve a copiar todo lo cambiado desde la última completa. Truco: si la diferencial lo desmarcara, se comportaría como una incremental."
-    },
-    {
-      "id": "43",
-      "tema": 25,
-      "enunciado": "¿Cómo se denomina la copia completa que se construye en el servidor de copias combinando la última completa y las incrementales, sin volver a leer el origen?",
-      "opciones": [
-        "Copia sintética completa",
-        "Copia continua (CDP)",
-        "Copia diferencial",
-        "Copia espejo"
-      ],
-      "correcta": 0,
-      "explicacion": "La **copia sintética completa** se arma **en el servidor de copias** a partir de la completa y las incrementales, sin impacto en producción, y se restaura como una completa. CDP registra cada cambio de forma continua, y la copia espejo es una réplica exacta que también replica los borrados."
-    },
-    {
-      "id": "44",
-      "tema": 25,
-      "enunciado": "En la variante 3-2-1-1-0 de la regla de copias, los dos últimos dígitos significan:",
-      "opciones": [
-        "1 copia en la nube y 0 copias en cinta",
-        "1 copia diaria y 0 copias sin cifrar",
-        "1 copia inmutable o desconectada y 0 errores en la verificación de la restauración",
-        "1 disco de reserva y 0 discos sin paridad"
-      ],
-      "correcta": 2,
-      "explicacion": "La variante añade **1 copia inmutable o desconectada** (*air gap*) y **0 errores** al verificar la restauración. Responde sobre todo al *ransomware*: una copia que no se puede borrar y la certeza de que se puede restaurar."
-    },
-    {
-      "id": "45",
-      "tema": 25,
-      "enunciado": "En el esquema de rotación GFS (abuelo-padre-hijo), las copias «padre» son las:",
-      "opciones": [
-        "Diarias",
-        "Semanales",
-        "Mensuales",
-        "Anuales"
-      ],
-      "correcta": 1,
-      "explicacion": "En **GFS** el hijo es la copia **diaria**, el **padre la semanal** y el abuelo la **mensual**, cada una con su propia retención. Truco: de menor a mayor edad, hijo, padre y abuelo, igual que de menor a mayor periodo."
-    },
-    {
-      "id": "46",
-      "tema": 25,
-      "enunciado": "En un plan de recuperación ante desastres, el centro alternativo que está listo para operar de inmediato se denomina:",
-      "opciones": [
-        "Sala caliente (*hot site*)",
-        "Sala templada (*warm site*)",
-        "Sala fría (*cold site*)",
-        "Repositorio de copias inmutable"
-      ],
-      "correcta": 0,
-      "explicacion": "La **sala caliente** (*hot site*) está **lista para operar**. La templada está parcialmente equipada y la fría solo tiene la infraestructura básica (espacio, energía, climatización). Un repositorio inmutable protege copias, pero no es un centro donde ejecutar el servicio."
-    },
-    {
-      "id": "47",
-      "tema": 25,
-      "enunciado": "En Windows, ¿qué servicio permite obtener instantáneas coherentes de volúmenes en uso, con la colaboración de *writers* de aplicaciones como SQL Server o Exchange?",
-      "opciones": [
-        "wbadmin",
-        "ODX",
-        "RCT",
-        "VSS"
-      ],
-      "correcta": 3,
-      "explicacion": "**VSS** (*Volume Shadow Copy Service*) crea instantáneas coherentes de volúmenes en uso; los *writers* dejan los datos de cada aplicación consistentes. `wbadmin` es la herramienta de Copias de seguridad de Windows Server (que usa VSS), ODX descarga copias en la cabina y RCT es el seguimiento de cambios de Hyper-V."
-    },
-    {
-      "id": "48",
-      "tema": 25,
-      "enunciado": "En una red de copias, ¿cómo se llama la configuración en la que el servidor escribe directamente en la librería de cintas a través de la SAN?",
-      "opciones": [
-        "Server-free",
-        "LAN-free",
-        "Recuperación *bare metal*",
-        "Copia continua (CDP)"
-      ],
-      "correcta": 1,
-      "explicacion": "En la copia **LAN-free** el servidor envía los datos a la librería **por la SAN**, sin cargar la LAN. En la *server-free* es la cabina la que copia directamente, sin pasar por el servidor. *Bare metal* es una forma de restaurar y CDP un tipo de copia."
-    },
-    {
-      "id": "49",
-      "tema": 25,
-      "enunciado": "¿Cuál es la herramienta propia de Oracle para hacer copias de seguridad y recuperación de la base de datos?",
-      "opciones": [
-        "pg_basebackup",
-        "mysqldump",
-        "RMAN",
-        "wbadmin"
-      ],
-      "correcta": 2,
-      "explicacion": "**RMAN** (*Recovery Manager*) es la herramienta de copias de **Oracle**. `pg_basebackup` es de PostgreSQL, `mysqldump` hace copias lógicas en MySQL y `wbadmin` es la utilidad de copias de Windows Server."
-    },
-    {
-      "id": "50",
-      "tema": 25,
-      "enunciado": "En Hyper-V, la función equivalente al CBT de VMware, que permite copias incrementales rápidas de las VM, es:",
-      "opciones": [
-        "VADP",
-        "VSS",
-        "DRS",
-        "RCT (*Resilient Change Tracking*)"
-      ],
-      "correcta": 3,
-      "explicacion": "**RCT** (*Resilient Change Tracking*) registra en Hyper-V los bloques cambiados, igual que **CBT** en VMware. VADP son las API de protección de datos de vSphere, VSS el servicio de instantáneas de Windows y DRS el reparto de carga de VMware."
-    },
-    {
-      "id": "51",
-      "tema": 25,
-      "enunciado": "Para copiar una VM que aloja una base de datos, ¿qué tipo de consistencia es preferible?",
-      "opciones": [
-        "*Crash-consistent*, equivalente a un corte de luz",
-        "Una *snapshot* de la VM conservada en el mismo almacenamiento",
-        "*Application-consistent*, gracias a VSS o a los *guest tools*",
-        "Una copia espejo que replica los cambios al instante"
-      ],
-      "correcta": 2,
-      "explicacion": "La copia **application-consistent** hace que las aplicaciones vuelquen sus datos (**VSS** o *guest tools*) antes de la instantánea, y es la **preferible para bases de datos**. La *crash-consistent* deja la BD como tras un corte de luz. Una *snapshot* en el mismo almacenamiento o un espejo no son copias de seguridad."
-    },
-    {
-      "id": "52",
-      "tema": 25,
-      "enunciado": "Sobre las *snapshots* de máquinas virtuales, señale la afirmación INCORRECTA:",
-      "opciones": [
-        "Sustituyen a la copia de seguridad, porque se crean casi al instante",
-        "Dependen de los discos virtuales originales",
-        "Si se mantienen mucho tiempo crecen y degradan el rendimiento",
-        "La copia sin agente usa una *snapshot* temporal para copiar los discos virtuales"
-      ],
-      "correcta": 0,
-      "explicacion": "Es falso que sustituyan a la copia: **una snapshot de VM no es una copia de seguridad**, porque **depende de los discos originales**; si se pierden, se pierde también la *snapshot*. Además crece con el tiempo y degrada el rendimiento. La copia sin agente sí pide una *snapshot* temporal al hipervisor para copiar los discos."
-    },
-    {
-      "id": "53",
-      "tema": 25,
-      "enunciado": "¿Qué herramienta de línea de comandos permite gestionar máquinas virtuales KVM a través de libvirt?",
-      "opciones": [
-        "vzdump",
-        "virsh",
-        "esxcli",
-        "wbadmin"
-      ],
-      "correcta": 1,
-      "explicacion": "**virsh** es la consola de **libvirt**, con la que se gestionan las VM de KVM (su versión gráfica es `virt-manager`). `vzdump` hace copias en Proxmox VE, `esxcli` administra hosts VMware ESXi y `wbadmin` hace copias en Windows Server."
-    },
-    {
-      "id": "54",
-      "tema": 25,
-      "enunciado": "La técnica de virtualización en la que el sistema operativo invitado se modifica o usa controladores especiales, como *virtio*, para colaborar con el hipervisor es:",
-      "opciones": [
-        "La virtualización completa con traducción binaria",
-        "La virtualización a nivel de sistema operativo",
-        "La virtualización asistida por hardware",
-        "La paravirtualización"
-      ],
-      "correcta": 3,
-      "explicacion": "En la **paravirtualización** el invitado se modifica o usa controladores como **virtio**, VMware Tools o los servicios de integración, y es más eficiente. En la virtualización completa el invitado no se modifica; la asistida por hardware usa extensiones de CPU y la de nivel de SO son los contenedores."
-    },
-    {
-      "id": "55",
-      "tema": 25,
-      "enunciado": "Las extensiones del procesador Intel VT-x y AMD-V se utilizan en la:",
-      "opciones": [
-        "Virtualización asistida por hardware",
-        "Paravirtualización",
-        "Virtualización completa por traducción binaria",
-        "Virtualización de aplicaciones"
-      ],
-      "correcta": 0,
-      "explicacion": "**Intel VT-x** y **AMD-V** son la base de la **virtualización asistida por hardware**; para la memoria se añaden EPT/RVI y para la E/S VT-d/AMD-Vi y SR-IOV. La traducción binaria es justo lo que hacía el hipervisor por software cuando no existían esas extensiones."
-    },
-    {
-      "id": "56",
-      "tema": 25,
-      "enunciado": "¿Qué función de VMware reparte automáticamente la carga de las VM entre los hosts de un clúster?",
-      "opciones": [
-        "vSphere HA",
-        "Fault Tolerance",
-        "DRS",
-        "vMotion"
-      ],
-      "correcta": 2,
-      "explicacion": "**DRS** (*Distributed Resource Scheduler*) **reparte la carga** automáticamente, moviendo VM con vMotion. vMotion es solo el mecanismo de migración en caliente, HA reinicia VM tras un fallo y FT mantiene una copia sincronizada sin parada."
-    },
-    {
-      "id": "57",
-      "tema": 25,
-      "enunciado": "En un clúster de virtualización, el quórum sirve para:",
-      "opciones": [
-        "Repartir la carga de las VM entre los hosts",
-        "Evitar el *split-brain*, mediante un número impar de votos o un testigo",
-        "Mover las VM en caliente de un host a otro",
-        "Mantener una VM secundaria sincronizada con la principal"
-      ],
-      "correcta": 1,
-      "explicacion": "El **quórum** **evita el split-brain** (que dos partes del clúster crean ser la buena) con un **número impar de votos o un testigo** (*witness*). Repartir carga es DRS, mover VM en caliente es vMotion o Live Migration y la VM secundaria sincronizada es Fault Tolerance."
-    },
-    {
-      "id": "58",
-      "tema": 25,
-      "enunciado": "La modalidad de virtualización del puesto en la que varios usuarios comparten un mismo Windows Server con sesiones independientes es:",
-      "opciones": [
-        "El escritorio basado en sesión (RDSH)",
-        "La VDI con escritorios persistentes",
-        "La virtualización de aplicaciones",
-        "El escritorio como servicio (DaaS)"
-      ],
-      "correcta": 0,
-      "explicacion": "En el **escritorio basado en sesión** (RDSH, *Server-Based Computing*) **varios usuarios comparten un mismo Windows Server**: más densidad y menos aislamiento. En VDI cada usuario tiene su propia VM de escritorio, y DaaS ofrece escritorios virtuales como servicio en la nube."
-    },
-    {
-      "id": "59",
-      "tema": 25,
-      "enunciado": "La modalidad en la que la aplicación se ejecuta en el equipo local pero aislada del sistema operativo, sin instalarse, como App-V o MSIX app attach, es:",
-      "opciones": [
-        "La publicación de aplicaciones (RemoteApp)",
-        "La VDI no persistente",
-        "El escritorio basado en sesión",
-        "La virtualización de aplicaciones"
-      ],
-      "correcta": 3,
-      "explicacion": "En la **virtualización de aplicaciones** la aplicación **se ejecuta localmente pero aislada del SO**, sin instalarse (App-V, ThinApp, MSIX app attach). En la publicación de aplicaciones, como RemoteApp, la aplicación se ejecuta en el servidor y solo se ve en remoto. Truco: publicar = se ejecuta lejos; virtualizar la aplicación = se ejecuta aquí, en una burbuja."
-    },
-    {
-      "id": "60",
-      "tema": 25,
-      "enunciado": "En una infraestructura de escritorios virtuales, el componente que autentica al usuario y le asigna un escritorio es:",
-      "opciones": [
-        "La pasarela de acceso seguro",
-        "El cliente ligero (*thin client*)",
-        "El gestor de conexiones (*broker*)",
-        "El hipervisor del CPD"
-      ],
-      "correcta": 2,
-      "explicacion": "El **gestor de conexiones** (*broker*) **autentica y asigna el escritorio**. La pasarela da acceso seguro desde Internet, el cliente ligero es el dispositivo desde el que se conecta el usuario y el hipervisor ejecuta las VM de escritorio."
-    }
-  ]
+ "titulo": "Tema 25 · test",
+ "fuente": "propio",
+ "tema": 25,
+ "convocatoria": null,
+ "minutos": 45,
+ "origen": "Doc «Tema 24. Administración del sistema operativo y software de base»: test del doc (01-20) y preguntas nuevas sobre su contenido (21-60)",
+ "actualizado": "2026-11-12",
+ "preguntas": [
+  {
+   "id": "01",
+   "tema": 25,
+   "enunciado": "El identificador relativo con el que termina el SID de la cuenta Administrador local integrada de Windows es:",
+   "opciones": [
+    "0",
+    "500",
+    "501",
+    "1000"
+   ],
+   "correcta": 1,
+   "explicacion": "El SID del **Administrador** integrado termina en **-500** y el del **Invitado** en **-501**. El 0 es el UID de root en Linux, y 1000 suele ser el primer identificador de los usuarios normales. Truco: 500 Administrador, 501 Invitado, uno detrás de otro."
+  },
+  {
+   "id": "02",
+   "tema": 25,
+   "enunciado": "Un usuario pertenece a dos grupos: uno tiene «Modificar» sobre una carpeta NTFS y otro tiene «Denegar escritura» explícito. ¿Puede escribir?",
+   "opciones": [
+    "Sí, porque los permisos se acumulan",
+    "Sí, porque Modificar incluye Control total",
+    "No, porque la denegación explícita prevalece",
+    "Depende del orden alfabético de los grupos"
+   ],
+   "correcta": 2,
+   "explicacion": "En NTFS los permisos se acumulan, pero la **denegación explícita prevalece** sobre cualquier concesión, así que no puede escribir. Además, Modificar **no** incluye Control total (no permite cambiar permisos ni tomar posesión), y el orden de los grupos no influye."
+  },
+  {
+   "id": "03",
+   "tema": 25,
+   "enunciado": "Si una carpeta compartida tiene permiso de recurso compartido «Lectura» y NTFS «Control total», el permiso efectivo al acceder por la red es:",
+   "opciones": [
+    "Lectura",
+    "Control total",
+    "Modificar",
+    "Ninguno"
+   ],
+   "correcta": 0,
+   "explicacion": "Por red se aplica el **más restrictivo** entre el permiso del recurso compartido y el NTFS: entre Lectura y Control total queda **Lectura**. En acceso local solo contaría el permiso NTFS (Control total)."
+  },
+  {
+   "id": "04",
+   "tema": 25,
+   "enunciado": "El orden de aplicación de las directivas de grupo en Active Directory es:",
+   "opciones": [
+    "Dominio, sitio, OU, local",
+    "OU, dominio, sitio, local",
+    "Sitio, local, dominio, OU",
+    "Local, sitio, dominio, OU"
+   ],
+   "correcta": 3,
+   "explicacion": "El orden es **LSDOU: Local → Sitio → Dominio → OU** (de la OU padre a la hija), y en caso de conflicto **gana la última en aplicarse**, es decir, la más cercana al objeto. Truco: la sigla LSDOU se lee en el orden de aplicación."
+  },
+  {
+   "id": "05",
+   "tema": 25,
+   "enunciado": "¿Qué orden muestra el conjunto resultante de directivas aplicadas a un usuario y equipo?",
+   "opciones": [
+    "gpupdate /force",
+    "gpresult /r",
+    "secedit /refresh",
+    "gpedit.msc"
+   ],
+   "correcta": 1,
+   "explicacion": "**gpresult /r** (o /h informe.html) muestra el **conjunto resultante de directivas** (RSoP). gpupdate /force fuerza que se vuelvan a aplicar, secedit /refresh es la orden antigua equivalente y gpedit.msc es el editor de la directiva local."
+  },
+  {
+   "id": "06",
+   "tema": 25,
+   "enunciado": "En Linux, los hash de las contraseñas de los usuarios se guardan en:",
+   "opciones": [
+    "/etc/shadow",
+    "/etc/passwd",
+    "/etc/group",
+    "/etc/login.defs"
+   ],
+   "correcta": 0,
+   "explicacion": "Los hash se guardan en **/etc/shadow**, que **solo puede leer root**. /etc/passwd es legible por todos y en el campo de la contraseña solo tiene una «x». /etc/group lista los grupos y /etc/login.defs define parámetros como el UID inicial."
+  },
+  {
+   "id": "07",
+   "tema": 25,
+   "enunciado": "Tras chmod 640 informe.txt:",
+   "opciones": [
+    "El propietario puede leer, escribir y ejecutar",
+    "Todos pueden leer",
+    "El propietario lee y escribe; el grupo solo lee; otros nada",
+    "El grupo lee y escribe; otros leen"
+   ],
+   "correcta": 2,
+   "explicacion": "Cada cifra es la suma r=4, w=2, x=1: **6 = rw-** (propietario), **4 = r--** (grupo) y **0 = ---** (otros), es decir, rw-r-----. Para que el propietario pudiera ejecutar haría falta un 7."
+  },
+  {
+   "id": "08",
+   "tema": 25,
+   "enunciado": "Con umask 027, un fichero nuevo creado con permisos base 666 queda con:",
+   "opciones": [
+    "750",
+    "644",
+    "600",
+    "640"
+   ],
+   "correcta": 3,
+   "explicacion": "La umask **quita** los bits que marca: 666 sin 027 da **640** (rw-r-----). 750 sería el resultado para un **directorio** (base 777), 644 corresponde a umask 022 y 600 a umask 077."
+  },
+  {
+   "id": "09",
+   "tema": 25,
+   "enunciado": "El permiso especial que impide que un usuario borre ficheros de otros en un directorio compartido como /tmp es:",
+   "opciones": [
+    "SUID",
+    "Sticky bit",
+    "SGID",
+    "ACL por defecto"
+   ],
+   "correcta": 1,
+   "explicacion": "El **sticky bit** (1000, se ve como «t») hace que en un directorio **solo el propietario de cada fichero pueda borrarlo**, como en /tmp. SUID hace que un ejecutable corra con el UID de su propietario, y SGID en un directorio hace que los ficheros nuevos hereden el grupo."
+  },
+  {
+   "id": "10",
+   "tema": 25,
+   "enunciado": "¿Qué orden hace que el servicio nginx arranque automáticamente en cada inicio del sistema?",
+   "opciones": [
+    "systemctl enable nginx",
+    "systemctl start nginx",
+    "systemctl reload nginx",
+    "systemctl unmask nginx"
+   ],
+   "correcta": 0,
+   "explicacion": "**enable** activa el servicio **en el arranque**; **start** solo lo inicia ahora, y tras reiniciar no volvería a arrancar. reload recarga la configuración sin parar el servicio y unmask solo deshace un mask."
+  },
+  {
+   "id": "11",
+   "tema": 25,
+   "enunciado": "La línea de crontab 0 3 * * 0 /opt/backup.sh se ejecuta:",
+   "opciones": [
+    "Cada 3 minutos",
+    "El día 3 de cada mes",
+    "Los domingos a las 03:00",
+    "Todos los días a las 00:03"
+   ],
+   "correcta": 2,
+   "explicacion": "Los campos son **minuto hora día-mes mes día-semana**: minuto 0, hora 3, cualquier día y mes, y día de la semana **0 = domingo**, así que se ejecuta **los domingos a las 03:00**. «Cada 3 minutos» sería */3 en el primer campo."
+  },
+  {
+   "id": "12",
+   "tema": 25,
+   "enunciado": "La forma recomendada de modificar /etc/sudoers es:",
+   "opciones": [
+    "nano /etc/sudoers",
+    "chmod 777 /etc/sudoers y editar",
+    "sudo -e sobre /etc/passwd",
+    "visudo"
+   ],
+   "correcta": 3,
+   "explicacion": "**visudo** bloquea el fichero y **comprueba la sintaxis antes de guardar**, lo que evita quedarse sin sudo por un error. Editarlo directamente con nano no hace esa comprobación, y darle permisos 777 sería un grave fallo de seguridad."
+  },
+  {
+   "id": "13",
+   "tema": 25,
+   "enunciado": "En Debian/Ubuntu, apt update:",
+   "opciones": [
+    "Instala todas las actualizaciones pendientes",
+    "Actualiza la lista de paquetes disponibles sin instalar nada",
+    "Actualiza el kernel y reinicia",
+    "Elimina paquetes huérfanos"
+   ],
+   "correcta": 1,
+   "explicacion": "**apt update solo refresca los índices** de paquetes y no instala nada. Las actualizaciones se instalan con **apt upgrade** (o apt full-upgrade), y los paquetes huérfanos se eliminan con apt autoremove."
+  },
+  {
+   "id": "14",
+   "tema": 25,
+   "enunciado": "Si sfc /scannow no puede reparar ficheros porque el almacén de componentes está dañado, se debe ejecutar antes:",
+   "opciones": [
+    "DISM /Online /Cleanup-Image /RestoreHealth",
+    "chkdsk /r",
+    "bootrec /fixmbr",
+    "gpupdate /force"
+   ],
+   "correcta": 0,
+   "explicacion": "**DISM ... /RestoreHealth** repara el **almacén de componentes** (la imagen) del que sfc toma las copias buenas, y después se vuelve a lanzar sfc /scannow. chkdsk repara el sistema de ficheros, bootrec el arranque y gpupdate aplica directivas."
+  },
+  {
+   "id": "15",
+   "tema": 25,
+   "enunciado": "Microsoft publica sus actualizaciones de seguridad mensuales:",
+   "opciones": [
+    "El primer lunes de cada mes",
+    "El último viernes de cada mes",
+    "El segundo martes de cada mes",
+    "Cada día 15"
+   ],
+   "correcta": 2,
+   "explicacion": "Microsoft publica sus parches el **segundo martes de cada mes** (*Patch Tuesday*). Las que salen fuera de ese ciclo por urgencia se llaman actualizaciones **out-of-band**."
+  },
+  {
+   "id": "16",
+   "tema": 25,
+   "enunciado": "En ITIL 4, la causa real o potencial de uno o más incidentes es:",
+   "opciones": [
+    "Un evento",
+    "Un error conocido",
+    "Una solicitud de servicio",
+    "Un problema"
+   ],
+   "correcta": 3,
+   "explicacion": "Un **problema** es la **causa, real o potencial, de uno o más incidentes**, y su gestión busca la causa raíz. Un **error conocido** es un problema ya analizado, con la causa identificada pero sin resolver. Un evento es un cambio de estado significativo, y una solicitud de servicio, una petición normal del usuario."
+  },
+  {
+   "id": "17",
+   "tema": 25,
+   "enunciado": "Un cambio de bajo riesgo, con procedimiento documentado y preautorizado es un cambio:",
+   "opciones": [
+    "Normal",
+    "Estándar",
+    "De emergencia",
+    "Mayor"
+   ],
+   "correcta": 1,
+   "explicacion": "El cambio **estándar** es de bajo riesgo, sigue un procedimiento conocido y está **preautorizado**; incluso puede lanzarse como solicitud de servicio. El **normal** necesita evaluación y autorización, y el **de emergencia** debe implantarse cuanto antes."
+  },
+  {
+   "id": "18",
+   "tema": 25,
+   "enunciado": "En la gestión de incidentes, la prioridad se calcula normalmente a partir de:",
+   "opciones": [
+    "Impacto y urgencia",
+    "Coste y plazo",
+    "Número de llamadas y duración",
+    "Nivel de soporte y SLA"
+   ],
+   "correcta": 0,
+   "explicacion": "**Prioridad = impacto × urgencia**: el impacto mide a cuánto afecta (usuarios, servicios) y la urgencia la rapidez con que hay que resolverlo. El SLA fija los tiempos que se aplican a cada prioridad, pero no sirve para calcularla."
+  },
+  {
+   "id": "19",
+   "tema": 25,
+   "enunciado": "El puerto por defecto de Kerberos, usado para la autenticación en un dominio de Active Directory, es:",
+   "opciones": [
+    "389",
+    "636",
+    "88",
+    "3268"
+   ],
+   "correcta": 2,
+   "explicacion": "**Kerberos usa el puerto 88**. 389 es LDAP, 636 LDAPS y 3268 el catálogo global (3269 por TLS). DNS (53) también es imprescindible para localizar los controladores de dominio."
+  },
+  {
+   "id": "20",
+   "tema": 25,
+   "enunciado": "En systemd, el target equivalente al antiguo nivel de ejecución 3 (multiusuario sin entorno gráfico) es:",
+   "opciones": [
+    "rescue.target",
+    "graphical.target",
+    "emergency.target",
+    "multi-user.target"
+   ],
+   "correcta": 3,
+   "explicacion": "**multi-user.target** equivale al runlevel **3**, graphical.target al **5** y rescue.target al **1** (monousuario). emergency.target es un modo aún más mínimo, que no se corresponde con ningún runlevel clásico."
+  },
+  {
+   "id": "21",
+   "tema": 25,
+   "enunciado": "¿Cuál de los siguientes NO se considera software de base?",
+   "opciones": [
+    "Los controladores (drivers) de dispositivos",
+    "Un sistema gestor de bases de datos",
+    "El middleware y los servidores de aplicaciones",
+    "Una aplicación de gestión de expedientes"
+   ],
+   "correcta": 3,
+   "explicacion": "Una **aplicación de gestión de expedientes** es **software de aplicación**: resuelve necesidades del usuario final. El software de base es todo lo que da soporte a las aplicaciones: SO, drivers, firmware, utilidades, compiladores, **SGBD**, **middleware**, servidores de aplicaciones, antivirus, etc."
+  },
+  {
+   "id": "22",
+   "tema": 25,
+   "enunciado": "¿En qué entorno deben probarse los parches antes de aplicarlos en los servidores de servicio real?",
+   "opciones": [
+    "En el de desarrollo",
+    "En el de pruebas o preproducción",
+    "Directamente en producción, en la ventana de mantenimiento",
+    "En el puesto del propio administrador"
+   ],
+   "correcta": 1,
+   "explicacion": "La **preproducción** es una **réplica de producción** donde se hacen las pruebas de integración, rendimiento y aceptación, y donde se **prueban los parches** antes de aplicarlos. Desarrollo sirve para programar y hacer pruebas unitarias, y en producción solo entran cambios autorizados y ya probados."
+  },
+  {
+   "id": "23",
+   "tema": 25,
+   "enunciado": "¿Qué puerto utiliza por defecto el Escritorio remoto (RDP) de Windows?",
+   "opciones": [
+    "22",
+    "5985",
+    "3389",
+    "23"
+   ],
+   "correcta": 2,
+   "explicacion": "**RDP usa el puerto 3389**. El 22 es SSH, el 5985 es WinRM/PowerShell Remoting por HTTP (5986 por HTTPS) y el 23 es Telnet, que no debe usarse porque viaja en texto claro."
+  },
+  {
+   "id": "24",
+   "tema": 25,
+   "enunciado": "Se renombra la cuenta Administrador integrada de un servidor Windows como «adm_local». ¿Qué ocurre con su SID?",
+   "opciones": [
+    "Cambia y pasa a terminar en -1000",
+    "Se genera uno nuevo aleatorio",
+    "No cambia: sigue terminando en -500",
+    "Pasa a terminar en -501"
+   ],
+   "correcta": 2,
+   "explicacion": "**Renombrar una cuenta no cambia su SID**, así que sigue terminando en **-500**. Por eso renombrarla dificulta los ataques por nombre, pero no oculta la cuenta a quien busque por SID. -501 es el SID del Invitado."
+  },
+  {
+   "id": "25",
+   "tema": 25,
+   "enunciado": "¿Qué solución de Microsoft gestiona y rota automáticamente la contraseña del administrador local de cada equipo y la guarda en AD o en Microsoft Entra ID?",
+   "opciones": [
+    "Windows LAPS",
+    "UAC",
+    "BitLocker",
+    "WSUS"
+   ],
+   "correcta": 0,
+   "explicacion": "**LAPS** rota la contraseña del **administrador local** de cada equipo y la guarda en AD o Entra ID, para que no se repita la misma en todos. UAC hace que los procesos corran con token estándar hasta elevarse, BitLocker cifra el disco y WSUS distribuye actualizaciones."
+  },
+  {
+   "id": "26",
+   "tema": 25,
+   "enunciado": "¿Qué cmdlet de PowerShell añade un usuario a un grupo local de Windows?",
+   "opciones": [
+    "New-LocalUser",
+    "Get-LocalUser",
+    "Add-LocalGroupMember",
+    "Set-LocalUser"
+   ],
+   "correcta": 2,
+   "explicacion": "**Add-LocalGroupMember** añade miembros a un grupo local (por ejemplo, Add-LocalGroupMember -Group 'Administradores' -Member 'ana'). New-LocalUser crea la cuenta, Get-LocalUser la consulta y Set-LocalUser modifica sus propiedades. Su equivalente clásico es net localgroup."
+  },
+  {
+   "id": "27",
+   "tema": 25,
+   "enunciado": "Un fichero se mueve de una carpeta a otra dentro del mismo volumen NTFS. ¿Qué permisos tiene después?",
+   "opciones": [
+    "Hereda los permisos de la carpeta de destino",
+    "Conserva sus permisos originales",
+    "Pierde todos los permisos",
+    "Recibe Control total para todos los usuarios"
+   ],
+   "correcta": 1,
+   "explicacion": "Al **mover** dentro del **mismo volumen**, el fichero **conserva sus permisos**. Si se **copia** a otra carpeta, en cambio, **hereda los del destino**. Truco: mover en el mismo volumen solo cambia la ruta, no crea un fichero nuevo."
+  },
+  {
+   "id": "28",
+   "tema": 25,
+   "enunciado": "¿Qué comando de Windows permite mostrar y modificar las ACL de ficheros y carpetas NTFS?",
+   "opciones": [
+    "attrib",
+    "icacls",
+    "chmod",
+    "cipher"
+   ],
+   "correcta": 1,
+   "explicacion": "**icacls** muestra y modifica las **ACL** (DACL) de ficheros y carpetas NTFS. attrib cambia atributos como solo lectura u oculto, cipher gestiona el cifrado EFS y chmod es una orden de Linux."
+  },
+  {
+   "id": "29",
+   "tema": 25,
+   "enunciado": "En Active Directory, ¿qué elemento constituye el límite de seguridad?",
+   "opciones": [
+    "La unidad organizativa",
+    "El dominio",
+    "El sitio",
+    "El bosque"
+   ],
+   "correcta": 3,
+   "explicacion": "El **bosque es el límite de seguridad**: sus dominios comparten esquema y catálogo global. La OU sirve para organizar objetos, delegar la administración y vincular GPO, y el sitio representa la topología física para la replicación."
+  },
+  {
+   "id": "30",
+   "tema": 25,
+   "enunciado": "¿Cuál de estos roles FSMO de Active Directory es único en todo el bosque?",
+   "opciones": [
+    "Maestro de RID",
+    "Emulador de PDC",
+    "Maestro de esquema",
+    "Maestro de infraestructura"
+   ],
+   "correcta": 2,
+   "explicacion": "Hay **5 roles FSMO**: **maestro de esquema** y **maestro de nombres de dominio**, uno por **bosque**, y **RID**, **emulador de PDC** e **infraestructura**, uno por **dominio**. Truco: «2 de bosque, 3 de dominio»."
+  },
+  {
+   "id": "31",
+   "tema": 25,
+   "enunciado": "Según la estrategia AGDLP, ¿qué tipo de grupo recibe los permisos sobre el recurso?",
+   "opciones": [
+    "Global",
+    "Universal",
+    "De distribución",
+    "Local de dominio"
+   ],
+   "correcta": 3,
+   "explicacion": "En **AGDLP** las cuentas (**A**) van a grupos **globales** (**G**), estos a grupos **locales de dominio** (**DL**), y son estos últimos los que reciben los **permisos** (**P**). Los grupos de distribución sirven para listas de correo y no asignan permisos."
+  },
+  {
+   "id": "32",
+   "tema": 25,
+   "enunciado": "Una OU tiene activado «Bloquear herencia» y en el dominio hay una GPO vinculada y marcada como «Exigido». ¿Qué ocurre con esa GPO en la OU?",
+   "opciones": [
+    "Se aplica igualmente, porque Exigido prevalece sobre Bloquear herencia",
+    "No se aplica, porque la OU bloquea la herencia",
+    "Solo se aplica a los equipos, no a los usuarios",
+    "Solo se aplica si además tiene un filtro WMI"
+   ],
+   "correcta": 0,
+   "explicacion": "**Bloquear herencia no afecta a las GPO exigidas** (*Enforced*): una GPO exigida no puede ser anulada por niveles inferiores, así que **se aplica igualmente**. Bloquear herencia solo frena las GPO superiores no exigidas."
+  },
+  {
+   "id": "33",
+   "tema": 25,
+   "enunciado": "En el registro de Seguridad del Visor de eventos de Windows, ¿qué identificador corresponde a un inicio de sesión fallido?",
+   "opciones": [
+    "4625",
+    "4624",
+    "4740",
+    "4720"
+   ],
+   "correcta": 0,
+   "explicacion": "El **4625** es el **inicio de sesión fallido**, el **4624** el inicio correcto y el **4740** el bloqueo de una cuenta. Muchos 4625 seguidos de un 4740 delatan un ataque de fuerza bruta. El 4720 es la creación de una cuenta de usuario."
+  },
+  {
+   "id": "34",
+   "tema": 25,
+   "enunciado": "En la línea de /etc/passwd\nana:x:1001:1001:Ana López:/home/ana:/bin/bash\n¿qué indica el tercer campo (el primer 1001)?",
+   "opciones": [
+    "El GID del grupo principal",
+    "El UID del usuario",
+    "El PID de su shell",
+    "Los días que faltan para que caduque la contraseña"
+   ],
+   "correcta": 1,
+   "explicacion": "El formato es **nombre:x:UID:GID:comentario:home:shell**, así que el tercer campo es el **UID** y el cuarto el **GID** del grupo principal. La «x» indica que el hash está en /etc/shadow, donde también se guarda la caducidad. root tiene UID 0 y los usuarios normales suelen empezar en 1000."
+  },
+  {
+   "id": "35",
+   "tema": 25,
+   "enunciado": "¿Qué orden añade a la usuaria ana al grupo secundario docker sin quitarla de los grupos a los que ya pertenece?",
+   "opciones": [
+    "usermod -G docker ana",
+    "usermod -aG docker ana",
+    "useradd -g docker ana",
+    "groupadd docker ana"
+   ],
+   "correcta": 1,
+   "explicacion": "**usermod -aG** añade (*append*) el grupo secundario sin tocar los demás. **Sin -a**, usermod -G **sustituye** la lista de grupos secundarios y la sacaría de los otros. useradd crea usuarios y groupadd crea grupos."
+  },
+  {
+   "id": "36",
+   "tema": 25,
+   "enunciado": "En Linux, ¿qué diferencia hay entre su - y sudo?",
+   "opciones": [
+    "su - pide la contraseña del usuario de destino; sudo pide la del propio usuario y deja registro del comando",
+    "su - pide la contraseña propia; sudo pide la del usuario de destino",
+    "Son equivalentes, pero sudo solo existe en RHEL",
+    "su - solo funciona para root y sudo solo para usuarios sin privilegios"
+   ],
+   "correcta": 0,
+   "explicacion": "**su -** cambia a otro usuario y pide **la contraseña de ese usuario**; **sudo** ejecuta un comando como otro usuario pidiendo **la contraseña propia**, según lo que permita /etc/sudoers, y **queda registrado**. sudo existe en todas las distribuciones: el grupo con permiso es sudo en Debian/Ubuntu y wheel en RHEL/Fedora."
+  },
+  {
+   "id": "37",
+   "tema": 25,
+   "enunciado": "¿Qué permisos en octal corresponden a rwxr-x---?",
+   "opciones": [
+    "754",
+    "740",
+    "750",
+    "770"
+   ],
+   "correcta": 2,
+   "explicacion": "Se suman r=4, w=2 y x=1 por bloque: **rwx = 7**, **r-x = 5** y **--- = 0**, lo que da **750**. 754 daría lectura a otros, 740 quitaría la ejecución al grupo y 770 daría escritura al grupo."
+  },
+  {
+   "id": "38",
+   "tema": 25,
+   "enunciado": "Con umask 077, ¿qué permisos tendrá un directorio recién creado?",
+   "opciones": [
+    "700",
+    "600",
+    "077",
+    "755"
+   ],
+   "correcta": 0,
+   "explicacion": "Los directorios parten de **777**; la umask 077 quita todos los permisos de grupo y otros, así que queda **700** (rwx------). 600 sería el resultado para un **fichero** (base 666), y 755 corresponde a umask 022."
+  },
+  {
+   "id": "39",
+   "tema": 25,
+   "enunciado": "Al listar /usr/bin/passwd aparece -rwsr-xr-x. ¿Qué indica la «s» en los permisos del propietario?",
+   "opciones": [
+    "El sticky bit",
+    "El bit SGID",
+    "Que el fichero tiene un contexto de SELinux",
+    "El bit SUID: se ejecuta con el UID del propietario"
+   ],
+   "correcta": 3,
+   "explicacion": "Una **s en el bloque del propietario** es el **SUID** (4000): el programa se ejecuta con el UID de su propietario (root), lo que permite a passwd escribir en /etc/shadow. El SGID aparece como s en el bloque del **grupo**, y el sticky bit como **t** en el de otros."
+  },
+  {
+   "id": "40",
+   "tema": 25,
+   "enunciado": "¿Qué orden de systemctl impide que un servicio pueda arrancarse, incluso manualmente?",
+   "opciones": [
+    "systemctl disable svc",
+    "systemctl stop svc",
+    "systemctl reload svc",
+    "systemctl mask svc"
+   ],
+   "correcta": 3,
+   "explicacion": "**mask** bloquea la unidad: **no puede arrancarse ni manualmente** ni como dependencia, hasta un unmask. **disable** solo evita que arranque en el inicio (se puede seguir lanzando con start), y **stop** lo para ahora."
+  },
+  {
+   "id": "41",
+   "tema": 25,
+   "enunciado": "¿Qué línea de crontab ejecuta un script de lunes a viernes a las 08:30?",
+   "opciones": [
+    "8 30 * * 1-5 /opt/informe.sh",
+    "30 8 * * 1-5 /opt/informe.sh",
+    "30 8 1-5 * * /opt/informe.sh",
+    "30 8 * 1-5 * /opt/informe.sh"
+   ],
+   "correcta": 1,
+   "explicacion": "El orden es **minuto hora día-mes mes día-semana**: minuto **30**, hora **8** y día de la semana **1-5** (lunes a viernes). La a invierte minuto y hora; la c lo ejecutaría los días 1 a 5 de cada mes, y la d de enero a mayo."
+  },
+  {
+   "id": "42",
+   "tema": 25,
+   "enunciado": "En un sistema con systemd, ¿qué orden muestra los mensajes de registro del servicio sshd?",
+   "opciones": [
+    "journalctl -u sshd",
+    "journalctl -b -1",
+    "journalctl -p err",
+    "journalctl -f"
+   ],
+   "correcta": 0,
+   "explicacion": "**journalctl -u** filtra por **unidad** (servicio). -b -1 muestra el arranque anterior, -p err los mensajes de prioridad error o más grave, y -f sigue el registro en tiempo real, como tail -f."
+  },
+  {
+   "id": "43",
+   "tema": 25,
+   "enunciado": "En syslog, ¿qué nivel de gravedad corresponde al valor 3?",
+   "opciones": [
+    "crit",
+    "alert",
+    "err",
+    "warning"
+   ],
+   "correcta": 2,
+   "explicacion": "Los niveles van de más a menos grave: **0 emerg, 1 alert, 2 crit, 3 err**, 4 warning, 5 notice, 6 info y 7 debug. Así que 3 es **err**. Truco: cuanto más bajo es el número, más grave es el mensaje."
+  },
+  {
+   "id": "44",
+   "tema": 25,
+   "enunciado": "¿Qué señal envía a un proceso la orden kill -9?",
+   "opciones": [
+    "SIGTERM",
+    "SIGHUP",
+    "SIGINT",
+    "SIGKILL"
+   ],
+   "correcta": 3,
+   "explicacion": "**kill -9 envía SIGKILL**, que termina el proceso de inmediato sin que pueda capturarla ni limpiar recursos. kill -15 (la señal por defecto) envía **SIGTERM**, que le pide terminar ordenadamente; por eso se prueba antes la 15."
+  },
+  {
+   "id": "45",
+   "tema": 25,
+   "enunciado": "¿Qué orden de Linux muestra el espacio libre y ocupado de cada sistema de ficheros montado, en unidades legibles?",
+   "opciones": [
+    "du -sh",
+    "free -h",
+    "df -h",
+    "lsblk"
+   ],
+   "correcta": 2,
+   "explicacion": "**df -h** muestra el espacio **por sistema de ficheros**. **du -sh** calcula el tamaño que ocupa un directorio, free -h muestra la memoria y lsblk lista los dispositivos de bloque y sus particiones. Truco: df = *disk free*, du = *disk usage*."
+  },
+  {
+   "id": "46",
+   "tema": 25,
+   "enunciado": "En Debian/Ubuntu, ¿qué orden actualiza los paquetes instalados y puede, si hace falta, instalar o eliminar dependencias?",
+   "opciones": [
+    "apt full-upgrade",
+    "apt upgrade",
+    "apt update",
+    "apt autoremove"
+   ],
+   "correcta": 0,
+   "explicacion": "**apt full-upgrade** puede **añadir o quitar dependencias** para completar la actualización. apt upgrade actualiza sin eliminar paquetes, apt update solo refresca los índices y apt autoremove borra las dependencias que ya no se usan."
+  },
+  {
+   "id": "47",
+   "tema": 25,
+   "enunciado": "En RHEL o Fedora, ¿qué orden permite revertir una transacción de actualización ya aplicada?",
+   "opciones": [
+    "rpm -V",
+    "dnf history undo",
+    "dnf check-update",
+    "dnf clean all"
+   ],
+   "correcta": 1,
+   "explicacion": "**dnf history undo** deshace una transacción del historial de dnf. rpm -V verifica la integridad de los paquetes instalados, dnf check-update lista las actualizaciones disponibles y dnf clean all limpia la caché."
+  },
+  {
+   "id": "48",
+   "tema": 25,
+   "enunciado": "¿Cómo se denomina una actualización de seguridad de Microsoft publicada fuera del ciclo mensual del Patch Tuesday?",
+   "opciones": [
+    "Actualización acumulativa",
+    "Feature update",
+    "Service pack",
+    "Out-of-band"
+   ],
+   "correcta": 3,
+   "explicacion": "Las actualizaciones **fuera de ciclo** se llaman **out-of-band** y se publican por urgencia, por ejemplo ante una vulnerabilidad explotada. La actualización **acumulativa** es el modelo mensual normal, que agrupa todas las correcciones anteriores; las feature updates y los service packs traen conjuntos mayores de cambios."
+  },
+  {
+   "id": "49",
+   "tema": 25,
+   "enunciado": "Tras actualizar el kernel de Linux, ¿qué hace falta para que el sistema use el nuevo kernel, salvo que se utilice parcheo en vivo (livepatch)?",
+   "opciones": [
+    "Reiniciar el sistema",
+    "Ejecutar systemctl daemon-reload",
+    "Ejecutar apt update",
+    "Nada: se carga automáticamente al instalarlo"
+   ],
+   "correcta": 0,
+   "explicacion": "El kernel nuevo solo se carga al **reiniciar**, salvo que se use **livepatch** (kpatch, Canonical Livepatch). GRUB conserva los kernels anteriores para poder volver atrás. daemon-reload solo recarga las unidades de systemd."
+  },
+  {
+   "id": "50",
+   "tema": 25,
+   "enunciado": "En el mantenimiento preventivo, ¿qué se aplica a las unidades SSD en lugar de la desfragmentación?",
+   "opciones": [
+    "TRIM",
+    "chkdsk /r",
+    "Un formateo periódico",
+    "Una comprobación con fsck en cada arranque"
+   ],
+   "correcta": 0,
+   "explicacion": "Desfragmentar solo tiene sentido en **discos mecánicos**; en los **SSD** se usa **TRIM**, que informa a la unidad de los bloques libres. La salud del disco se vigila con **S.M.A.R.T.** (smartctl), y chkdsk o fsck reparan el sistema de ficheros, no lo optimizan."
+  },
+  {
+   "id": "51",
+   "tema": 25,
+   "enunciado": "¿Qué orden de Windows comprueba el sistema de ficheros y, además, busca sectores defectuosos?",
+   "opciones": [
+    "chkdsk /f",
+    "sfc /scannow",
+    "chkdsk /r",
+    "DISM /Online /Cleanup-Image /RestoreHealth"
+   ],
+   "correcta": 2,
+   "explicacion": "**chkdsk /r** busca **sectores defectuosos** (y además hace lo mismo que /f); **chkdsk /f** solo corrige los errores del sistema de ficheros. sfc /scannow repara los ficheros protegidos del sistema y DISM el almacén de componentes."
+  },
+  {
+   "id": "52",
+   "tema": 25,
+   "enunciado": "Un servidor Windows no arranca porque el almacén de configuración de arranque está dañado. Desde WinRE, ¿qué orden lo reconstruye?",
+   "opciones": [
+    "sfc /scannow",
+    "bootrec /rebuildbcd",
+    "gpupdate /force",
+    "wbadmin start backup"
+   ],
+   "correcta": 1,
+   "explicacion": "**bootrec /rebuildbcd** reconstruye el **BCD** (también están /fixmbr y /fixboot, y bcdedit y bcdboot). sfc repara los ficheros de sistema, gpupdate aplica directivas y wbadmin hace copias de seguridad en Windows Server."
+  },
+  {
+   "id": "53",
+   "tema": 25,
+   "enunciado": "Un servidor Linux se reinició de forma inesperada. ¿Qué orden muestra los registros del arranque anterior para investigar la causa?",
+   "opciones": [
+    "journalctl -f",
+    "journalctl -p err",
+    "dmesg -w",
+    "journalctl -b -1"
+   ],
+   "correcta": 3,
+   "explicacion": "**journalctl -b -1** muestra el **arranque anterior** (-b sin número, el actual). journalctl -f y dmesg -w siguen los mensajes en vivo del arranque actual, y -p err filtra por prioridad sin elegir el arranque."
+  },
+  {
+   "id": "54",
+   "tema": 25,
+   "enunciado": "¿Qué puerto utiliza SNMP para enviar las notificaciones asíncronas (traps) a la estación de gestión?",
+   "opciones": [
+    "161",
+    "162",
+    "514",
+    "123"
+   ],
+   "correcta": 1,
+   "explicacion": "SNMP usa el **161 para las consultas** y el **162 para los traps**. El 514 es el de syslog remoto y el 123 el de NTP."
+  },
+  {
+   "id": "55",
+   "tema": 25,
+   "enunciado": "¿Por qué es imprescindible sincronizar la hora con NTP en un dominio de Active Directory?",
+   "opciones": [
+    "Porque Kerberos depende de la hora para validar los tickets y para correlacionar los eventos",
+    "Porque las GPO solo se aplican a las horas en punto",
+    "Porque LDAP cifra con la hora como clave",
+    "Porque NTP sustituye al DNS para localizar los controladores de dominio"
+   ],
+   "correcta": 0,
+   "explicacion": "**Kerberos** valida los tickets con marcas de tiempo, así que un desfase de reloj hace fallar la autenticación. Además, una hora común permite **correlacionar eventos** de distintos sistemas. NTP usa el puerto 123, y la localización de los controladores de dominio depende del DNS."
+  },
+  {
+   "id": "56",
+   "tema": 25,
+   "enunciado": "Se publica un parche para una vulnerabilidad de día cero que se está explotando activamente. En ITIL 4, su aplicación se tramita como un cambio:",
+   "opciones": [
+    "Estándar",
+    "Normal",
+    "De emergencia",
+    "Mayor"
+   ],
+   "correcta": 2,
+   "explicacion": "Un cambio que debe implantarse **cuanto antes**, por un incidente grave o una vulnerabilidad explotada, es **de emergencia**: lo autoriza la autoridad de cambio de emergencia (ECAB) y la documentación puede completarse después. El parche mensual ya probado suele ser un cambio **estándar**, y actualizar un SGBD, uno **normal**."
+  },
+  {
+   "id": "57",
+   "tema": 25,
+   "enunciado": "Un usuario llama al centro de servicio para pedir que le restablezcan la contraseña. En ITIL 4, esto es:",
+   "opciones": [
+    "Un incidente",
+    "Un problema",
+    "Un cambio normal",
+    "Una solicitud de servicio"
+   ],
+   "correcta": 3,
+   "explicacion": "Es una **solicitud de servicio**: una petición que forma parte de la **prestación normal** del servicio, igual que un alta de usuario. Un incidente es una interrupción no planificada o una pérdida de calidad, y un problema es la causa de incidentes."
+  },
+  {
+   "id": "58",
+   "tema": 25,
+   "enunciado": "En la gestión de incidentes, pasar un incidente a un grupo de soporte más especializado (por ejemplo, de N1 a N2) es un escalado:",
+   "opciones": [
+    "Jerárquico",
+    "Funcional",
+    "Proactivo",
+    "Contractual"
+   ],
+   "correcta": 1,
+   "explicacion": "El escalado **funcional** lleva el incidente a un grupo **más especializado** (N1 → N2 → N3). El **jerárquico** lo eleva a la **dirección** cuando hace falta más autoridad o recursos. «Proactivo» es un tipo de gestión de problemas, no de escalado."
+  },
+  {
+   "id": "59",
+   "tema": 25,
+   "enunciado": "¿Cómo se llama el acuerdo de nivel de servicio entre equipos internos del propio proveedor del servicio?",
+   "opciones": [
+    "SLA",
+    "Contrato de soporte (underpinning contract)",
+    "OLA",
+    "RFC"
+   ],
+   "correcta": 2,
+   "explicacion": "El **OLA** (*Operational Level Agreement*) es el acuerdo **entre equipos internos**. El **SLA** se firma **con el cliente** y el **contrato de soporte** con **proveedores externos**. Una RFC es una petición de cambio."
+  },
+  {
+   "id": "60",
+   "tema": 25,
+   "enunciado": "¿Cuál de los siguientes NO es uno de los siete principios guía de ITIL 4?",
+   "opciones": [
+    "Enfocarse en el valor",
+    "Comenzar donde se está",
+    "Mantenerlo simple y práctico",
+    "Planificar todo al detalle antes de empezar"
+   ],
+   "correcta": 3,
+   "explicacion": "«Planificar todo al detalle» va contra el principio de **progresar iterativamente con retroalimentación**. Los siete principios son: enfocarse en el valor, comenzar donde se está, progresar iterativamente, colaborar y promover la visibilidad, pensar de forma holística, mantenerlo simple y práctico, y optimizar y automatizar."
+  }
+ ]
 }

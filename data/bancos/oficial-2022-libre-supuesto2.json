@@ -30,7 +30,7 @@
   },
   {
    "id": "s202",
-   "tema": 24,
+   "tema": 25,
    "enunciado": "En todos los PCs de usuario existe un usuario local llamado Infocentro utilizado para labores de mantenimiento. ¿Qué comando utilizaríamos desde la línea de comandos de Windows PowerShell para ver más información sobre este usuario?",
    "opciones": [
     "net user Infocentro",
@@ -45,7 +45,7 @@
   },
   {
    "id": "s203",
-   "tema": 25,
+   "tema": 26,
    "enunciado": "En el contexto de la administración del almacenamiento, ¿qué es el “Thin Provisioning”?",
    "opciones": [
     "Es un mecanismo de despliegue de discos en red para clientes ligeros.",
@@ -60,7 +60,7 @@
   },
   {
    "id": "s204",
-   "tema": 27,
+   "tema": 28,
    "enunciado": "En uno de los servidores de la Subred de Aplicaciones del Modelo B se va a instalar un software de monitorización para Linux. Indique de entre los siguientes, cuál cumpliría esa función:",
    "opciones": [
     "Check_MK",
@@ -75,7 +75,7 @@
   },
   {
    "id": "s205",
-   "tema": 30,
+   "tema": 31,
    "enunciado": "¿Qué máscara deberá tener la red 10.20.30.0 del modelo A para que haya cuatro subredes como en el Modelo B?",
    "opciones": [
     "255.255.255.194",
@@ -90,7 +90,7 @@
   },
   {
    "id": "s206",
-   "tema": 30,
+   "tema": 31,
    "enunciado": "Necesitamos borrar la caché de las direcciones físicas (Mac Address) en uno de los servidores que ofrece la aplicación de Intranet de la Subred de Aplicaciones del Modelo B. ¿Cuál de los siguientes comandos utilizaría?",
    "opciones": [
     "ip delete cache",
@@ -105,7 +105,7 @@
   },
   {
    "id": "s207",
-   "tema": 30,
+   "tema": 31,
    "enunciado": "Si tenemos en cuenta que la primera subred para PCs de Usuario del Modelo B es la 10.20.30.0/26, ¿cuáles son las direcciones de Red y Broadcast?",
    "opciones": [
     "10.20.30.0 y 10.20.30.255",
@@ -120,7 +120,7 @@
   },
   {
    "id": "s208",
-   "tema": 31,
+   "tema": 32,
    "enunciado": "Para optimizar el acceso a Internet, se opta por instalar un servidor proxy-caché que soporte los protocolos HTTP, HTTP/2, HTTPS. ¿Cuál de las siguientes soluciones puede realizar dicha función?",
    "opciones": [
     "INFLUXDB",
@@ -135,7 +135,7 @@
   },
   {
    "id": "s209",
-   "tema": 32,
+   "tema": 33,
    "enunciado": "Una vez implementado \"teletrabajo\" mediante VPN, se quiere dotar de mayor seguridad mediante el envío de un código por SMS al teléfono móvil del trabajador. ¿Cómo se denomina a este tipo de validación?",
    "opciones": [
     "Factor electrónico de autenticación.",
@@ -150,7 +150,7 @@
   },
   {
    "id": "s210",
-   "tema": 26,
+   "tema": 27,
    "enunciado": "En la subred de DMZ del Modelo B se quiere implementar un servicio de correo seguro. Cuáles, de entre los siguientes, son los puertos seguros para los protocolos POP, SMTP e IMAP:",
    "opciones": [
     "POP:993 / SMTP:465 / IMAP:995",
@@ -179,7 +179,7 @@
   },
   {
    "id": "s212",
-   "tema": 29,
+   "tema": 30,
    "enunciado": "En la organización se están planteando instalar puntos de acceso WiFi. ¿Cuál de estos estándares puede funcionar a 2,4 GHz, 5 GHz y 6 GHz?",
    "opciones": [
     "No existe la banda de los 6 GHz",
@@ -195,7 +195,7 @@
   },
   {
    "id": "s213",
-   "tema": 30,
+   "tema": 31,
    "enunciado": "Desde su equipo en la subred de PCs de Usuarios del Modelo B y como administrador de los equipos del resto de subredes, necesita conectarse mediante SSH y SCP. ¿Qué puerto o puertos estándares deberían tener abiertos en el firewall para realizar esta labor?",
    "opciones": [
     "Puerto 21 para SSH y 22 para SCP.",
@@ -210,7 +210,7 @@
   },
   {
    "id": "s214",
-   "tema": 24,
+   "tema": 25,
    "enunciado": "Si hubiese instalado un IIS, ¿qué comando utilizaría para reiniciarlo?",
    "opciones": [
     "IIS RESET",
@@ -225,7 +225,7 @@
   },
   {
    "id": "s215",
-   "tema": 27,
+   "tema": 28,
    "enunciado": "En uno de los servidores de la Subred de Aplicaciones del Modelo B se necesita realizar una captura del tráfico que pasa por la interfaz de red eth1 y guardarlo en fichero.out para su posterior análisis, ¿cuál de las siguientes sentencias es la correcta?",
    "opciones": [
     "snoop -d eth1 -w fichero.out",
@@ -239,7 +239,7 @@
   },
   {
    "id": "s216",
-   "tema": 31,
+   "tema": 32,
    "enunciado": "En el servidor de la Subred de Aplicaciones que sirve las páginas de la intranet en el dominio intranet.sgi.es y que utiliza Apache 2.4, quieren servir páginas de otros dominios. ¿Cuál de las siguientes directivas debe utilizar?",
    "opciones": [
     "VirtualMachine",
@@ -253,7 +253,7 @@
   },
   {
    "id": "s217",
-   "tema": 33,
+   "tema": 34,
    "enunciado": "Se quiere crear una nueva vLAN en el organismo. ¿Qué opción de las vLAN hace que las tramas Ethernet incorporen la etiqueta \"vLAN ID\"?",
    "opciones": [
     "untagged",
@@ -268,7 +268,7 @@
   },
   {
    "id": "s218",
-   "tema": 28,
+   "tema": 29,
    "enunciado": "Indique qué herramienta desarrollada por el CCN-CERT, es una plataforma de análisis avanzado de malware:",
    "opciones": [
     "NADA",
@@ -283,7 +283,7 @@
   },
   {
    "id": "s219",
-   "tema": 32,
+   "tema": 33,
    "enunciado": "En el clúster de Firewalls del modelo B se quiere implementar un módulo de seguridad para filtrar y monitorear el tráfico HTTP desde Internet a nuestros servidores WEB. ¿Cuál de los siguientes módulos debe implementarse para cumplir esta función?",
    "opciones": [
     "WAT - Web Administration Tool",
@@ -298,7 +298,7 @@
   },
   {
    "id": "s220",
-   "tema": 30,
+   "tema": 31,
    "enunciado": "En la Subred de PCs de Usuario del Modelo B, los PCs tienen el sistema operativo Windows 10. Necesitamos saber la tabla de enrutamiento de los equipos. ¿Cuál de los siguientes comandos permite ver esa información?",
    "opciones": [
     "route show",
@@ -313,7 +313,7 @@
   },
   {
    "id": "s2r01",
-   "tema": 24,
+   "tema": 25,
    "enunciado": "¿Qué comando muestra información del conjunto resultante de directivas (RSoP) para un usuario y equipo de destino en los equipos Windows 10 de la Subred de PCs de Usuario del Modelo B?",
    "opciones": [
     "gpshow",
@@ -329,7 +329,7 @@
   },
   {
    "id": "s2r02",
-   "tema": 32,
+   "tema": 33,
    "enunciado": "Una vez implementado el acceso telemático a la oficina o \"teletrabajo\" mediante VPN, en relación con esta tecnología, indique en qué RFC está definido el protocolo PPTP:",
    "opciones": [
     "RFC 2661",
@@ -345,7 +345,7 @@
   },
   {
    "id": "s2r03",
-   "tema": 33,
+   "tema": 34,
    "enunciado": "Los dispositivos de interconexión de redes de nuestro sistema, son compatibles con POE++. Señale la afirmación correcta con respecto a este término:",
    "opciones": [
     "Las siglas corresponden a Power-of-Ethernet.",
@@ -361,7 +361,7 @@
   },
   {
    "id": "s2r04",
-   "tema": 25,
+   "tema": 26,
    "enunciado": "Si fuese el motor de Base de Datos ORACLE, indique cuál de los siguientes comandos utilizaria para crear una copia de seguridad de la base de datos origen:",
    "opciones": [
     "RMAN",
@@ -377,7 +377,7 @@
   },
   {
    "id": "s2r05",
-   "tema": 30,
+   "tema": 31,
    "enunciado": "Se ha decidido que la última IP válida de host para la Subred de Aplicaciones del Modelo B sea considerada como Puerta de Enlace o Default Gateway. Según este criterio, señale la opción correcta teniendo en cuenta que esta subred tiene el direccionamiento",
    "opciones": [
     "10.20.30.191",

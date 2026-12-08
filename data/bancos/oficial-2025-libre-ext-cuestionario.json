@@ -374,7 +374,7 @@
   },
   {
    "id": "p27",
-   "tema": 24,
+   "tema": 25,
    "enunciado": "¿Qué es Active Directory Domain Services (AD DS) en el ecosistema Windows Server?",
    "opciones": [
     "Un mecanismo para implementar la protección y verificación de integridad del sistema de archivos.",
@@ -401,7 +401,7 @@
   },
   {
    "id": "p29",
-   "tema": 24,
+   "tema": 25,
    "enunciado": "En un sistema Linux, el directorio /etc contiene:",
    "opciones": [
     "Los ficheros y directorios del usuario.",
@@ -415,7 +415,7 @@
   },
   {
    "id": "p30",
-   "tema": 24,
+   "tema": 25,
    "enunciado": "En Linux si queremos renombrar el archivo denominado “PAGOS” con el nuevo nombre “RECIBOS”, ejecutaremos el comando:",
    "opciones": [
     "rm PAGOS RECIBOS",
@@ -457,7 +457,7 @@
   },
   {
    "id": "p33",
-   "tema": 15,
+   "tema": 16,
    "enunciado": "De las siguientes afirmaciones sobre bases de datos relacionales, indique cuál de ellas es INCORRECTA:",
    "opciones": [
     "Se llama clave primaria o clave principal a un campo o a una combinación de campos que identifica de forma única a cada fila de una tabla.",
@@ -484,7 +484,7 @@
   },
   {
    "id": "p35",
-   "tema": 15,
+   "tema": 16,
    "enunciado": "En el diseño conceptual de bases de datos, un atributo es:",
    "opciones": [
     "Un objeto, real o abstracto, distinguible de otros objetos.",
@@ -498,7 +498,7 @@
   },
   {
    "id": "p36",
-   "tema": 15,
+   "tema": 16,
    "enunciado": "Indique cuál de las siguientes definiciones es correcta respecto al modelo Entidad/Relación extendido.",
    "opciones": [
     "La generalización permite abstraer un tipo de entidad de nivel inferior (subtipo) a partir de varios tipos de entidad (supertipos).",
@@ -512,7 +512,7 @@
   },
   {
    "id": "p37",
-   "tema": 15,
+   "tema": 16,
    "enunciado": "En el contexto de las bases de datos relacionales, ¿cómo se denomina a una columna o grupo de columnas de una tabla que contiene valores que coinciden con la clave primaria de otra tabla?",
    "opciones": [
     "Clave primaria externa.",
@@ -526,7 +526,7 @@
   },
   {
    "id": "p38",
-   "tema": 17,
+   "tema": 18,
    "enunciado": "¿Qué tipos de disparadores o triggers contempla SQL Server?",
    "opciones": [
     "DML, DMC y AFTER.",
@@ -540,7 +540,7 @@
   },
   {
    "id": "p39",
-   "tema": 17,
+   "tema": 18,
    "enunciado": "En relación a los niveles de aislamiento de transacción que se definen mediante ANSI SQL, indique cuál de las siguientes sentencias es correcta:",
    "opciones": [
     "La lectura repetible protege contra la lectura sucia y la lectura no repetible, pero no contra la lectura fantasma.",
@@ -554,7 +554,7 @@
   },
   {
    "id": "p40",
-   "tema": 17,
+   "tema": 18,
    "enunciado": "En el sistema gestor de base de datos Oracle, indique qué valor numérico devolverá la ejecución de la siguiente sentencia: SELECT INSTR('Corporate Floor','or', 3, 2) \"Prueba\" FROM DUAL;",
    "opciones": [
     "2",
@@ -568,7 +568,7 @@
   },
   {
    "id": "p41",
-   "tema": 18,
+   "tema": 19,
    "enunciado": "En diseño modular de software, ¿qué tipo de acoplamiento se produce cuando varios módulos comparten una estructura global de datos?",
    "opciones": [
     "Acoplamiento de datos.",
@@ -581,7 +581,7 @@
   },
   {
    "id": "p42",
-   "tema": 18,
+   "tema": 19,
    "enunciado": "En un diagrama de clases UML, ¿qué significado tiene el símbolo de resta ( - ) colocado antes del nombre de un atributo o método?",
    "opciones": [
     "Indica que el elemento tiene una visibilidad de tipo private.",
@@ -595,7 +595,7 @@
   },
   {
    "id": "p43",
-   "tema": 18,
+   "tema": 19,
    "enunciado": "¿Qué principio de diseño establece que las clases de alto nivel no deben depender de las de bajo nivel, sino que ambas deben depender de abstracciones?",
    "opciones": [
     "Dependency Inversion Principle (DIP).",
@@ -609,7 +609,7 @@
   },
   {
    "id": "p44",
-   "tema": 18,
+   "tema": 19,
    "enunciado": "Dentro de los patrones de diseño del \"Gang of Four\" (GoF), ¿cuál es la diferencia fundamental entre el patrón Factory Method y el patrón Abstract Factory?",
    "opciones": [
     "Factory Method es un patrón de comportamiento, mientras que Abstract Factory es creacional.",
@@ -623,7 +623,7 @@
   },
   {
    "id": "p45",
-   "tema": 19,
+   "tema": 20,
    "enunciado": "Las aplicaciones de .NET 10 se pueden escribir en los siguientes lenguajes de programación:",
    "opciones": [
     "C#, F# y Visual Basic.",
@@ -637,7 +637,7 @@
   },
   {
    "id": "p46",
-   "tema": 19,
+   "tema": 20,
    "enunciado": "¿Qué especificación de la Arquitectura Jakarta EE es la homóloga funcional a 'Entity Framework Core' en la plataforma .NET para la gestión de la persistencia?",
    "opciones": [
     "Jakarta JDBC.",
@@ -651,7 +651,7 @@
   },
   {
    "id": "p47",
-   "tema": 20,
+   "tema": 21,
    "enunciado": "¿Cuál es la última versión de SOAP (Simple Object Access Protocol)?",
    "opciones": [
     "SOAP 1.1",
@@ -665,7 +665,7 @@
   },
   {
    "id": "p48",
-   "tema": 21,
+   "tema": 22,
    "enunciado": "Indique cuál de las siguientes afirmaciones es INCORRECTA:",
    "opciones": [
     "XSD se refiere al lenguaje de definición de esquemas XML.",
@@ -679,7 +679,7 @@
   },
   {
    "id": "p49",
-   "tema": 20,
+   "tema": 21,
    "enunciado": "Señale la afirmación correcta con respecto a REST:",
    "opciones": [
     "Es un protocolo estándar de la capa de aplicación diseñado para garantizar el intercambio de mensajes NTP entre plataformas heterogéneas.",
@@ -692,7 +692,7 @@
   },
   {
    "id": "p50",
-   "tema": 16,
+   "tema": 17,
    "enunciado": "En JavaScript, cuál de las siguientes afirmaciones es INCORRECTA:",
    "opciones": [
     "Entre los tipos de datos JavaScript están String, Boolean, Undefined y Number.",
@@ -706,7 +706,7 @@
   },
   {
    "id": "p51",
-   "tema": 23,
+   "tema": 24,
    "enunciado": "¿Qué significan las siglas que dan nombre a una matriz RACI?",
    "opciones": [
     "Reliable Algorithm for Confidential Information.",
@@ -719,7 +719,7 @@
   },
   {
    "id": "p52",
-   "tema": 16,
+   "tema": 17,
    "enunciado": "¿Cuál de las siguientes afirmaciones es FALSA?",
    "opciones": [
     "En JavaScript, la ejecución de isNaN(\"hola\") dará como resultado true.",
@@ -733,7 +733,7 @@
   },
   {
    "id": "p53",
-   "tema": 22,
+   "tema": 23,
    "enunciado": "¿Qué práctica de seguridad en el desarrollo de software previene de forma directa las vulnerabilidades de inyección como SQLi o XSS?",
    "opciones": [
     "Uso de contraseñas complejas por parte de los usuarios.",
@@ -747,7 +747,7 @@
   },
   {
    "id": "p54",
-   "tema": 22,
+   "tema": 23,
    "enunciado": "Señale la respuesta correcta según la Directiva (UE) 2016/2102 del Parlamento Europeo y del Consejo, de 26 de octubre de 2016, sobre la accesibilidad de los sitios web y aplicaciones para dispositivos móviles de los organismos del sector público:",
    "opciones": [
     "El diseño universal debe permitir que todas las personas puedan usar productos o servicios, en la mayor medida posible, sin adaptación o diseño especializado, pero no excluye dispositivos de apoyo para ciertos grupos cuando sean necesarios.",
@@ -761,7 +761,7 @@
   },
   {
    "id": "p55",
-   "tema": 23,
+   "tema": 24,
    "enunciado": "En Git, ¿qué significa el estado 'Staged'?",
    "opciones": [
     "Que el archivo tiene conflictos de fusión y no se puede compilar.",
@@ -775,7 +775,7 @@
   },
   {
    "id": "p56",
-   "tema": 23,
+   "tema": 24,
    "enunciado": "En Git, ¿qué comando se utiliza para guardar en el repositorio local una instantánea de los cambios previamente preparados?",
    "opciones": [
     "git push",
@@ -789,7 +789,7 @@
   },
   {
    "id": "p57",
-   "tema": 23,
+   "tema": 24,
    "enunciado": "De acuerdo con la Guía de Scrum, ¿cuál de los siguientes es uno de los roles que compone el Equipo de Scrum?",
    "opciones": [
     "Sprint Owner.",
@@ -803,7 +803,7 @@
   },
   {
    "id": "p58",
-   "tema": 23,
+   "tema": 24,
    "enunciado": "Señale cuál de las siguientes es una plataforma integrada para monitorización y seguridad entre cuyos servicios está la monitorización del rendimiento de aplicaciones:",
    "opciones": [
     "Datadog.",
@@ -817,7 +817,7 @@
   },
   {
    "id": "p59",
-   "tema": 25,
+   "tema": 26,
    "enunciado": "En virtualización de sistemas, ¿qué caracteriza a un hipervisor de tipo 1?",
    "opciones": [
     "Se ejecuta directamente sobre el hardware físico y permite ejecutar sistemas operativos invitados.",
@@ -831,7 +831,7 @@
   },
   {
    "id": "p60",
-   "tema": 25,
+   "tema": 26,
    "enunciado": "¿En qué arquitectura de almacenamiento se permite que varios usuarios y dispositivos en la red de área local accedan a los datos desde un área de almacenamiento centralizada en la red?",
    "opciones": [
     "Arquitectura NAS.",
@@ -845,7 +845,7 @@
   },
   {
    "id": "p61",
-   "tema": 25,
+   "tema": 26,
    "enunciado": "¿Cuál de las siguientes opciones es un ejemplo de hipervisor de tipo 1?",
    "opciones": [
     "VirtualBox.",
@@ -859,7 +859,7 @@
   },
   {
    "id": "p62",
-   "tema": 25,
+   "tema": 26,
    "enunciado": "Señale la respuesta correcta en el ámbito de la infraestructura de escritorio virtual (VDI):",
    "opciones": [
     "VDI es el alojamiento de entornos de escritorio en un servidor central.",
@@ -873,7 +873,7 @@
   },
   {
    "id": "p63",
-   "tema": 25,
+   "tema": 26,
    "enunciado": "En Oracle 11g, ¿cuál es el comando de RMAN para listar los scripts globales y locales disponibles para ejecutar?",
    "opciones": [
     "RMAN> list script;",
@@ -887,7 +887,7 @@
   },
   {
    "id": "p64",
-   "tema": 26,
+   "tema": 27,
    "enunciado": "¿Qué es Kubernetes?",
    "opciones": [
     "Un emulador para ejecutar aplicaciones sobre arquitecturas de procesador diferentes.",
@@ -900,7 +900,7 @@
   },
   {
    "id": "p65",
-   "tema": 25,
+   "tema": 26,
    "enunciado": "¿Cuál de las siguientes soluciones de gestión de dispositivos móviles es exclusiva para dispositivos Apple?",
    "opciones": [
     "Citrix Endpoint Management.",
@@ -914,7 +914,7 @@
   },
   {
    "id": "p66",
-   "tema": 28,
+   "tema": 29,
    "enunciado": "¿Cuál de los siguientes es un sistema de gestión de servicios (ITSM)?",
    "opciones": [
     "RabbitMQ.",
@@ -928,7 +928,7 @@
   },
   {
    "id": "p67",
-   "tema": 28,
+   "tema": 29,
    "enunciado": "¿Cuál de las siguientes metodologías NO se corresponde a una metodología de riesgos?",
    "opciones": [
     "OCTAVE.",
@@ -942,7 +942,7 @@
   },
   {
    "id": "p68",
-   "tema": 28,
+   "tema": 29,
    "enunciado": "¿Qué es el plenum, de acuerdo con el estándar ANSI/TIA 942-B?",
    "opciones": [
     "Un compartimento donde uno o más conductos de aire están conectados y que forma parte del sistema de distribución del aire.",
@@ -956,7 +956,7 @@
   },
   {
    "id": "p69",
-   "tema": 30,
+   "tema": 31,
    "enunciado": "¿Qué es la tecnología VPLS?",
    "opciones": [
     "Es una tecnología que permite unir redes Ethernet geográficamente dispersas haciendo que compartan un mismo dominio de difusión.",
@@ -970,7 +970,7 @@
   },
   {
    "id": "p70",
-   "tema": 30,
+   "tema": 31,
    "enunciado": "El estándar H.245 propuesto por ITU es descrito como:",
    "opciones": [
     "Sistemas de comunicación multimedia basados en paquetes.",
@@ -984,7 +984,7 @@
   },
   {
    "id": "p71",
-   "tema": 30,
+   "tema": 31,
    "enunciado": "La gestión de una red de comunicaciones, según el modelo OSI, puede descomponerse en cinco áreas funcionales conocidas por el acrónimo FCAPS. Señale cuál NO es una de ellas:",
    "opciones": [
     "Gestión de Fallos (Fault).",
@@ -998,7 +998,7 @@
   },
   {
    "id": "p72",
-   "tema": 30,
+   "tema": 31,
    "enunciado": "El protocolo SIP (Session Initiation Protocol) utiliza por defecto el puerto:",
    "opciones": [
     "Solo 5060 UDP.",
@@ -1012,7 +1012,7 @@
   },
   {
    "id": "p73",
-   "tema": 30,
+   "tema": 31,
    "enunciado": "Señale la respuesta correcta con respecto a CG-NAT:",
    "opciones": [
     "Es una solución de los operadores que hace que muchos clientes se conecten a Internet utilizando la misma dirección IPv4.",
@@ -1026,7 +1026,7 @@
   },
   {
    "id": "p74",
-   "tema": 30,
+   "tema": 31,
    "enunciado": "De entre las siguientes direcciones IPv4, ¿cuál es la que pertenece a la Clase A?",
    "opciones": [
     "2.17.39.162",
@@ -1040,7 +1040,7 @@
   },
   {
    "id": "p75",
-   "tema": 30,
+   "tema": 31,
    "enunciado": "¿Qué protocolo usa por defecto el puerto TCP/23?",
    "opciones": [
     "FTP.",
@@ -1054,7 +1054,7 @@
   },
   {
    "id": "p76",
-   "tema": 31,
+   "tema": 32,
    "enunciado": "En el desarrollo de una aplicación web segura con HTTPS, ¿cuál es el propósito técnico del atributo \"HttpOnly\" en una cabecera \"Set-Cookie\"?",
    "opciones": [
     "Obliga a que la cookie sólo se envíe si la conexión está cifrada mediante TLS.",
@@ -1068,7 +1068,7 @@
   },
   {
    "id": "p77",
-   "tema": 32,
+   "tema": 33,
    "enunciado": "Según las recomendaciones del CCN-CERT sobre seguridad en redes privadas virtuales, ¿qué nombre recibe el túnel de red seguro que opera en la capa de red y que se implementa como un kernel de interfaz virtual de red para Linux?",
    "opciones": [
     "MACsec.",
@@ -1081,7 +1081,7 @@
   },
   {
    "id": "p78",
-   "tema": 33,
+   "tema": 34,
    "enunciado": "¿Qué especifica el estándar IEEE 802.3 dentro de la familia de normas IEEE 802?",
    "opciones": [
     "El funcionamiento de redes inalámbricas Wi‑Fi.",
@@ -1095,7 +1095,7 @@
   },
   {
    "id": "p79",
-   "tema": 28,
+   "tema": 29,
    "enunciado": "¿Qué tipo de cifrado es el algoritmo RSA?",
    "opciones": [
     "Un criptosistema de clave privada.",
@@ -1108,7 +1108,7 @@
   },
   {
    "id": "p80",
-   "tema": 33,
+   "tema": 34,
    "enunciado": "En redes Ethernet, ¿qué velocidad agregada se asocia habitualmente al formato QSFP+?",
    "opciones": [
     "Admite velocidades de datos de hasta 5 Gbps.",
@@ -1152,7 +1152,7 @@
   },
   {
    "id": "pr03",
-   "tema": 30,
+   "tema": 31,
    "enunciado": "Señale cuál es un estándar que especifica un conjunto de protocolos que proporcionan medidas de seguridad para la protección de los datos en la capa de enlace de redes de área local tipo Ethernet, conocido como MAC Security:",
    "opciones": [
     "IEEE 802.1AE",
@@ -1167,7 +1167,7 @@
   },
   {
    "id": "pr04",
-   "tema": 17,
+   "tema": 18,
    "enunciado": "¿Cuáles son los tipos de procedimientos almacenados que se pueden usar en SQL Server?",
    "opciones": [
     "Definidos por el usuario, temporales, de sistema y extendidos.",
@@ -1182,7 +1182,7 @@
   },
   {
    "id": "pr05",
-   "tema": 18,
+   "tema": 19,
    "enunciado": "En UML, ¿qué tipo de diagrama se utiliza para representar la interacción entre objetos o participantes mediante los mensajes que se intercambian entre ellos?",
    "opciones": [
     "Diagrama de clases.",

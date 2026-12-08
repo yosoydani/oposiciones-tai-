@@ -518,7 +518,7 @@
   },
   {
    "id": "p37",
-   "tema": 14,
+   "tema": 15,
    "enunciado": "En el modelo de datos dimensional de Kimball, una dimensión outrigger es:",
    "opciones": [
     "Una tabla de hechos enlazada en otra tabla de hechos.",
@@ -532,7 +532,7 @@
   },
   {
    "id": "p38",
-   "tema": 15,
+   "tema": 16,
    "enunciado": "En una entidad de base de datos con 4 columnas y 7 filas:",
    "opciones": [
     "El grado es 4 y la cardinalidad 7.",
@@ -546,7 +546,7 @@
   },
   {
    "id": "p39",
-   "tema": 15,
+   "tema": 16,
    "enunciado": "Un atributo representado con una elipse discontinua en un diagrama entidad-relación significa que es un atributo:",
    "opciones": [
     "Clave primaria.",
@@ -560,7 +560,7 @@
   },
   {
    "id": "p40",
-   "tema": 16,
+   "tema": 17,
    "enunciado": "En JavaScript, siendo a = 10, b = 4 y c = 4, la expresión condicional (a + b) % 2 == 0 ? c + 4 : c - 2 da como resultado:",
    "opciones": [
     "8",
@@ -574,7 +574,7 @@
   },
   {
    "id": "p41",
-   "tema": 16,
+   "tema": 17,
    "enunciado": "Señale la opción correcta en relación a los árboles rojo-negro:",
    "opciones": [
     "Un nodo negro puede tener más de 2 subárboles.",
@@ -588,7 +588,7 @@
   },
   {
    "id": "p42",
-   "tema": 17,
+   "tema": 18,
    "enunciado": "¿A qué tipo de comandos SQL pertenece la instrucción DENY en Transact-SQL?",
    "opciones": [
     "DCL.",
@@ -602,7 +602,7 @@
   },
   {
    "id": "p43",
-   "tema": 17,
+   "tema": 18,
    "enunciado": "En SQL, si se quiere restituir todas las modificaciones de datos realizadas desde el inicio de una transacción, o desde un punto de retorno, se debe usar la sentencia:",
    "opciones": [
     "SAVEPOINT",
@@ -616,7 +616,7 @@
   },
   {
    "id": "p44",
-   "tema": 17,
+   "tema": 18,
    "enunciado": "En una base de datos relacional existe una tabla \"Departamento\". Si lo que se quiere validar es un cambio antes del evento, indique cuál sería una forma válida de comenzar la creación de un Trigger en el estándar ANSI SQL:",
    "opciones": [
     "CREATE TRIGGER Validar_cambio BEFORE UPDATE OF TABLE Departamento",
@@ -630,7 +630,7 @@
   },
   {
    "id": "p45",
-   "tema": 18,
+   "tema": 19,
    "enunciado": "¿Qué patrón de diseño de comportamiento se utiliza para notificar automáticamente a múltiples objetos sobre los cambios de estado de un sujeto, manteniendo un acoplamiento débil?",
    "opciones": [
     "Singleton.",
@@ -644,7 +644,7 @@
   },
   {
    "id": "p46",
-   "tema": 18,
+   "tema": 19,
    "enunciado": "En una arquitectura de herencia simple, si una subclase define un método con la misma lista de parámetros que un método de su superclase para especializar su comportamiento, ¿qué concepto se está aplicando?",
    "opciones": [
     "Sobrecarga (Overloading).",
@@ -658,7 +658,7 @@
   },
   {
    "id": "p47",
-   "tema": 19,
+   "tema": 20,
    "enunciado": "¿Cuál es el componente encargado de compilar el código intermedio a código máquina en tiempo de ejecución en la arquitectura Java EE/Jakarta EE?",
    "opciones": [
     "El Garbage Collector.",
@@ -672,7 +672,7 @@
   },
   {
    "id": "p48",
-   "tema": 19,
+   "tema": 20,
    "enunciado": "Dentro de la plataforma .NET, ¿cómo se denomina el componente encargado de ejecutar el manejo de excepciones y la recolección de basura?",
    "opciones": [
     "MSBuild.",
@@ -686,7 +686,7 @@
   },
   {
    "id": "p49",
-   "tema": 19,
+   "tema": 20,
    "enunciado": "Los ensamblados son, entre otras cosas, las unidades fundamentales de implementación para aplicaciones basadas en la plataforma .NET. Señale cuál es una de sus características:",
    "opciones": [
     "Se implementan como archivos que tienen \".jpx\" o \".dtl\" como extensión.",
@@ -700,7 +700,7 @@
   },
   {
    "id": "p50",
-   "tema": 20,
+   "tema": 21,
    "enunciado": "¿Cuál es la finalidad de WSDL 2.0, según la especificación del W3C?",
    "opciones": [
     "Ser un lenguaje XML para describir servicios web, permitiendo describir el servicio a partir de un modelo abstracto de lo que ofrece.",
@@ -714,7 +714,7 @@
   },
   {
    "id": "p51",
-   "tema": 20,
+   "tema": 21,
    "enunciado": "Según la categorización habitual de métodos HTTP, ¿cuál de los siguientes métodos es idempotente pero NO seguro?",
    "opciones": [
     "GET",
@@ -728,7 +728,7 @@
   },
   {
    "id": "p52",
-   "tema": 21,
+   "tema": 22,
    "enunciado": "Según el HTML Living Standard de WHATWG, ¿en qué posición debe aparecer la declaración DOCTYPE dentro de la estructura de un documento HTML?",
    "opciones": [
     "En la primera línea, antes del elemento raíz <html>.",
@@ -742,7 +742,7 @@
   },
   {
    "id": "p53",
-   "tema": 21,
+   "tema": 22,
    "enunciado": "Según la especificación XML del W3C, ¿cuántos elementos raíz puede contener un documento XML bien formado?",
    "opciones": [
     "Ninguno, si el documento declara un DTD externo que lo define.",
@@ -756,7 +756,7 @@
   },
   {
    "id": "p54",
-   "tema": 22,
+   "tema": 23,
    "enunciado": "De acuerdo con el artículo 3 del Real Decreto 1112/2018, de 7 de septiembre, sobre accesibilidad de los sitios web y aplicaciones para dispositivos móviles del sector público, indique la opción correcta acerca del contenido accesible de sitios web y apps móviles:",
    "opciones": [
     "Incluye la información textual y no textual, documentos y formularios descargables y contenidos multimedia pregrabados, así como el diseño de los dispositivos de interacción como pantallas, teclados y ratones.",
@@ -770,7 +770,7 @@
   },
   {
    "id": "p55",
-   "tema": 22,
+   "tema": 23,
    "enunciado": "De acuerdo con el CCN-CERT, ¿cuál de los siguientes NO se considera un mecanismo de Autenticación Multi-Factor (MFA)?",
    "opciones": [
     "Contraseña + Token OTP (One Time Password).",
@@ -784,7 +784,7 @@
   },
   {
    "id": "p56",
-   "tema": 23,
+   "tema": 24,
    "enunciado": "¿Cuál de los siguientes NO es un producto orientado a las pruebas de software?",
    "opciones": [
     "Avocado.",
@@ -798,7 +798,7 @@
   },
   {
    "id": "p57",
-   "tema": 23,
+   "tema": 24,
    "enunciado": "En el contexto de una plataforma de desarrollo colaborativo, ¿qué describe mejor una “pull request”?",
    "opciones": [
     "Un comando de Git que obtiene cambios remotos y los integra en la rama local actual.",
@@ -812,7 +812,7 @@
   },
   {
    "id": "p58",
-   "tema": 23,
+   "tema": 24,
    "enunciado": "Señala la respuesta correcta acerca de las pruebas de software:",
    "opciones": [
     "Las pruebas de regresión comprueban que los cambios sobre un componente de un sistema de información no introducen un comportamiento no deseado o errores adicionales en otros componentes no modificados.",
@@ -840,7 +840,7 @@
   },
   {
    "id": "p60",
-   "tema": 24,
+   "tema": 25,
    "enunciado": "En Linux, para ver en tiempo real el contenido de un fichero de registro a medida que crece, se puede usar el comando:",
    "opciones": [
     "tail -r",
@@ -854,7 +854,7 @@
   },
   {
    "id": "p61",
-   "tema": 24,
+   "tema": 25,
    "enunciado": "Una tarea en el Crontab de Linux con la especificación de tiempo 0 5 8 11 * se ejecutará:",
    "opciones": [
     "A las 00:05 del día 11 de agosto.",
@@ -868,7 +868,7 @@
   },
   {
    "id": "p62",
-   "tema": 25,
+   "tema": 26,
    "enunciado": "En el ámbito de la virtualización de sistemas, un hipervisor de tipo 1 se caracteriza por:",
    "opciones": [
     "Ejecutarse como una aplicación sobre un sistema operativo anfitrión.",
@@ -882,7 +882,7 @@
   },
   {
    "id": "p63",
-   "tema": 25,
+   "tema": 26,
    "enunciado": "En sistemas de almacenamiento virtualizado, ¿cuál de las siguientes es una diferencia entre un snapshot y una copia de seguridad?",
    "opciones": [
     "El snapshot garantiza la conservación permanente de los datos de un sistema, mientras que la copia de seguridad es temporal.",
@@ -896,7 +896,7 @@
   },
   {
    "id": "p64",
-   "tema": 26,
+   "tema": 27,
    "enunciado": "¿Qué comando de Docker permite crear e iniciar un nuevo contenedor, descargando la imagen si es necesario, y ejecutar en el contenedor un comando especificado?",
    "opciones": [
     "docker run",
@@ -910,7 +910,7 @@
   },
   {
    "id": "p65",
-   "tema": 26,
+   "tema": 27,
    "enunciado": "De los componentes de Kubernetes que forman el plano de control y que toman decisiones globales sobre el clúster, ¿cuál es responsable de decidir en qué nodo debe ejecutarse un Pod basándose en los recursos disponibles?",
    "opciones": [
     "kube-apiserver",
@@ -924,7 +924,7 @@
   },
   {
    "id": "p66",
-   "tema": 24,
+   "tema": 25,
    "enunciado": "Al administrar la seguridad de usuarios en Windows Server, ¿qué objeto de Directorio Activo (AD) permite aplicar políticas de contraseña diferentes a usuarios o grupos específicos dentro de un mismo dominio?",
    "opciones": [
     "Password Settings Object (PSO).",
@@ -938,7 +938,7 @@
   },
   {
    "id": "p67",
-   "tema": 27,
+   "tema": 28,
    "enunciado": "Dentro de la administración de seguridad en switches, ¿en qué consiste una dirección MAC de tipo \"sticky\"?",
    "opciones": [
     "Es una dirección aprendida dinámicamente que se convierte en parte de la configuración en ejecución y puede guardarse de forma permanente.",
@@ -952,7 +952,7 @@
   },
   {
    "id": "p68",
-   "tema": 28,
+   "tema": 29,
    "enunciado": "¿Cuál de las siguientes es una base de datos de vulnerabilidades?",
    "opciones": [
     "NVD.",
@@ -966,7 +966,7 @@
   },
   {
    "id": "p69",
-   "tema": 28,
+   "tema": 29,
    "enunciado": "De acuerdo con las recomendaciones del CCN-CERT, un requisito para una contraseña robusta es:",
    "opciones": [
     "Tener al menos 7 caracteres.",
@@ -980,7 +980,7 @@
   },
   {
    "id": "p70",
-   "tema": 28,
+   "tema": 29,
    "enunciado": "Según el estándar ANSI/TIA 942-B, la zona de un Centro de Procesamiento de Datos donde se ubican elementos finales, como un servidor o un mainframe, se denomina:",
    "opciones": [
     "MDA (Main Distribution Area).",
@@ -994,7 +994,7 @@
   },
   {
    "id": "p71",
-   "tema": 30,
+   "tema": 31,
    "enunciado": "Dentro del modelo de referencia OSI, ¿qué capa tiene como función principal la negociación de la sintaxis de transferencia y la aplicación de transformaciones de datos tales como el cifrado y la compresión?",
    "opciones": [
     "Capa de sesión.",
@@ -1007,7 +1007,7 @@
   },
   {
    "id": "p72",
-   "tema": 29,
+   "tema": 30,
    "enunciado": "En el contexto de las redes de comunicaciones, ¿cuál es una característica definitoria de la conmutación de circuitos frente a la conmutación de paquetes?",
    "opciones": [
     "El aprovechamiento del ancho de banda es más eficiente al ser compartido por múltiples usuarios.",
@@ -1021,7 +1021,7 @@
   },
   {
    "id": "p73",
-   "tema": 30,
+   "tema": 31,
    "enunciado": "Dada la red 10.0.0.0/8, se necesitan crear 600 subredes. ¿Cuál es la máscara de subred mínima que satisface este requisito?",
    "opciones": [
     "/17",
@@ -1035,7 +1035,7 @@
   },
   {
    "id": "p74",
-   "tema": 30,
+   "tema": 31,
    "enunciado": "Según establece la RFC 8200, ¿cuál es el propósito del campo \"Hop Limit\" en la cabecera fija de IPv6?",
    "opciones": [
     "Determinar la prioridad de la calidad de servicio (QoS) del paquete.",
@@ -1049,7 +1049,7 @@
   },
   {
    "id": "p75",
-   "tema": 31,
+   "tema": 32,
    "enunciado": "¿Cuál es una de las principales ventajas técnicas de TLS 1.3 respecto a TLS 1.2?",
    "opciones": [
     "Aumenta el número de pasos de verificación en el handshake para asegurar que la clave sea más larga.",
@@ -1062,7 +1062,7 @@
   },
   {
    "id": "p76",
-   "tema": 31,
+   "tema": 32,
    "enunciado": "En una interacción cliente-servidor mediante HTTP, ¿qué clase de códigos de estado indican que se ha producido un error por parte del cliente?",
    "opciones": [
     "Códigos 2xx",
@@ -1076,7 +1076,7 @@
   },
   {
    "id": "p77",
-   "tema": 32,
+   "tema": 33,
    "enunciado": "Dentro de las amenazas dirigidas al puesto del usuario, ¿en qué consiste la técnica de \"Pharming\" para la obtención ilícita de credenciales?",
    "opciones": [
     "En la alteración del proceso de resolución de nombres (fichero hosts o caché DNS) para redirigir al usuario a una página web falsa, incluso si este escribe la dirección correcta en el navegador.",
@@ -1090,7 +1090,7 @@
   },
   {
    "id": "p78",
-   "tema": 32,
+   "tema": 33,
    "enunciado": "En el diseño de una arquitectura de red segura, ¿qué configuración perimetral permite aislar los servidores que ofrecen servicios al exterior, impidiendo que una intrusión en estos comprometa directamente la red interna?",
    "opciones": [
     "La implementación de una red privada virtual (VPN) de acceso remoto para todos los usuarios externos.",
@@ -1104,7 +1104,7 @@
   },
   {
    "id": "p79",
-   "tema": 33,
+   "tema": 34,
    "enunciado": "¿Cuál es una función de los terminadores en una topología física de bus?",
    "opciones": [
     "Amplificar la señal para que llegue a los nodos más lejanos.",
@@ -1118,7 +1118,7 @@
   },
   {
    "id": "p80",
-   "tema": 33,
+   "tema": 34,
    "enunciado": "El estándar IEEE 802.1Q es un estándar internacional para el etiquetado de VLANs (Virtual LANs) en redes Ethernet. ¿Qué campo de la cabecera 802.1Q (VLAN) permite definir 8 niveles de prioridad de tráfico (Class of Service)?",
    "opciones": [
     "VID (VLAN ID).",
@@ -1147,7 +1147,7 @@
   },
   {
    "id": "pr02",
-   "tema": 28,
+   "tema": 29,
    "enunciado": "De acuerdo con el CCN-CERT, solo se autorizan los métodos de Key Exchange que proporcionen una fortaleza de seguridad de, al menos:",
    "opciones": [
     "192 bits.",
@@ -1192,7 +1192,7 @@
   },
   {
    "id": "pr05",
-   "tema": 29,
+   "tema": 30,
    "enunciado": "¿Cuántos canales Bluetooth Low Energy (LE) utiliza el mecanismo Extended Advertising introducido en Bluetooth Core 5.0?",
    "opciones": [
     "3 canales.",

@@ -10,7 +10,7 @@ No necesita servidor ni base de datos. Es HTML, JavaScript y archivos JSON, y se
 
 ```
 index.html                 La aplicación entera
-data/temario.json          Los 33 temas, sus bloques y el enlace a cada tema escrito
+data/temario.json          Los 34 temas del programa de 2026 (BOE-A-2026-24839), sus bloques y el enlace a cada tema escrito
 data/bancos/*.json         Un archivo por test: el de cada tema o cada examen oficial
 data/manifest.json         Lista de bancos. Lo genera el script; no se edita a mano
 scripts/build-manifest.mjs Valida los bancos y genera el manifiesto

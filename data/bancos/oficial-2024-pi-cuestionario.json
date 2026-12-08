@@ -205,7 +205,7 @@
   },
   {
    "id": "p15",
-   "tema": 16,
+   "tema": 17,
    "enunciado": "Señale la respuesta INCORRECTA sobre el lenguaje Swift:",
    "opciones": [
     "Fue creado por Apple.",
@@ -219,7 +219,7 @@
   },
   {
    "id": "p16",
-   "tema": 16,
+   "tema": 17,
    "enunciado": "Señale la respuesta INCORRECTA. Android NDK:",
    "opciones": [
     "Es un conjunto de herramientas que permiten implementar partes de las aplicaciones de Android mediante C y C++.",
@@ -233,7 +233,7 @@
   },
   {
    "id": "p17",
-   "tema": 19,
+   "tema": 20,
    "enunciado": "¿Cuál es la última versión de .NET con soporte a largo plazo?",
    "opciones": [
     ".NET 4.5",
@@ -247,7 +247,7 @@
   },
   {
    "id": "p18",
-   "tema": 21,
+   "tema": 22,
    "enunciado": "¿Qué hará el siguiente código de JavaScript console.log(10 === ‘10’)?",
    "opciones": [
     "Imprimirá true.",
@@ -260,7 +260,7 @@
   },
   {
    "id": "p19",
-   "tema": 22,
+   "tema": 23,
    "enunciado": "¿Qué término hace referencia a la realización de un análisis estático del código fuente de una aplicación para identificar vulnerabilidades de seguridad antes de que se implemente en un entorno de producción real?",
    "opciones": [
     "SAST.",
@@ -273,7 +273,7 @@
   },
   {
    "id": "p20",
-   "tema": 15,
+   "tema": 16,
    "enunciado": "De acuerdo con Métrica v3, en el Modelo Entidad/Relación Extendido, ¿cuál es el término que representa la participación en la relación de cada una de las entidades afectadas?",
    "opciones": [
     "Atributo.",
@@ -287,7 +287,7 @@
   },
   {
    "id": "p21",
-   "tema": 21,
+   "tema": 22,
    "enunciado": "En CSS3, ¿cuál de las siguientes unidades de medida NO es relativa?",
    "opciones": [
     "Q",
@@ -300,7 +300,7 @@
   },
   {
    "id": "p22",
-   "tema": 19,
+   "tema": 20,
    "enunciado": "En el ámbito de ASP.NET Core, señale la respuesta correcta respecto a Razor:",
    "opciones": [
     "Razor es la sintaxis de plantillas utilizada en ASP.NET Core para crear vistas dinámicas en aplicaciones web.",
@@ -314,7 +314,7 @@
   },
   {
    "id": "p23",
-   "tema": 23,
+   "tema": 24,
    "enunciado": "En el contexto de las metodologías de desarrollo de software, ¿cuál de los siguientes es un principio del Manifiesto Ágil?",
    "opciones": [
     "Son bienvenidos los requisitos cambiantes, incluso si llegan tarde al desarrollo.",
@@ -328,7 +328,7 @@
   },
   {
    "id": "p24",
-   "tema": 17,
+   "tema": 18,
    "enunciado": "Referente a los comandos DML del lenguaje SQL, señale la respuesta correcta:",
    "opciones": [
     "DML es acrónimo de Data Manager Language.",
@@ -355,7 +355,7 @@
   },
   {
    "id": "p26",
-   "tema": 20,
+   "tema": 21,
    "enunciado": "Señale la opción correcta sobre la arquitectura de servicios web REST:",
    "opciones": [
     "En la arquitectura REST, el servicio no almacena información sobre el estado del cliente entre peticiones.",
@@ -369,7 +369,7 @@
   },
   {
    "id": "p27",
-   "tema": 15,
+   "tema": 16,
    "enunciado": "Señale la respuesta correcta sobre la normalización de bases de datos en Métrica v3:",
    "opciones": [
     "Un atributo tiene dependencia funcional completa de otro si, y sólo si, depende de él a través de otro atributo.",
@@ -383,7 +383,7 @@
   },
   {
    "id": "p28",
-   "tema": 17,
+   "tema": 18,
    "enunciado": "Señale la respuesta INCORRECTA referente a los eventos en SQL:",
    "opciones": [
     "Es una tarea que se ejecuta de forma automática en un momento temporal previamente programado.",
@@ -397,7 +397,7 @@
   },
   {
    "id": "p29",
-   "tema": 18,
+   "tema": 19,
    "enunciado": "Señale la respuesta INCORRECTA respecto al Lenguaje de Modelado Unificado (UML):",
    "opciones": [
     "Es un lenguaje basado en diagramas para la especificación, visualización, construcción y documentación de cualquier sistema software.",
@@ -411,7 +411,7 @@
   },
   {
    "id": "p30",
-   "tema": 18,
+   "tema": 19,
    "enunciado": "Señale la respuesta INCORRECTA. El patrón de diseño “Composite”:",
    "opciones": [
     "Es un patrón de diseño estructural que permite componer objetos en estructuras de árbol.",
@@ -425,7 +425,7 @@
   },
   {
    "id": "p31",
-   "tema": 16,
+   "tema": 17,
    "enunciado": "Suponga el siguiente programa escrito en un lenguaje de programación estándar: integer x=0; while x<100 do (x=x+1; print x; x=x-1;)",
    "opciones": [
     "Este programa imprime los números enteros del 1 al 100.",
@@ -438,7 +438,7 @@
   },
   {
    "id": "p32",
-   "tema": 22,
+   "tema": 23,
    "enunciado": "Uno de los expertos más reconocidos en usabilidad web, Jakob Nielsen, estableció 10 principios clave que todo diseñador web debe tener en cuenta. ¿Cuál de los siguientes NO es uno de ellos?",
    "opciones": [
     "Visibilidad del estado del sistema.",
@@ -451,7 +451,7 @@
   },
   {
    "id": "p33",
-   "tema": 28,
+   "tema": 29,
    "enunciado": "¿Cuál de los siguientes ataques consiste en suplantar a una entidad legítima por medio de llamadas telefónicas?",
    "opciones": [
     "Pharming.",
@@ -464,7 +464,7 @@
   },
   {
    "id": "p34",
-   "tema": 30,
+   "tema": 31,
    "enunciado": "¿Qué mecanismo de solución a bucles de enrutamiento consiste en implementar un temporizador para que la distancia al destino deje de ser infinita y, en caso de que expirado el temporizador la distancia siga siendo infinita, eliminar la ruta de la tabla de enrutamiento?",
    "opciones": [
     "Poison reverse.",
@@ -478,7 +478,7 @@
   },
   {
    "id": "p35",
-   "tema": 30,
+   "tema": 31,
    "enunciado": "¿Qué puerto utiliza Telnet?",
    "opciones": [
     "23",
@@ -491,7 +491,7 @@
   },
   {
    "id": "p36",
-   "tema": 29,
+   "tema": 30,
    "enunciado": "El fenómeno que se produce cuando la señal eléctrica transmitida por un par induce corrientes en otros pares vecinos, se conoce como:",
    "opciones": [
     "Atenuación.",
@@ -531,7 +531,7 @@
   },
   {
    "id": "p39",
-   "tema": 26,
+   "tema": 27,
    "enunciado": "Indique cuál de los siguientes NO es un protocolo de acceso al correo electrónico:",
    "opciones": [
     "IMAP.",
@@ -545,7 +545,7 @@
   },
   {
    "id": "p40",
-   "tema": 26,
+   "tema": 27,
    "enunciado": "Indique cuál NO es uno de los beneficios de la arquitectura de microservicios:",
    "opciones": [
     "Permite un escalado flexible.",
@@ -572,7 +572,7 @@
   },
   {
    "id": "p42",
-   "tema": 28,
+   "tema": 29,
    "enunciado": "Indique la respuesta correcta sobre el instrumento para medir la eficiencia de los CPD, conocido como variable PUE (Power Usage Effectiveness):",
    "opciones": [
     "Sirve para comparar el total de energía consumida por el CPD con la cantidad de energía que realmente consume el equipamiento de TI (tecnologías de la información).",
@@ -586,7 +586,7 @@
   },
   {
    "id": "p43",
-   "tema": 31,
+   "tema": 32,
    "enunciado": "Indique la respuesta correcta sobre el significado del conjunto de códigos de respuesta 3xx del protocolo HTTP:",
    "opciones": [
     "Peticiones correctas: esta clase de código indica que la petición fue recibida correctamente, entendida y aceptada.",
@@ -599,7 +599,7 @@
   },
   {
    "id": "p44",
-   "tema": 30,
+   "tema": 31,
    "enunciado": "Indique la respuesta INCORRECTA:",
    "opciones": [
     "La capa de sesión del modelo OSI está incluida en la capa de aplicación del modelo TCP/IP.",
@@ -613,7 +613,7 @@
   },
   {
    "id": "p45",
-   "tema": 28,
+   "tema": 29,
    "enunciado": "La herramienta del CCN que proporciona visibilidad y control sobre la red es:",
    "opciones": [
     "CARMEN.",
@@ -626,7 +626,7 @@
   },
   {
    "id": "p46",
-   "tema": 29,
+   "tema": 30,
    "enunciado": "La norma IEEE 802.11 se refiere a:",
    "opciones": [
     "Redes inalámbricas.",
@@ -639,7 +639,7 @@
   },
   {
    "id": "p47",
-   "tema": 25,
+   "tema": 26,
    "enunciado": "La regla 3-2-1 de las copias de seguridad consiste en:",
    "opciones": [
     "Conservar 3 copias de los datos, en 2 medios diferentes con 1 copia almacenada en un lugar externo a la organización.",
@@ -652,7 +652,7 @@
   },
   {
    "id": "p48",
-   "tema": 25,
+   "tema": 26,
    "enunciado": "Referente a la Infraestructura Convergente (CI), señale la respuesta correcta:",
    "opciones": [
     "Es una solución que requiere de una gestión compleja y poco optimizada de los recursos.",
@@ -665,7 +665,7 @@
   },
   {
    "id": "p49",
-   "tema": 30,
+   "tema": 31,
    "enunciado": "Relativa al direccionamiento IPv4, indique la respuesta INCORRECTA:",
    "opciones": [
     "La dirección 172.16.52.63 es una dirección de clase B.",
@@ -679,7 +679,7 @@
   },
   {
    "id": "p50",
-   "tema": 31,
+   "tema": 32,
    "enunciado": "Sobre el protocolo RSVP, es correcto decir:",
    "opciones": [
     "Desarrollado en la RFC 4566, está destinado a describir sesiones multimedia con el propósito de anunciar sesiones, invitar a sesiones y otras formas de iniciar sesiones multimedia.",
@@ -723,7 +723,7 @@
   },
   {
    "id": "pr03",
-   "tema": 16,
+   "tema": 17,
    "enunciado": "Indique la respuesta correcta respecto al lenguaje de programación F#:",
    "opciones": [
     "El literal tipo sbyte es un número natural de 8 bits sin signo.",
@@ -738,7 +738,7 @@
   },
   {
    "id": "pr04",
-   "tema": 23,
+   "tema": 24,
    "enunciado": "Indique la opción correcta sobre un “repositorio bare” en el sistema de control de versiones Git:",
    "opciones": [
     "Un repositorio bare es un mecanismo para lanzar scripts de usuario cuando suceden ciertas acciones importantes.",
@@ -753,7 +753,7 @@
   },
   {
    "id": "pr05",
-   "tema": 33,
+   "tema": 34,
    "enunciado": "Indique la respuesta INCORRECTA respecto a PoE (Power over Ethernet):",
    "opciones": [
     "Power over Ethernet (PoE) es una tecnología que permite que los conmutadores de red transmitan energía y datos a través de un cable Ethernet simultáneamente.",

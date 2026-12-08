@@ -238,7 +238,7 @@
   },
   {
    "id": "p17",
-   "tema": 15,
+   "tema": 16,
    "enunciado": "En una entidad de base de datos con 4 columnas y 7 filas:",
    "opciones": [
     "El grado es 4 y la cardinalidad 7.",
@@ -252,7 +252,7 @@
   },
   {
    "id": "p18",
-   "tema": 15,
+   "tema": 16,
    "enunciado": "Un atributo representado con una elipse discontinua en un diagrama entidad-relación significa que es un atributo:",
    "opciones": [
     "Clave primaria.",
@@ -266,7 +266,7 @@
   },
   {
    "id": "p19",
-   "tema": 16,
+   "tema": 17,
    "enunciado": "¿Cómo se llama el bloque de un programa donde se incluyen instrucciones iterativas?",
    "opciones": [
     "Cabecera.",
@@ -305,7 +305,7 @@
   },
   {
    "id": "p22",
-   "tema": 17,
+   "tema": 18,
    "enunciado": "En relación a SQL, indique cuál de los siguientes comandos permite asignar permisos a las tablas:",
    "opciones": [
     "ALTER TABLE",
@@ -319,7 +319,7 @@
   },
   {
    "id": "p23",
-   "tema": 17,
+   "tema": 18,
    "enunciado": "En SQL, si se quiere restituir todas las modificaciones de datos realizadas desde el inicio de una transacción, o desde un punto de retorno, se debe usar la sentencia:",
    "opciones": [
     "SAVEPOINT",
@@ -333,7 +333,7 @@
   },
   {
    "id": "p24",
-   "tema": 17,
+   "tema": 18,
    "enunciado": "En una base de datos relacional existe una tabla \"Departamento\". Si lo que se quiere validar es un cambio antes del evento, indique cuál sería una forma válida de comenzar la creación de un Trigger en el estándar ANSI SQL:",
    "opciones": [
     "CREATE TRIGGER Validar_cambio BEFORE UPDATE OF TABLE Departamento",
@@ -347,7 +347,7 @@
   },
   {
    "id": "p25",
-   "tema": 18,
+   "tema": 19,
    "enunciado": "En el contexto de la relación entre clases y objetos, ¿cuál es la definición técnica más precisa de una instancia?",
    "opciones": [
     "Es el código fuente escrito en el lenguaje de programación que define los atributos.",
@@ -360,7 +360,7 @@
   },
   {
    "id": "p26",
-   "tema": 19,
+   "tema": 20,
    "enunciado": "Dentro de la plataforma .NET, ¿cómo se denomina el componente encargado de ejecutar el manejo de excepciones y la recolección de basura (Garbage Collection)?",
    "opciones": [
     "MSBuild.",
@@ -374,7 +374,7 @@
   },
   {
    "id": "p27",
-   "tema": 20,
+   "tema": 21,
    "enunciado": "En una arquitectura microservicios con Jakarta EE, ¿qué especificación se utiliza para crear servicios REST?",
    "opciones": [
     "Jakarta Mail.",
@@ -388,7 +388,7 @@
   },
   {
    "id": "p28",
-   "tema": 23,
+   "tema": 24,
    "enunciado": "¿Cuál de los siguientes NO es un producto orientado a las pruebas de software?",
    "opciones": [
     "Avocado.",
@@ -401,7 +401,7 @@
   },
   {
    "id": "p29",
-   "tema": 20,
+   "tema": 21,
    "enunciado": "¿Cuál es la finalidad de WSDL 2.0, según la especificación del W3C?",
    "opciones": [
     "Ser un lenguaje XML para describir servicios web, permitiendo describir el servicio a partir de un modelo abstracto de lo que ofrece.",
@@ -415,7 +415,7 @@
   },
   {
    "id": "p30",
-   "tema": 23,
+   "tema": 24,
    "enunciado": "En el ámbito de los sistemas de control de versiones como Git, ¿qué se entiende por un repositorio?",
    "opciones": [
     "Un servidor central donde se compila el código fuente de las aplicaciones web y distribuye la última versión ejecutable al navegador del usuario.",
@@ -429,7 +429,7 @@
   },
   {
    "id": "p31",
-   "tema": 21,
+   "tema": 22,
    "enunciado": "Según el HTML Living Standard de WHATWG, ¿en qué posición debe aparecer la declaración DOCTYPE dentro de la estructura de un documento HTML?",
    "opciones": [
     "En la primera línea, antes del elemento raíz <html>.",
@@ -443,7 +443,7 @@
   },
   {
    "id": "p32",
-   "tema": 22,
+   "tema": 23,
    "enunciado": "De acuerdo con el artículo 3 del Real Decreto 1112/2018, de 7 de septiembre, sobre accesibilidad de los sitios web y aplicaciones para dispositivos móviles del sector público, indique la opción correcta acerca del contenido accesible de sitios web y apps móviles:",
    "opciones": [
     "Incluye la información textual y no textual, documentos y formularios descargables y contenidos multimedia pregrabados, así como el diseño de los dispositivos de interacción como pantallas, teclados y ratones.",
@@ -457,7 +457,7 @@
   },
   {
    "id": "p33",
-   "tema": 22,
+   "tema": 23,
    "enunciado": "De acuerdo con el CCN-CERT, ¿cuál de los siguientes NO se considera un mecanismo de Autenticación Multi-Factor (MFA)?",
    "opciones": [
     "Contraseña + Token OTP (One Time Password).",
@@ -471,7 +471,7 @@
   },
   {
    "id": "p34",
-   "tema": 24,
+   "tema": 25,
    "enunciado": "En Linux, para ver en tiempo real el contenido de un fichero de registro a medida que crece, se puede usar el comando:",
    "opciones": [
     "tail -r",
@@ -499,7 +499,7 @@
   },
   {
    "id": "p36",
-   "tema": 15,
+   "tema": 16,
    "enunciado": "En una base de datos relacional, la regla de integridad referencial establece que:",
    "opciones": [
     "Todo valor no nulo de la clave ajena debe existir en la clave referenciada.",
@@ -513,7 +513,7 @@
   },
   {
    "id": "p37",
-   "tema": 26,
+   "tema": 27,
    "enunciado": "¿Qué comando de Docker permite crear e iniciar un nuevo contenedor, descargando la imagen si es necesario, y ejecutar en el contenedor un comando especificado?",
    "opciones": [
     "docker run",
@@ -527,7 +527,7 @@
   },
   {
    "id": "p38",
-   "tema": 26,
+   "tema": 27,
    "enunciado": "¿Qué registro DNS permite a los propietarios de dominios firmar automáticamente los correos electrónicos de su dominio?",
    "opciones": [
     "DKIM.",
@@ -541,7 +541,7 @@
   },
   {
    "id": "p39",
-   "tema": 33,
+   "tema": 34,
    "enunciado": "Según el modelo de referencia para redes locales de la IEEE, la capa de enlace de datos se divide en dos subcapas. ¿Cuál de ellas se encarga de la sincronización de tramas, control de flujo y la detección de errores de transmisión independientemente del medio físico?",
    "opciones": [
     "Subcapa de Control de Acceso al Medio (MAC).",
@@ -554,7 +554,7 @@
   },
   {
    "id": "p40",
-   "tema": 28,
+   "tema": 29,
    "enunciado": "De acuerdo con las recomendaciones del CCN-CERT, un requisito para una contraseña robusta es:",
    "opciones": [
     "Tener al menos 7 caracteres.",
@@ -568,7 +568,7 @@
   },
   {
    "id": "p41",
-   "tema": 28,
+   "tema": 29,
    "enunciado": "Según el estándar ANSI/TIA 942-B, la zona de un Centro de Procesamiento de Datos donde se ubican elementos finales, como un servidor o un mainframe, se denomina:",
    "opciones": [
     "MDA (Main Distribution Area).",
@@ -582,7 +582,7 @@
   },
   {
    "id": "p42",
-   "tema": 29,
+   "tema": 30,
    "enunciado": "¿Cómo se denomina a la degradación de la señal que consiste en la pérdida de energía de la misma a medida que se propaga por el medio de transmisión?",
    "opciones": [
     "Distorsión de retardo.",
@@ -595,7 +595,7 @@
   },
   {
    "id": "p43",
-   "tema": 33,
+   "tema": 34,
    "enunciado": "¿Qué dispositivo de interconexión de redes es capaz de segmentar los dominios de colisión, pero mantiene un único dominio de difusión?",
    "opciones": [
     "Un router.",
@@ -608,7 +608,7 @@
   },
   {
    "id": "p44",
-   "tema": 30,
+   "tema": 31,
    "enunciado": "Dentro del modelo de referencia OSI, ¿qué capa tiene como función principal la negociación de la sintaxis de transferencia y la aplicación de transformaciones de datos tales como el cifrado y la compresión?",
    "opciones": [
     "Capa de sesión.",
@@ -622,7 +622,7 @@
   },
   {
    "id": "p45",
-   "tema": 30,
+   "tema": 31,
    "enunciado": "En el saludo de tres vías (Three-way handshake) de TCP, ¿qué flag o flags se activan en el segundo paso?",
    "opciones": [
     "Solo INIT.",
@@ -636,7 +636,7 @@
   },
   {
    "id": "p46",
-   "tema": 30,
+   "tema": 31,
    "enunciado": "Según establece la RFC 8200, ¿cuál es el propósito del campo \"Hop Limit\" en la cabecera fija de IPv6?",
    "opciones": [
     "Determinar la prioridad de la calidad de servicio (QoS) del paquete.",
@@ -650,7 +650,7 @@
   },
   {
    "id": "p47",
-   "tema": 31,
+   "tema": 32,
    "enunciado": "Dentro de la arquitectura de servicios de Internet, ¿cuál es la función técnica destacada del servicio DNS?",
    "opciones": [
     "Garantizar que los paquetes de datos sigan la ruta más corta entre el origen y el destino.",
@@ -664,7 +664,7 @@
   },
   {
    "id": "p48",
-   "tema": 31,
+   "tema": 32,
    "enunciado": "En una interacción cliente-servidor mediante HTTP, ¿qué clase de códigos de estado indican que se ha producido un error por parte del cliente?",
    "opciones": [
     "Códigos 2xx",
@@ -692,7 +692,7 @@
   },
   {
    "id": "p50",
-   "tema": 32,
+   "tema": 33,
    "enunciado": "En el diseño de una arquitectura de red segura, ¿qué configuración perimetral permite aislar los servidores que ofrecen servicios al exterior, impidiendo que una intrusión en estos comprometa directamente la red interna?",
    "opciones": [
     "La implementación de una red privada virtual (VPN) de acceso remoto para todos los usuarios externos.",
@@ -721,7 +721,7 @@
   },
   {
    "id": "pr02",
-   "tema": 28,
+   "tema": 29,
    "enunciado": "De acuerdo con el CCN-CERT, solo se autorizan los métodos de Key Exchange que proporcionen una fortaleza de seguridad de, al menos:",
    "opciones": [
     "192 bits.",
@@ -766,7 +766,7 @@
   },
   {
    "id": "pr05",
-   "tema": 29,
+   "tema": 30,
    "enunciado": "¿Cuántos canales Bluetooth Low Energy (LE) utiliza el mecanismo Extended Advertising introducido en Bluetooth Core 5.0?",
    "opciones": [
     "3 canales.",

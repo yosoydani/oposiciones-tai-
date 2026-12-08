@@ -15,7 +15,7 @@
  "preguntas": [
   {
    "id": "s201",
-   "tema": 30,
+   "tema": 31,
    "enunciado": "¿Cuántas direcciones hay disponibles para hosts en la subred del organismo?",
    "opciones": [
     "4094",
@@ -30,7 +30,7 @@
   },
   {
    "id": "s202",
-   "tema": 24,
+   "tema": 25,
    "enunciado": "Al arrancar el servidor donde se aloja la web de profesores, aparecen errores en la partición sda8. ¿Qué comando hay que usar para reparar de forma automática los errores en el sistema de ficheros correspondiente, que no ha podido montarse?",
    "opciones": [
     "mount –T /dev/sda8",
@@ -44,7 +44,7 @@
   },
   {
    "id": "s203",
-   "tema": 31,
+   "tema": 32,
    "enunciado": "Analizando la seguridad del sistema, surge la duda de si abrir o no el puerto 80 en un servidor web expuesto mediante HTTPS. El Centro Criptológico Nacional recomienda:",
    "opciones": [
     "Exhibir una web estática en el puerto 80 indicando que esa no es la web actual.",
@@ -59,7 +59,7 @@
   },
   {
    "id": "s204",
-   "tema": 28,
+   "tema": 29,
    "enunciado": "El CPD donde está alojado el sistema tiene una puerta cuyo control de acceso es con tarjeta inteligente y PIN, que sólo conocen los operadores. Hace dos días, se supo que alguien no autorizado había entrado esperando agazapado a que alguien autorizado entrase, pasando detrás de él sin que éste advirtiera que tenía a un intruso detrás. Este incidente de ingeniería social en seguridad física se conoce con el nombre de:",
    "opciones": [
     "Tailgating o piggybacking.",
@@ -74,7 +74,7 @@
   },
   {
    "id": "s205",
-   "tema": 33,
+   "tema": 34,
    "enunciado": "El organismo tiene, para controlar la seguridad física del CPD, un circuito cerrado de televisión con cámaras que usa una red coaxial y se necesita interconectar esta red a la red local Ethernet para poder monitorizarlas. ¿Con qué dispositivo de red puede hacerlo?",
    "opciones": [
     "Un cortafuegos (firewall).",
@@ -88,7 +88,7 @@
   },
   {
    "id": "s206",
-   "tema": 30,
+   "tema": 31,
    "enunciado": "En el sistema se utilizan los protocolos DNS y FTP seguro. De acuerdo con el modelo TCP/IP, estos protocolos se diferencian en que:",
    "opciones": [
     "DNS es un protocolo de usuario y FTP es un protocolo de soporte.",
@@ -103,7 +103,7 @@
   },
   {
    "id": "s207",
-   "tema": 33,
+   "tema": 34,
    "enunciado": "En un switch Cisco que hay en la organización, se ejecuta el comando “switchport access vlan 1”. Esto permitirá:",
    "opciones": [
     "Asignar un puerto a la VLAN 1.",
@@ -118,7 +118,7 @@
   },
   {
    "id": "s208",
-   "tema": 28,
+   "tema": 29,
    "enunciado": "La base de datos se ha corrompido y además, los usuarios no pueden acceder a la información. Se tiene toda la información de cómo se produjo el incidente y cuál es la persona que lo ha causado y por qué, pero, este incidente, ¿a qué dimensión o dimensiones de la seguridad afecta?",
    "opciones": [
     "A la disponibilidad porque no está accesible la base de datos y la integridad porque el fichero de la base de datos está corrupto.",
@@ -132,7 +132,7 @@
   },
   {
    "id": "s209",
-   "tema": 33,
+   "tema": 34,
    "enunciado": "La red de área local está implementada con Gigabit Ethernet y, al conectar un nuevo dispositivo a la red, en su tarjeta, parpadea una luz de color naranja. ¿A qué puede deberse?",
    "opciones": [
     "A que está mal configurada la VLAN donde está ubicado el dispositivo.",
@@ -162,7 +162,7 @@
   },
   {
    "id": "s211",
-   "tema": 31,
+   "tema": 32,
    "enunciado": "Para descargar algunos ficheros del servidor BIBLIOTECA, los administradores están sopesando entre el uso de SFTP y FTPS. Indique, de las siguientes afirmaciones, la INCORRECTA:",
    "opciones": [
     "SFTP usa típicamente el puerto 22 de SSH mientras que FTPS usa el puerto en el que tengamos definido el protocolo SSL/TLS.",
@@ -177,7 +177,7 @@
   },
   {
    "id": "s212",
-   "tema": 28,
+   "tema": 29,
    "enunciado": "Para la detección de malware complejo y movimiento lateral relacionado con APTs (Advanced Persistent Threats), se ha instalado en los PC de los profesores, la solución del CCN, CLAUDIA. ¿Cómo define el Centro Criptológico Nacional una APT?",
    "opciones": [
     "Es un tipo de ransomware como, por ejemplo, WannaCry, que te cifra los archivos del PC y se requiere la clave de descifrado a cambio del pago de un rescate.",
@@ -192,7 +192,7 @@
   },
   {
    "id": "s213",
-   "tema": 26,
+   "tema": 27,
    "enunciado": "Para mejorar la escalabilidad del sistema, está estudiando implantar una arquitectura de microservicios con Kubernetes. ¿Qué protocolos para servicios pueden utilizarse con Kubernetes?",
    "opciones": [
     "SCTP, TCP (por defecto) y UDP.",
@@ -207,7 +207,7 @@
   },
   {
    "id": "s214",
-   "tema": 32,
+   "tema": 33,
    "enunciado": "Para poder atender las llamadas de las guardias de sistemas, se han comprado veinte móviles. Su responsable le pide realizar el enrolamiento de estos móviles, pero, ¿en qué consiste esta tarea?",
    "opciones": [
     "Emparejar, en el sistema MDM (Mobile Device Management) de la organización, a cada usuario con su móvil.",
@@ -222,7 +222,7 @@
   },
   {
    "id": "s215",
-   "tema": 28,
+   "tema": 29,
    "enunciado": "Se está instalando la nueva climatización del CPD y se plantea utilizar una toma derivada de la climatización del resto del edificio. ¿Cuál es la razón principal por la que NO se aconseja hacer eso?",
    "opciones": [
     "Porque la humedad recomendada para un CPD es mucho menor que la recomendada para las personas.",
@@ -238,7 +238,7 @@
   },
   {
    "id": "s216",
-   "tema": 28,
+   "tema": 29,
    "enunciado": "Se ha descargado del sitio web del CCN-CERT una herramienta de antimalware y justo debajo aparece un hash de comprobación. ¿Qué tipo de medida de seguridad es este hash en este contexto?",
    "opciones": [
     "Una medida antimalware, pues el hash aplicado al fichero descargado nos sanitiza el fichero y ya se puede usar sin problemas, pues está limpio de malware, lo cual en una herramienta antimalware es altamente necesario.",
@@ -253,7 +253,7 @@
   },
   {
    "id": "s217",
-   "tema": 32,
+   "tema": 33,
    "enunciado": "Se ha implantado una solución VoIP que usa el protocolo SIP pero, al establecer sesiones con usuarios de fuera del organismo, la llamada se corta o congela y después, se restablece. Este problema no sucede en sesiones entre usuarios internos del organismo, ¿por qué puede ser?",
    "opciones": [
     "Se están usando incorrectamente los códecs.",
@@ -268,7 +268,7 @@
   },
   {
    "id": "s218",
-   "tema": 26,
+   "tema": 27,
    "enunciado": "Se ha instalado un servidor de correo con Postfix y se está decidiendo si utilizar POP3 o IMAP en los clientes de correo. ¿Cuál de las siguientes opciones es INCORRECTA?",
    "opciones": [
     "Con IMAP, los mensajes se almacenan en un servidor remoto y los usuarios pueden iniciar sesión en varios clientes de correo electrónico y leer los mismos mensajes.",
@@ -283,7 +283,7 @@
   },
   {
    "id": "s219",
-   "tema": 24,
+   "tema": 25,
    "enunciado": "Se necesita saber los usuarios que acceden a la base de datos de la biblioteca y desde qué host o IP. Para averiguarlo, en la consola de administración de la base de datos, ejecutará el comando:",
    "opciones": [
     "SELECT * FROM all_users",
@@ -298,7 +298,7 @@
   },
   {
    "id": "s220",
-   "tema": 24,
+   "tema": 25,
    "enunciado": "Se quiere aplicar políticas de seguridad al grupo de usuarios Profesores utilizando Directorio Activo y GPOs. Una buena práctica es definir primero:",
    "opciones": [
     "Una Unidad Organizativa (OU) para el grupo de usuarios Profesores.",
@@ -313,7 +313,7 @@
   },
   {
    "id": "s2r01",
-   "tema": 26,
+   "tema": 27,
    "enunciado": "Como administrador de correo, quiere cambiar el mensaje HELO que aparece cuando se establecen conexiones al servidor SMTP. Actualmente aparece el nombre del servidor, pero quiere que muestre \"CORREOBIBLIOTECA\" y además, que el cambio se aplique en todos los servidores SMTP que existan, no solo en aquel en el que está trabajando. ¿Cómo lo haría?",
    "opciones": [
     "Editando el parámetro $client en el fichero /etc/postfix/main.cf y reiniciando posteriormente el servidor Postfix.",
@@ -329,7 +329,7 @@
   },
   {
    "id": "s2r02",
-   "tema": 32,
+   "tema": 33,
    "enunciado": "Como no hay suficientes tomas Ethernet en la zona física donde están los profesores, se va a instalar una red WiFi con protocolo WPA3-Enterprise. En este caso, para acceder a la red WiFi habrá que utilizar:",
    "opciones": [
     "Una contraseña de 64 bits.",
@@ -361,7 +361,7 @@
   },
   {
    "id": "s2r04",
-   "tema": 24,
+   "tema": 25,
    "enunciado": "Ha instalado el servicio Nagios para monitorizar los servidores y servicios en su sistema y quiere monitorizar, además, la URL de profesores (https://profesores.es), pero antes quiere comprobar que este servicio está configurado correctamente. Para ello, utilizará el comando:",
    "opciones": [
     "nagios -v /usr/local/nagios/etc/nagios.cfg",
@@ -377,7 +377,7 @@
   },
   {
    "id": "s2r05",
-   "tema": 31,
+   "tema": 32,
    "enunciado": "Se ha instalado un servidor web con HTTPS y certificado SSL de servidor para proteger la conexión entre los clientes y el servidor, para lo cual la conexión usará TLS. Según las recomendaciones del Centro Criptológico Nacional, ¿cuál es la versión mínima y la recomendada a usar en TLS?",
    "opciones": [
     "La versión mínima aceptable es la 1.1 y se recomienda usar esa misma versión 1.1",

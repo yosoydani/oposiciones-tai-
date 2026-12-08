@@ -1,791 +1,791 @@
 {
-  "titulo": "Tema 22 · test",
-  "fuente": "propio",
-  "tema": 22,
-  "convocatoria": null,
-  "minutos": 45,
-  "origen": "Doc «Tema 22. Accesibilidad, usabilidad y seguridad en el desarrollo»: test del doc (01-20) y preguntas nuevas sobre su contenido (21-60)",
-  "actualizado": "2026-11-12",
-  "preguntas": [
-    {
-      "id": "01",
-      "tema": 22,
-      "enunciado": "¿Qué nivel de conformidad WCAG exige la normativa europea y española de accesibilidad web del sector público?",
-      "opciones": [
-        "A",
-        "AA",
-        "AAA",
-        "Ninguno, solo recomienda"
-      ],
-      "correcta": 1,
-      "explicacion": "Se exige el **nivel AA**: la norma armonizada EN 301 549 V3.2.1, que da presunción de conformidad con el RD 1112/2018 y la Directiva 2016/2102, incorpora **WCAG 2.1 AA**. El nivel A es el mínimo y el AAA no se exige como política general para sitios enteros."
-    },
-    {
-      "id": "02",
-      "tema": 22,
-      "enunciado": "Los cuatro principios de las WCAG son:",
-      "opciones": [
-        "Perceptible, operable, comprensible y robusto",
-        "Perceptible, usable, compatible y robusto",
-        "Visible, operable, sencillo y seguro",
-        "Accesible, usable, comprensible y fiable"
-      ],
-      "correcta": 0,
-      "explicacion": "Los principios son **POUR: perceptible, operable, comprensible y robusto**, que el art. 5 del RD 1112/2018 también recoge. Las demás opciones mezclan términos parecidos («usable», «compatible»); «Compatible» es el nombre de la pauta 4.1, no un principio."
-    },
-    {
-      "id": "03",
-      "tema": 22,
-      "enunciado": "Según el criterio 1.4.3 (AA), la relación de contraste mínima del texto normal es:",
-      "opciones": [
-        "3:1",
-        "4,5:1",
-        "7:1",
-        "21:1"
-      ],
-      "correcta": 1,
-      "explicacion": "El criterio 1.4.3 Contraste (mínimo), de nivel AA, exige **4,5:1** para el texto normal. 3:1 es lo que se pide al texto grande, 7:1 es el contraste mejorado (1.4.6, AAA) y 21:1 es el máximo posible (negro sobre blanco)."
-    },
-    {
-      "id": "04",
-      "tema": 22,
-      "enunciado": "¿Qué criterio de éxito elimina WCAG 2.2?",
-      "opciones": [
-        "1.1.1 Contenido no textual",
-        "2.4.7 Foco visible",
-        "4.1.1 Procesamiento",
-        "4.1.2 Nombre, función, valor"
-      ],
-      "correcta": 2,
-      "explicacion": "WCAG 2.2 **retira el 4.1.1 Procesamiento** (*Parsing*) por considerarlo obsoleto. 1.1.1, 2.4.7 y 4.1.2 siguen vigentes. Truco: 2.2 añade 9 criterios y quita 1."
-    },
-    {
-      "id": "05",
-      "tema": 22,
-      "enunciado": "El criterio 2.5.8 Tamaño del objetivo (mínimo), de WCAG 2.2, fija:",
-      "opciones": [
-        "24 × 24 píxeles CSS, nivel AA",
-        "44 × 44 píxeles CSS, nivel A",
-        "48 × 48 píxeles, nivel AAA",
-        "16 × 16 píxeles, nivel AA"
-      ],
-      "correcta": 0,
-      "explicacion": "El 2.5.8, nuevo en WCAG 2.2, pide objetivos de al menos **24 × 24 px CSS** en **nivel AA**. Los 44 × 44 px corresponden al 2.5.5 Tamaño del objetivo (mejorado), que es de nivel AAA, no A."
-    },
-    {
-      "id": "06",
-      "tema": 22,
-      "enunciado": "El Real Decreto 1112/2018 transpone:",
-      "opciones": [
-        "La Directiva (UE) 2019/882",
-        "La Directiva (UE) 2016/2102",
-        "La Directiva (UE) 2022/2555",
-        "El Reglamento (UE) 2016/679"
-      ],
-      "correcta": 1,
-      "explicacion": "El RD 1112/2018 transpone la **Directiva (UE) 2016/2102**, sobre accesibilidad de sitios web y apps del **sector público**. La Directiva 2019/882 (Acta Europea de Accesibilidad) la transpone la Ley 11/2023, la 2022/2555 es la NIS2 y el Reglamento 2016/679 es el RGPD, que además no necesita transposición."
-    },
-    {
-      "id": "07",
-      "tema": 22,
-      "enunciado": "Según el RD 1112/2018, las aplicaciones móviles del sector público deben ser accesibles desde:",
-      "opciones": [
-        "20-9-2019",
-        "20-9-2020",
-        "23-6-2021",
-        "28-6-2025"
-      ],
-      "correcta": 2,
-      "explicacion": "Las **apps móviles** deben ser accesibles desde el **23-6-2021**. Las webs nuevas, desde el 20-9-2019 (un año después de la entrada en vigor), las ya existentes desde el 20-9-2020 (dos años), y el 28-6-2025 es la fecha de aplicación de la Ley 11/2023."
-    },
-    {
-      "id": "08",
-      "tema": 22,
-      "enunciado": "Una reclamación del art. 13 del RD 1112/2018 que no se resuelve en plazo:",
-      "opciones": [
-        "Se entiende estimada a los 20 días hábiles",
-        "Se entiende desestimada a los 2 meses",
-        "Se entiende estimada a los 3 meses",
-        "Pasa al Defensor del Pueblo"
-      ],
-      "correcta": 1,
-      "explicacion": "La reclamación del art. 13 tiene un plazo de resolución de **2 meses** y el **silencio es desestimatorio**. Los 20 días hábiles son el plazo para responder a una queja o solicitud de información accesible (art. 12), no a una reclamación."
-    },
-    {
-      "id": "09",
-      "tema": 22,
-      "enunciado": "En la AGE, las unidades responsables de accesibilidad se designan en:",
-      "opciones": [
-        "Las Subsecretarías de cada departamento",
-        "La Secretaría General de Administración Digital",
-        "Las Delegaciones del Gobierno",
-        "Cada unidad que publique contenidos"
-      ],
-      "correcta": 0,
-      "explicacion": "Según el art. 16 del RD 1112/2018, en la AGE las unidades responsables de accesibilidad están en las **Subsecretarías** de cada departamento; en las comunidades autónomas hay una para todo su ámbito. La SGAD es la que ejerce el seguimiento y publica el Observatorio de Accesibilidad Web."
-    },
-    {
-      "id": "10",
-      "tema": 22,
-      "enunciado": "La declaración de accesibilidad debe actualizarse:",
-      "opciones": [
-        "Cada tres años",
-        "Solo cuando cambie la normativa",
-        "Al menos una vez al año o tras cada revisión",
-        "Cada seis meses"
-      ],
-      "correcta": 2,
-      "explicacion": "El art. 15 del RD 1112/2018 obliga a actualizar la declaración **al menos una vez al año o tras cada revisión**. Cada tres años es la periodicidad del informe a la Comisión Europea, no de la declaración."
-    },
-    {
-      "id": "11",
-      "tema": 22,
-      "enunciado": "La versión de EN 301 549 citada hoy como norma armonizada en el DOUE es:",
-      "opciones": [
-        "V1.1.2, que incorpora WCAG 2.0",
-        "V2.1.2, que incorpora WCAG 2.2",
-        "V3.2.1, que incorpora WCAG 2.1 AA",
-        "V4.1.1, que incorpora WCAG 3.0"
-      ],
-      "correcta": 2,
-      "explicacion": "La armonizada vigente es la **V3.2.1 (2021)**, que incorpora **WCAG 2.1 AA** (en España, UNE-EN 301549:2022). La V2.1.2 incorporaba WCAG 2.1, no 2.2, y la V4.1.1, publicada en 2026, incorpora WCAG 2.2 y aún no está citada en el DOUE. WCAG 3.0 es solo un borrador."
-    },
-    {
-      "id": "12",
-      "tema": 22,
-      "enunciado": "La Ley 11/2023, en materia de accesibilidad de productos y servicios:",
-      "opciones": [
-        "Transpone la Directiva (UE) 2019/882 y sus requisitos se aplican desde el 28-6-2025",
-        "Deroga el RD 1112/2018",
-        "Solo afecta a sitios web públicos",
-        "Obliga a las microempresas que prestan servicios sin excepción"
-      ],
-      "correcta": 0,
-      "explicacion": "Su **título I transpone la Directiva (UE) 2019/882** (Acta Europea de Accesibilidad) y los requisitos se aplican desde el **28-6-2025**. No deroga el RD 1112/2018, que sigue regulando el sector público; se dirige sobre todo a productos y servicios del sector privado y **exime a las microempresas** que prestan servicios."
-    },
-    {
-      "id": "13",
-      "tema": 22,
-      "enunciado": "Según ISO 9241-11, la usabilidad se mide por:",
-      "opciones": [
-        "Rapidez, seguridad y coste",
-        "Efectividad, eficiencia y satisfacción",
-        "Accesibilidad, fiabilidad y portabilidad",
-        "Estética, consistencia y ayuda"
-      ],
-      "correcta": 1,
-      "explicacion": "ISO 9241-11 define la usabilidad como el grado en que un producto permite a usuarios concretos lograr objetivos con **efectividad, eficiencia y satisfacción** en un contexto de uso. Truco: las tres «E/S». Fiabilidad y portabilidad son características de calidad del software, no de usabilidad."
-    },
-    {
-      "id": "14",
-      "tema": 22,
-      "enunciado": "En el ENS (RD 311/2022), la medida de bloqueo del puesto de trabajo es:",
-      "opciones": [
-        "mp.eq.1",
-        "mp.eq.2",
-        "mp.info.6",
-        "op.exp.6"
-      ],
-      "correcta": 1,
-      "explicacion": "El **bloqueo del puesto** es la medida **mp.eq.2**. mp.eq.1 es el puesto de trabajo despejado, mp.info.6 las copias de seguridad y op.exp.6 la protección frente a código dañino."
-    },
-    {
-      "id": "15",
-      "tema": 22,
-      "enunciado": "Una copia de seguridad diferencial guarda:",
-      "opciones": [
-        "Todos los datos",
-        "Los cambios desde la última copia de cualquier tipo",
-        "Los cambios desde la última copia completa",
-        "Solo los ficheros de sistema"
-      ],
-      "correcta": 2,
-      "explicacion": "La **diferencial** guarda los cambios **desde la última completa**, y para restaurar basta con la completa más la última diferencial. La opción b describe la **incremental**, que parte de la última copia de cualquier tipo; la opción a es la copia completa."
-    },
-    {
-      "id": "16",
-      "tema": 22,
-      "enunciado": "En el OWASP Top 10:2025, la categoría A01 es:",
-      "opciones": [
-        "Inyección",
-        "Fallos criptográficos",
-        "Pérdida de control de acceso",
-        "Configuración de seguridad incorrecta"
-      ],
-      "correcta": 2,
-      "explicacion": "**A01:2025 es la Pérdida de control de acceso** (*Broken Access Control*), que además absorbe SSRF. En 2025 la configuración incorrecta es A02, los fallos criptográficos A04 y la inyección A05."
-    },
-    {
-      "id": "17",
-      "tema": 22,
-      "enunciado": "¿Qué categoría es nueva en el OWASP Top 10:2025?",
-      "opciones": [
-        "Diseño inseguro",
-        "Manejo inadecuado de condiciones excepcionales",
-        "Inyección",
-        "Fallos de autenticación"
-      ],
-      "correcta": 1,
-      "explicacion": "**A10:2025 Manejo inadecuado de condiciones excepcionales** es nueva, igual que A03 Fallos en la cadena de suministro de software. Diseño inseguro ya existía en 2021 (era A04), y la inyección y los fallos de autenticación vienen de ediciones anteriores."
-    },
-    {
-      "id": "18",
-      "tema": 22,
-      "enunciado": "La defensa principal contra la inyección SQL es:",
-      "opciones": [
-        "Cifrar la base de datos",
-        "Usar HTTPS",
-        "Consultas parametrizadas",
-        "Ocultar los mensajes de error"
-      ],
-      "correcta": 2,
-      "explicacion": "Las **consultas parametrizadas** (*prepared statements*) separan el código SQL de los datos, así que la entrada nunca se interpreta como SQL. Cifrar la base de datos o usar HTTPS protegen otras cosas, y ocultar los errores solo dificulta la explotación, no la evita."
-    },
-    {
-      "id": "19",
-      "tema": 22,
-      "enunciado": "Un script malicioso guardado en un comentario de un foro y ejecutado en el navegador de cada visitante es un:",
-      "opciones": [
-        "XSS almacenado",
-        "XSS reflejado",
-        "CSRF",
-        "SSRF"
-      ],
-      "correcta": 0,
-      "explicacion": "Es **XSS almacenado** (persistente): el código **queda guardado en el servidor** y se sirve a todos los visitantes, por eso es el más grave. En el XSS reflejado el código va en la propia petición; CSRF fuerza acciones sin ejecutar código en la página y SSRF hace que el servidor haga peticiones."
-    },
-    {
-      "id": "20",
-      "tema": 22,
-      "enunciado": "El SAST se caracteriza por:",
-      "opciones": [
-        "Atacar la aplicación en ejecución desde fuera",
-        "Analizar el código fuente sin ejecutarlo",
-        "Proteger la aplicación en producción",
-        "Ser una prueba manual de intrusión"
-      ],
-      "correcta": 1,
-      "explicacion": "**SAST = análisis estático** del código fuente **sin ejecutarlo** (caja blanca), por ejemplo con SonarQube o Semgrep. La opción a es el DAST, la c el RASP y la d el pentesting. Truco: la S de SAST es de *Static*; la D de DAST, de *Dynamic*."
-    },
-    {
-      "id": "21",
-      "tema": 22,
-      "enunciado": "¿Cómo se denomina la actividad de concebir desde el origen entornos, productos y servicios utilizables por todas las personas, en la mayor medida posible, sin necesidad de adaptación ni diseño especializado?",
-      "opciones": [
-        "Ajustes razonables",
-        "Accesibilidad universal",
-        "Diseño universal o diseño para todas las personas",
-        "Productos de apoyo"
-      ],
-      "correcta": 2,
-      "explicacion": "Es el **diseño universal** o «diseño para todas las personas»: se piensa **desde el origen** y **sin adaptación**. La accesibilidad universal es la condición que deben cumplir los entornos y productos (el resultado), los ajustes razonables son adaptaciones para un caso concreto y los productos de apoyo son tecnologías para la persona."
-    },
-    {
-      "id": "22",
-      "tema": 22,
-      "enunciado": "Las adaptaciones concretas para un caso particular cuando el diseño universal no basta, sin imponer una carga desproporcionada, se denominan:",
-      "opciones": [
-        "Ajustes razonables",
-        "Productos de apoyo",
-        "Diseño para todas las personas",
-        "Medidas de acción positiva"
-      ],
-      "correcta": 0,
-      "explicacion": "Son **ajustes razonables**: medidas **para un caso particular** cuando el diseño universal no es suficiente, siempre que no supongan una carga desproporcionada. Los productos de apoyo son tecnologías como lectores de pantalla o líneas braille, y el diseño para todas las personas actúa desde el origen, no caso por caso."
-    },
-    {
-      "id": "23",
-      "tema": 22,
-      "enunciado": "¿Cuál de los siguientes NO es uno de los siete principios del diseño universal formulados en 1997?",
-      "opciones": [
-        "Uso equitativo",
-        "Tolerancia al error",
-        "Bajo esfuerzo físico",
-        "Consistencia y estándares"
-      ],
-      "correcta": 3,
-      "explicacion": "**Consistencia y estándares** es una de las **heurísticas de Nielsen**, no un principio del diseño universal. Los siete principios del Center for Universal Design (Ron Mace, 1997) son: uso equitativo, flexibilidad, uso simple e intuitivo, información perceptible, tolerancia al error, bajo esfuerzo físico, y tamaño y espacio para el acercamiento y uso."
-    },
-    {
-      "id": "24",
-      "tema": 22,
-      "enunciado": "¿Cuál de las siguientes es una de las diez heurísticas de usabilidad de Nielsen?",
-      "opciones": [
-        "Tamaño y espacio para el acercamiento y uso",
-        "Reconocer antes que recordar",
-        "Uso equitativo",
-        "Información perceptible"
-      ],
-      "correcta": 1,
-      "explicacion": "**Reconocer antes que recordar** es una heurística de Nielsen (1994): el usuario no debería tener que memorizar información entre pantallas. Las otras tres opciones son principios del **diseño universal**, una confusión típica entre las dos listas."
-    },
-    {
-      "id": "25",
-      "tema": 22,
-      "enunciado": "¿Qué método de evaluación de la usabilidad realizan expertos, sin usuarios, revisando la interfaz frente a un conjunto de principios reconocidos?",
-      "opciones": [
-        "Test de usuarios",
-        "Pruebas A/B",
-        "Encuesta con la escala SUS",
-        "Evaluación heurística"
-      ],
-      "correcta": 3,
-      "explicacion": "La **evaluación heurística** la hacen **expertos sin usuarios**, comprobando la interfaz frente a principios como las heurísticas de Nielsen. El test de usuarios, las pruebas A/B y la encuesta SUS (10 ítems) son métodos **con usuarios**."
-    },
-    {
-      "id": "26",
-      "tema": 22,
-      "enunciado": "¿Qué norma ISO describe el diseño centrado en el usuario como un proceso iterativo de entender el contexto, especificar requisitos, diseñar y evaluar?",
-      "opciones": [
-        "ISO 9241-210",
-        "ISO 9241-11",
-        "ISO/IEC 40500",
-        "ISO/IEC 27001"
-      ],
-      "correcta": 0,
-      "explicacion": "El **diseño centrado en el usuario** se recoge en la **ISO 9241-210**. La ISO 9241-11 define la usabilidad (efectividad, eficiencia y satisfacción), la ISO/IEC 40500 es la versión ISO de las WCAG y la ISO/IEC 27001 trata los sistemas de gestión de la seguridad de la información."
-    },
-    {
-      "id": "27",
-      "tema": 22,
-      "enunciado": "¿Qué norma regula las condiciones básicas de acceso de las personas con discapacidad a las tecnologías, productos y servicios relacionados con la sociedad de la información y medios de comunicación social?",
-      "opciones": [
-        "El Real Decreto 1494/2007, de 12 de noviembre",
-        "El Real Decreto 1112/2018, de 7 de septiembre",
-        "La Ley 11/2023, de 8 de mayo",
-        "El Real Decreto 311/2022, de 3 de mayo"
-      ],
-      "correcta": 0,
-      "explicacion": "Es el **RD 1494/2007**, al que alude el enunciado del tema. El RD 1112/2018 derogó sus arts. 5 a 7 (accesibilidad web) al regular las webs y apps del sector público; la Ley 11/2023 trata productos y servicios del sector privado y el RD 311/2022 es el ENS."
-    },
-    {
-      "id": "28",
-      "tema": 22,
-      "enunciado": "¿Qué pautas de la WAI (W3C) se dirigen a las herramientas de autor, como gestores de contenidos y editores?",
-      "opciones": [
-        "WCAG",
-        "UAAG",
-        "WAI-ARIA",
-        "ATAG"
-      ],
-      "correcta": 3,
-      "explicacion": "Las **ATAG** (*Authoring Tool Accessibility Guidelines*) se dirigen a las **herramientas de autor**. Las WCAG son para el contenido web, las UAAG para navegadores y reproductores (*user agents*) y WAI-ARIA aporta atributos para aplicaciones dinámicas. Truco: la A de ATAG es de *Authoring*."
-    },
-    {
-      "id": "29",
-      "tema": 22,
-      "enunciado": "¿Cuántos criterios de conformidad tiene WCAG 2.2?",
-      "opciones": [
-        "78",
-        "86",
-        "61",
-        "87"
-      ],
-      "correcta": 1,
-      "explicacion": "WCAG 2.2 tiene **86 criterios** (31 A, 24 AA y 31 AAA). Sale de los **78 de WCAG 2.1 + 9 nuevos − 1 retirado** (el 4.1.1). 87 es el error de olvidar la retirada del 4.1.1, y 61 era la cifra de WCAG 2.0."
-    },
-    {
-      "id": "30",
-      "tema": 22,
-      "enunciado": "La pauta «2.1 Accesible por teclado» de WCAG 2.2 pertenece al principio:",
-      "opciones": [
-        "Operable",
-        "Perceptible",
-        "Comprensible",
-        "Robusto"
-      ],
-      "correcta": 0,
-      "explicacion": "Todas las pautas que empiezan por 2 son del principio **Operable** (teclado, tiempo suficiente, convulsiones, navegable y modalidades de entrada). Las que empiezan por 1 son de Perceptible, las de 3 de Comprensible y la 4.1 de Robusto. Truco: el primer número indica el principio en el orden POUR."
-    },
-    {
-      "id": "31",
-      "tema": 22,
-      "enunciado": "Un texto de 14 pt en negrita sobre fondo blanco tiene una relación de contraste de 3,5:1. Según WCAG 2.2:",
-      "opciones": [
-        "No cumple el 1.4.3, que exige 4,5:1 a todo texto",
-        "Cumple el contraste mejorado (1.4.6, AAA)",
-        "No cumple ningún criterio, porque el mínimo es 7:1",
-        "Cumple el 1.4.3 (AA), porque es texto grande"
-      ],
-      "correcta": 3,
-      "explicacion": "14 pt en negrita es **texto grande** (igual que 18 pt normal), y para él el 1.4.3 (AA) exige solo **3:1**, así que 3,5:1 **cumple**. No llega al AAA (1.4.6), que pide 4,5:1 en texto grande y 7:1 en texto normal. El 4,5:1 del 1.4.3 es para texto normal."
-    },
-    {
-      "id": "32",
-      "tema": 22,
-      "enunciado": "El criterio 1.4.4 Cambio de tamaño del texto (AA) exige que el texto pueda ampliarse sin pérdida de contenido ni de funcionalidad hasta el:",
-      "opciones": [
-        "150 %",
-        "400 %",
-        "200 %",
-        "300 %"
-      ],
-      "correcta": 2,
-      "explicacion": "El 1.4.4 exige poder ampliar el texto hasta el **200 %** sin pérdida. No hay que confundirlo con el 1.4.10 Reajuste (AA), que exige que no haga falta desplazarse en dos dimensiones con un ancho de **320 px CSS**."
-    },
-    {
-      "id": "33",
-      "tema": 22,
-      "enunciado": "Un formulario indica qué campos son obligatorios solo poniendo su etiqueta en color rojo. ¿Qué criterio WCAG incumple?",
-      "opciones": [
-        "1.4.3 Contraste (mínimo)",
-        "1.4.1 Uso del color",
-        "2.4.7 Foco visible",
-        "3.1.1 Idioma de la página"
-      ],
-      "correcta": 1,
-      "explicacion": "El **1.4.1 Uso del color** (nivel A) prohíbe que el color sea **el único medio** de transmitir información: hay que añadir, por ejemplo, un asterisco o el texto «obligatorio». El problema no es el contraste (1.4.3), sino que la información depende solo del color."
-    },
-    {
-      "id": "34",
-      "tema": 22,
-      "enunciado": "¿Cuál de estos criterios de conformidad es NUEVO en WCAG 2.2?",
-      "opciones": [
-        "1.4.10 Reajuste",
-        "2.4.7 Foco visible",
-        "3.3.8 Autenticación accesible (mínimo)",
-        "4.1.3 Mensajes de estado"
-      ],
-      "correcta": 2,
-      "explicacion": "El **3.3.8 Autenticación accesible (mínimo)**, de nivel AA, es uno de los 9 nuevos de WCAG 2.2: no se pueden exigir pruebas cognitivas como recordar o transcribir. El 1.4.10 y el 4.1.3 llegaron con WCAG 2.1, y el 2.4.7 Foco visible existe desde WCAG 2.0 (el nuevo es el 2.4.11 Foco no oculto)."
-    },
-    {
-      "id": "35",
-      "tema": 22,
-      "enunciado": "Según la primera regla de uso de WAI-ARIA, para crear un botón accesible lo correcto es:",
-      "opciones": [
-        "Usar el elemento nativo <button>",
-        "Usar un <div> con role=\"button\"",
-        "Usar un <span> con aria-label",
-        "Usar un <div> con tabindex=\"0\" y aria-pressed"
-      ],
-      "correcta": 0,
-      "explicacion": "La **primera regla de ARIA** dice que, si existe un **elemento HTML nativo** con la semántica necesaria, se use ese en lugar de ARIA. <button> ya trae rol, foco y manejo del teclado. Un <div> con role=\"button\" obliga a programar a mano el foco y las teclas."
-    },
-    {
-      "id": "36",
-      "tema": 22,
-      "enunciado": "¿Qué atributo WAI-ARIA hace que un lector de pantalla anuncie los cambios de una región de la página sin mover el foco?",
-      "opciones": [
-        "aria-hidden",
-        "aria-expanded",
-        "aria-describedby",
-        "aria-live"
-      ],
-      "correcta": 3,
-      "explicacion": "**aria-live** marca una región viva cuyos cambios se anuncian **sin mover el foco** (role=\"status\", del criterio 4.1.3, equivale a una región viva educada). aria-hidden oculta el elemento a los lectores, aria-expanded indica si algo está desplegado y aria-describedby asocia una descripción."
-    },
-    {
-      "id": "37",
-      "tema": 22,
-      "enunciado": "En la norma EN 301 549, ¿qué cláusula recoge los requisitos del software, incluidas las aplicaciones móviles?",
-      "opciones": [
-        "Cláusula 9",
-        "Cláusula 10",
-        "Cláusula 11",
-        "Cláusula 12"
-      ],
-      "correcta": 2,
-      "explicacion": "La **cláusula 11** es la de **software, incluidas las apps móviles**. La 9 es la web (incorpora las WCAG), la 10 los documentos no web y la 12 la documentación y los servicios de apoyo. Truco: 9 web, 10 documentos, 11 software, en orden."
-    },
-    {
-      "id": "38",
-      "tema": 22,
-      "enunciado": "Según el art. 3 del RD 1112/2018, ¿cuál de estos contenidos NO está excluido de su ámbito de aplicación?",
-      "opciones": [
-        "El contenido multimedia en directo",
-        "Los mapas en línea, si la información esencial se ofrece de forma accesible",
-        "Un formulario PDF publicado en 2024 y necesario para un trámite activo",
-        "Los contenidos de terceros ni financiados ni controlados por la entidad"
-      ],
-      "correcta": 2,
-      "explicacion": "La exclusión de ficheros ofimáticos solo alcanza a los **publicados antes del 20-9-2018**, y ni siquiera a esos si son **necesarios para trámites activos**; un PDF de 2024 para un trámite activo **debe ser accesible**. El multimedia en directo, los mapas en línea (con la información esencial accesible) y los contenidos de terceros no controlados sí están excluidos."
-    },
-    {
-      "id": "39",
-      "tema": 22,
-      "enunciado": "Según el art. 7 del RD 1112/2018, ¿cuál de estas razones puede justificar acogerse a la excepción por carga desproporcionada?",
-      "opciones": [
-        "La falta de prioridad del proyecto",
-        "La falta de tiempo para adaptar el sitio",
-        "La falta de conocimientos técnicos del personal",
-        "Una carga financiera u organizativa excesiva, evaluada por escrito"
-      ],
-      "correcta": 3,
-      "explicacion": "Solo cabe por una **carga financiera u organizativa excesiva**, con una evaluación inicial escrita que se revisa al menos una vez al año y se indica en la declaración. El RD dice expresamente que la **falta de prioridad, de tiempo o de conocimientos no la justifica**."
-    },
-    {
-      "id": "40",
-      "tema": 22,
-      "enunciado": "Una persona presenta una queja por la falta de accesibilidad de una web ministerial (art. 12 del RD 1112/2018). ¿En qué plazo debe responderse?",
-      "opciones": [
-        "10 días hábiles",
-        "20 días hábiles",
-        "1 mes",
-        "2 meses"
-      ],
-      "correcta": 1,
-      "explicacion": "Las quejas y solicitudes de información accesible se responden en **20 días hábiles**; sin respuesta, se entienden no aceptadas. 2 meses es el plazo de la **reclamación** del art. 13, y 10 días hábiles es el plazo del requerimiento de aclaración."
-    },
-    {
-      "id": "41",
-      "tema": 22,
-      "enunciado": "Según el RD 1112/2018, ¿desde qué fecha debían cumplir los requisitos de accesibilidad los sitios web del sector público que ya existían antes de su entrada en vigor?",
-      "opciones": [
-        "20-9-2019",
-        "20-9-2020",
-        "23-6-2021",
-        "28-6-2025"
-      ],
-      "correcta": 1,
-      "explicacion": "Los sitios **ya existentes** tenían **dos años** desde la entrada en vigor (20-9-2018), así que el plazo era el **20-9-2020** (la Directiva fija el 23-9-2020). El 20-9-2019 era para los sitios nuevos, el 23-6-2021 para las apps y el 28-6-2025 es la fecha de la Ley 11/2023."
-    },
-    {
-      "id": "42",
-      "tema": 22,
-      "enunciado": "¿Qué órgano ejerce las funciones de seguimiento del RD 1112/2018 y publica el Observatorio de Accesibilidad Web en el Portal de Administración Electrónica?",
-      "opciones": [
-        "La Secretaría General de Administración Digital (SGAD)",
-        "El Centro Criptológico Nacional (CCN)",
-        "La Agencia Española de Protección de Datos",
-        "El Defensor del Pueblo"
-      ],
-      "correcta": 0,
-      "explicacion": "El seguimiento corresponde al ministerio competente en función pública y administración digital, y lo ejerce la **SGAD**, que publica el **Observatorio de Accesibilidad Web** en el PAe. El CCN se ocupa de la ciberseguridad (guías CCN-STIC) y la AEPD de la protección de datos."
-    },
-    {
-      "id": "43",
-      "tema": 22,
-      "enunciado": "¿Cuál de estos servicios está incluido en el ámbito de los requisitos de accesibilidad de la Ley 11/2023?",
-      "opciones": [
-        "El portal web de un ministerio",
-        "Los servicios bancarios a consumidores",
-        "La sede electrónica de un ayuntamiento",
-        "La app de una consejería autonómica"
-      ],
-      "correcta": 1,
-      "explicacion": "La Ley 11/2023 incluye los **servicios bancarios a consumidores**, junto con el comercio electrónico, las comunicaciones electrónicas, el transporte de viajeros, los libros electrónicos o el 112. Los portales, sedes y apps de las administraciones se rigen por el **RD 1112/2018**."
-    },
-    {
-      "id": "44",
-      "tema": 22,
-      "enunciado": "Una tienda en línea tiene 8 trabajadores y un volumen de negocios anual de 1,5 millones de euros. Respecto a los requisitos de accesibilidad de servicios de la Ley 11/2023:",
-      "opciones": [
-        "Está exenta, porque es una microempresa que presta servicios",
-        "Debe cumplirlos desde el 28-6-2025",
-        "Debe cumplirlos desde el 28-6-2030",
-        "Solo debe cumplir el nivel A de las WCAG"
-      ],
-      "correcta": 0,
-      "explicacion": "Es una **microempresa**: **menos de 10 personas y hasta 2 millones de euros** de volumen de negocios o balance. Las microempresas que **prestan servicios** están **exentas**. El 28-6-2025 es la fecha general de aplicación y 2030 el fin del periodo transitorio para productos que ya se usaban."
-    },
-    {
-      "id": "45",
-      "tema": 22,
-      "enunciado": "Un ransomware cifra los ficheros de un puesto de usuario y pide un rescate. ¿Qué dimensiones de la seguridad ataca principalmente?",
-      "opciones": [
-        "Confidencialidad y trazabilidad",
-        "Integridad y disponibilidad",
-        "Solo la autenticidad",
-        "Solo la confidencialidad"
-      ],
-      "correcta": 1,
-      "explicacion": "El ransomware **altera** los datos (integridad) y los deja **inaccesibles** (disponibilidad). Los troyanos, keyloggers y spyware son los que atacan sobre todo la **confidencialidad**, y la suplantación ataca la autenticidad."
-    },
-    {
-      "id": "46",
-      "tema": 22,
-      "enunciado": "¿Qué medida del ENS (RD 311/2022) trata la protección de los equipos portátiles, que incluye su inventario y el cifrado del disco?",
-      "opciones": [
-        "mp.eq.1",
-        "mp.eq.2",
-        "mp.info.6",
-        "mp.eq.3"
-      ],
-      "correcta": 3,
-      "explicacion": "La **protección de portátiles** es la medida **mp.eq.3** (inventario, **cifrado de disco** con BitLocker, FileVault o LUKS, y protección física). mp.eq.1 es el puesto despejado, mp.eq.2 el bloqueo del puesto y mp.info.6 las copias de seguridad. Truco: eq 1, 2, 3 = despejado, bloqueo, portátiles."
-    },
-    {
-      "id": "47",
-      "tema": 22,
-      "enunciado": "Se hace una copia completa el domingo y copias incrementales de lunes a jueves. El viernes por la mañana falla el disco. ¿Qué hay que restaurar para recuperar los datos del jueves?",
-      "opciones": [
-        "La completa del domingo y la incremental del jueves",
-        "La completa del domingo y las cuatro incrementales, de lunes a jueves",
-        "Solo la incremental del jueves",
-        "La completa del domingo y la incremental del lunes"
-      ],
-      "correcta": 1,
-      "explicacion": "Cada **incremental** guarda solo los cambios desde la copia anterior, así que hay que aplicar la **completa y todas las incrementales en orden**. Restaurar la completa y la última copia (opción a) solo funcionaría si las copias fueran **diferenciales**, porque cada diferencial acumula todo desde la completa."
-    },
-    {
-      "id": "48",
-      "tema": 22,
-      "enunciado": "Antes de reutilizar o desechar un disco que contenía información sensible, ¿qué medida garantiza la confidencialidad?",
-      "opciones": [
-        "Un formateo rápido",
-        "Borrar los ficheros y vaciar la papelera",
-        "El borrado seguro por sobrescritura, la desmagnetización o la destrucción física",
-        "La desfragmentación del disco"
-      ],
-      "correcta": 2,
-      "explicacion": "Para impedir la recuperación hace falta **borrado seguro**: **sobrescritura**, desmagnetización o destrucción física. Un formateo rápido o vaciar la papelera solo marcan el espacio como libre, y los datos se pueden recuperar con herramientas forenses. La desfragmentación no borra nada."
-    },
-    {
-      "id": "49",
-      "tema": 22,
-      "enunciado": "¿Qué principio de diseño seguro exige comprobar la autorización en cada acceso a un recurso, sin fiarse de comprobaciones anteriores?",
-      "opciones": [
-        "Defensa en profundidad",
-        "Mediación completa",
-        "Economía del mecanismo",
-        "Diseño abierto"
-      ],
-      "correcta": 1,
-      "explicacion": "La **mediación completa** obliga a verificar la autorización en **cada** acceso. La defensa en profundidad pone varias capas independientes, la economía del mecanismo busca diseños simples y el diseño abierto rechaza la «seguridad por oscuridad». Todos proceden de Saltzer y Schroeder (1975), salvo la defensa en profundidad."
-    },
-    {
-      "id": "50",
-      "tema": 22,
-      "enunciado": "En el modelo de amenazas STRIDE, la amenaza «Tampering» vulnera la propiedad de:",
-      "opciones": [
-        "Confidencialidad",
-        "Disponibilidad",
-        "Integridad",
-        "Autenticidad"
-      ],
-      "correcta": 2,
-      "explicacion": "**Tampering (manipulación) ataca la integridad**. En STRIDE, Spoofing ataca la autenticidad, Repudiation el no repudio, Information disclosure la confidencialidad, Denial of service la disponibilidad y Elevation of privilege la autorización."
-    },
-    {
-      "id": "51",
-      "tema": 22,
-      "enunciado": "¿Qué artículo del RGPD exige la protección de datos desde el diseño y por defecto?",
-      "opciones": [
-        "Artículo 5",
-        "Artículo 25",
-        "Artículo 32",
-        "Artículo 35"
-      ],
-      "correcta": 1,
-      "explicacion": "El **art. 25 del RGPD** regula la **protección de datos desde el diseño y por defecto**. El art. 5 recoge los principios del tratamiento, el 32 la seguridad del tratamiento y el 35 la evaluación de impacto."
-    },
-    {
-      "id": "52",
-      "tema": 22,
-      "enunciado": "¿Cuál es la forma adecuada de almacenar las contraseñas de los usuarios en una aplicación?",
-      "opciones": [
-        "Cifradas con AES, para poder recuperarlas",
-        "Con un hash MD5",
-        "Con un hash SHA-1 sin sal",
-        "Con un hash con sal y un algoritmo lento, como bcrypt o Argon2"
-      ],
-      "correcta": 3,
-      "explicacion": "Las contraseñas se guardan con **hash con sal y un algoritmo lento** (**bcrypt, scrypt, Argon2** o PBKDF2), que encarece los ataques de fuerza bruta. Nunca en claro ni con **cifrado reversible** como AES, y **MD5 y SHA-1 no son aceptables** por rápidos y débiles."
-    },
-    {
-      "id": "53",
-      "tema": 22,
-      "enunciado": "¿Qué diferencia hay entre CWE y CVE?",
-      "opciones": [
-        "CWE cataloga tipos de debilidades; CVE identifica vulnerabilidades concretas",
-        "CWE identifica vulnerabilidades concretas; CVE cataloga tipos de debilidades",
-        "CWE puntúa la gravedad de 0 a 10; CVE es la lista OWASP Top 10",
-        "Son dos nombres para el mismo catálogo de MITRE"
-      ],
-      "correcta": 0,
-      "explicacion": "**CWE** (MITRE) es el catálogo de **tipos de debilidades** (por ejemplo, la inyección SQL en general), y **CVE** es el identificador de una **vulnerabilidad concreta** en un producto. La puntuación de gravedad de 0 a 10 es **CVSS**. Truco: W de *Weakness*, V de *Vulnerability*."
-    },
-    {
-      "id": "54",
-      "tema": 22,
-      "enunciado": "Una aplicación construye esta consulta:\n\"SELECT * FROM usuarios WHERE login='\" + login + \"' AND clave='\" + clave + \"'\"\nUn atacante escribe en el campo login: ' OR '1'='1' --\n¿Qué ocurre?",
-      "opciones": [
-        "La consulta da siempre error de sintaxis y no hay riesgo",
-        "Solo se ve afectado el campo clave",
-        "La condición siempre es verdadera y la clave queda comentada, así que entra sin conocerla",
-        "La base de datos cifra la entrada y la anula"
-      ],
-      "correcta": 2,
-      "explicacion": "La consulta queda WHERE login='' **OR '1'='1'** --..., y como '1'='1' siempre es cierto y **-- comenta el resto** (la comprobación de la clave), se devuelven usuarios sin conocer la contraseña. Es una **inyección SQL** clásica, que se evita con **consultas parametrizadas**."
-    },
-    {
-      "id": "55",
-      "tema": 22,
-      "enunciado": "¿Cuál de estas medidas protege específicamente frente a los ataques CSRF?",
-      "opciones": [
-        "Un token anti-CSRF único e impredecible en cada formulario",
-        "El atributo HttpOnly en la cookie de sesión",
-        "Guardar las contraseñas con bcrypt",
-        "El cifrado del disco del servidor"
-      ],
-      "correcta": 0,
-      "explicacion": "El **token anti-CSRF** impide que una web maliciosa fabrique una petición válida, porque no conoce el token; también ayudan las cookies **SameSite** y comprobar Origin/Referer. HttpOnly protege la cookie frente a XSS, no frente a CSRF, porque en CSRF el navegador envía la cookie igualmente."
-    },
-    {
-      "id": "56",
-      "tema": 22,
-      "enunciado": "Un usuario autenticado cambia en la URL ?id=124 por ?id=125 y puede ver el expediente de otra persona. ¿Qué vulnerabilidad es?",
-      "opciones": [
-        "XXE",
-        "Path traversal",
-        "IDOR (referencia directa insegura a objetos)",
-        "Clickjacking"
-      ],
-      "correcta": 2,
-      "explicacion": "Es un **IDOR**: la aplicación no comprueba la **autorización sobre cada objeto**, que es la defensa. Pertenece a la Pérdida de control de acceso (A01:2025). Path traversal usa rutas como ../../etc/passwd, XXE abusa de entidades externas XML y el clickjacking esconde la página en un iframe invisible."
-    },
-    {
-      "id": "57",
-      "tema": 22,
-      "enunciado": "¿Cómo se previene un ataque XXE?",
-      "opciones": [
-        "Desactivando el procesamiento de DTD y entidades externas en el analizador XML",
-        "Enviando la cabecera X-Frame-Options",
-        "Regenerando el identificador de sesión tras el inicio de sesión",
-        "Usando un token anti-CSRF en los formularios"
-      ],
-      "correcta": 0,
-      "explicacion": "**XXE** abusa de las **entidades externas** de XML, así que la defensa es **desactivar las DTD y las entidades externas** en el analizador. X-Frame-Options frena el clickjacking, regenerar el ID de sesión evita la fijación de sesión y el token anti-CSRF protege frente a CSRF."
-    },
-    {
-      "id": "58",
-      "tema": 22,
-      "enunciado": "En el OWASP Top 10:2025, la categoría Inyección, que incluye la inyección SQL y el XSS, ocupa la posición:",
-      "opciones": [
-        "A01",
-        "A03",
-        "A05",
-        "A07"
-      ],
-      "correcta": 2,
-      "explicacion": "En 2025 la **Inyección es A05** (en 2021 era A03) e **incluye el XSS**. A01 es la Pérdida de control de acceso, A03 los Fallos en la cadena de suministro de software (nueva) y A07 los Fallos de autenticación. El distractor típico es A03, su puesto en 2021."
-    },
-    {
-      "id": "59",
-      "tema": 22,
-      "enunciado": "¿Qué técnica detecta en una aplicación las dependencias de terceros con vulnerabilidades conocidas (CVE) y los problemas de licencias?",
-      "opciones": [
-        "SAST",
-        "DAST",
-        "RASP",
-        "SCA"
-      ],
-      "correcta": 3,
-      "explicacion": "El **SCA** (*Software Composition Analysis*) revisa las **dependencias** frente a CVE conocidos y licencias, por ejemplo con OWASP Dependency-Check. SAST analiza el código propio sin ejecutarlo, DAST ataca la aplicación en ejecución y RASP la protege en producción."
-    },
-    {
-      "id": "60",
-      "tema": 22,
-      "enunciado": "Señale la afirmación INCORRECTA sobre un WAF (cortafuegos de aplicaciones web):",
-      "opciones": [
-        "Filtra peticiones HTTP maliciosas antes de que lleguen a la aplicación",
-        "Es una capa adicional dentro de la defensa en profundidad",
-        "Puede bloquear patrones típicos de inyección SQL o XSS",
-        "Hace innecesario corregir el código vulnerable de la aplicación"
-      ],
-      "correcta": 3,
-      "explicacion": "Un **WAF no sustituye al código seguro**: es solo una **capa adicional** que filtra peticiones maliciosas y puede saltarse con variantes del ataque. Por eso las vulnerabilidades hay que corregirlas en el propio código, con consultas parametrizadas y codificación de la salida."
-    }
-  ]
+ "titulo": "Tema 22 · test",
+ "fuente": "propio",
+ "tema": 22,
+ "convocatoria": null,
+ "minutos": 45,
+ "origen": "Doc «Tema 21. Aplicaciones web»: test del doc (01-20) y preguntas nuevas sobre su contenido (21-60)",
+ "actualizado": "2026-11-12",
+ "preguntas": [
+  {
+   "id": "01",
+   "tema": 22,
+   "enunciado": "¿Sobre qué protocolo de transporte funciona HTTP/3?",
+   "opciones": [
+    "TCP con TLS 1.2",
+    "SCTP",
+    "QUIC, sobre UDP",
+    "TCP con multiplexación HPACK"
+   ],
+   "correcta": 2,
+   "explicacion": "**HTTP/3 (RFC 9114) va sobre QUIC, que a su vez usa UDP**, e integra TLS 1.3. HPACK es la compresión de cabeceras de HTTP/2 (HTTP/3 usa QPACK), y TCP es el transporte de HTTP/1.x y HTTP/2. Truco: «3 = QUIC = UDP»."
+  },
+  {
+   "id": "02",
+   "tema": 22,
+   "enunciado": "¿Cuál de estos métodos HTTP NO es idempotente?",
+   "opciones": [
+    "PUT",
+    "DELETE",
+    "GET",
+    "POST"
+   ],
+   "correcta": 3,
+   "explicacion": "**POST no es idempotente**: repetir la misma petición puede crear varios recursos. PUT (reemplaza el recurso), DELETE (borrarlo dos veces deja el mismo estado) y GET (solo lee) sí son idempotentes. Idempotente = repetirla N veces deja el servidor igual que hacerla una."
+  },
+  {
+   "id": "03",
+   "tema": 22,
+   "enunciado": "El código de estado HTTP 403 indica:",
+   "opciones": [
+    "Recurso no encontrado",
+    "Acceso prohibido aunque el servidor entienda la petición",
+    "Falta autenticación",
+    "Servicio no disponible"
+   ],
+   "correcta": 1,
+   "explicacion": "**403 Forbidden**: el servidor entiende la petición pero el cliente **no tiene permiso**. 401 Unauthorized es falta de autenticación, 404 es recurso no encontrado y 503 es servicio no disponible. Truco: 401 = «¿quién eres?», 403 = «sé quién eres, pero no puedes»."
+  },
+  {
+   "id": "04",
+   "tema": 22,
+   "enunciado": "¿Qué atributo de cookie impide que JavaScript la lea con document.cookie?",
+   "opciones": [
+    "Secure",
+    "SameSite=Strict",
+    "HttpOnly",
+    "Path=/"
+   ],
+   "correcta": 2,
+   "explicacion": "**HttpOnly** hace la cookie inaccesible desde los scripts, lo que mitiga el robo de sesión por XSS. Secure solo obliga a enviarla por HTTPS, SameSite limita su envío en peticiones entre sitios (CSRF) y Path acota las rutas a las que se envía."
+  },
+  {
+   "id": "05",
+   "tema": 22,
+   "enunciado": "¿Quién mantiene actualmente la especificación de HTML (HTML Living Standard)?",
+   "opciones": [
+    "IETF",
+    "WHATWG",
+    "Ecma International",
+    "ISO"
+   ],
+   "correcta": 1,
+   "explicacion": "Desde el acuerdo W3C-WHATWG de **2019**, el **WHATWG** mantiene el HTML Living Standard, la única especificación de HTML. La IETF publicó HTML 2.0 (RFC 1866) y mantiene protocolos como HTTP; Ecma International estandariza ECMAScript (ECMA-262)."
+  },
+  {
+   "id": "06",
+   "tema": 22,
+   "enunciado": "¿Qué elemento HTML marca el contenido principal de la página?",
+   "opciones": [
+    "<section>",
+    "<article>",
+    "<body>",
+    "<main>"
+   ],
+   "correcta": 3,
+   "explicacion": "**<main>** marca el contenido principal, y solo debe haber **uno visible por página**. <section> es una agrupación temática, <article> un contenido autónomo y redistribuible, y <body> contiene todo el documento, incluidos cabecera, navegación y pie."
+  },
+  {
+   "id": "07",
+   "tema": 22,
+   "enunciado": "Un documento XML es válido cuando:",
+   "opciones": [
+    "Tiene un único elemento raíz",
+    "Está bien formado y cumple su DTD o XSD",
+    "Usa espacios de nombres",
+    "Se abre en un navegador sin errores"
+   ],
+   "correcta": 1,
+   "explicacion": "**Válido = bien formado + conforme a un esquema (DTD o XSD)**. Tener un único elemento raíz es solo una de las reglas de buena formación, los espacios de nombres son opcionales y que el navegador lo abra solo demuestra que está bien formado."
+  },
+  {
+   "id": "08",
+   "tema": 22,
+   "enunciado": "¿Qué tecnología transforma un documento XML en HTML u otro formato?",
+   "opciones": [
+    "XPath",
+    "XSD",
+    "XSLT",
+    "SAX"
+   ],
+   "correcta": 2,
+   "explicacion": "**XSLT** transforma XML en otro XML, HTML o texto. XPath solo selecciona nodos (XSLT lo usa por dentro), XSD define y valida la estructura con tipos de datos, y SAX es un analizador secuencial por eventos. Truco: la T de XSLT es de «Transformations»."
+  },
+  {
+   "id": "09",
+   "tema": 22,
+   "enunciado": "¿Qué selector CSS tiene mayor especificidad?",
+   "opciones": [
+    "#menu",
+    ".menu li",
+    "nav ul li a",
+    "[role=\"menu\"]"
+   ],
+   "correcta": 0,
+   "explicacion": "**#menu** es un identificador: especificidad **1-0-0**, que supera a cualquier número de clases y tipos. .menu li vale 0-1-1, nav ul li a vale 0-0-4 y [role=\"menu\"] (atributo, como una clase) vale 0-1-0."
+  },
+  {
+   "id": "10",
+   "tema": 22,
+   "enunciado": "Respecto a Flexbox y Grid:",
+   "opciones": [
+    "Ambos son unidimensionales",
+    "Flexbox es bidimensional y Grid unidimensional",
+    "Grid trabaja en dos dimensiones; Flexbox en una",
+    "Grid solo funciona con tablas"
+   ],
+   "correcta": 2,
+   "explicacion": "**Grid maqueta en dos dimensiones** (filas y columnas a la vez) y **Flexbox en una** (fila o columna). La opción b los tiene al revés y Grid no tiene nada que ver con las tablas HTML. Truco: Grid = rejilla (2D); Flex = una línea flexible (1D)."
+  },
+  {
+   "id": "11",
+   "tema": 22,
+   "enunciado": "La unidad CSS rem es relativa a:",
+   "opciones": [
+    "El tamaño de fuente del elemento padre",
+    "El tamaño de fuente del elemento raíz",
+    "El ancho de la ventana",
+    "La resolución en píxeles"
+   ],
+   "correcta": 1,
+   "explicacion": "**rem = root em**: se calcula sobre el tamaño de fuente del **elemento raíz** (html). La que depende del padre es em; el ancho de la ventana se mide con vw, y px es una unidad absoluta."
+  },
+  {
+   "id": "12",
+   "tema": 22,
+   "enunciado": "¿Qué norma de Ecma International define ECMAScript?",
+   "opciones": [
+    "ECMA-262",
+    "ECMA-404",
+    "ECMA-376",
+    "ECMA-335"
+   ],
+   "correcta": 0,
+   "explicacion": "ECMAScript se define en la **ECMA-262** (comité TC39; también ISO/IEC 16262). ECMA-404 es JSON, ECMA-376 es Office Open XML y ECMA-335 es la CLI de .NET."
+  },
+  {
+   "id": "13",
+   "tema": 22,
+   "enunciado": "En JavaScript, \"5\" === 5 devuelve:",
+   "opciones": [
+    "true",
+    "false",
+    "undefined",
+    "Un error de tipos"
+   ],
+   "correcta": 1,
+   "explicacion": "**=== compara valor y tipo** sin convertir: una cadena frente a un número da **false**. Con == sí habría conversión de tipos y \"5\" == 5 sería true. Comparar tipos distintos no lanza ningún error en JavaScript."
+  },
+  {
+   "id": "14",
+   "tema": 22,
+   "enunciado": "Si fetch() recibe una respuesta 404:",
+   "opciones": [
+    "Lanza una excepción de red",
+    "La promesa se rechaza siempre",
+    "La promesa se resuelve y response.ok es false",
+    "Reintenta la petición"
+   ],
+   "correcta": 2,
+   "explicacion": "**fetch solo rechaza la promesa por fallos de red**; ante un 404 o un 500 la promesa se resuelve y **response.ok vale false**, así que hay que comprobar ok o status. fetch no reintenta peticiones por sí mismo."
+  },
+  {
+   "id": "15",
+   "tema": 22,
+   "enunciado": "¿Qué elementos son necesarios para una PWA?",
+   "opciones": [
+    "Servirse por HTTPS, manifiesto y service worker",
+    "Un WebView y Cordova",
+    "Publicación en una tienda de apps",
+    "WebAssembly"
+   ],
+   "correcta": 0,
+   "explicacion": "Una PWA necesita **HTTPS, un manifiesto de aplicación web y un service worker**. WebView y Cordova son de las aplicaciones híbridas, una ventaja de la PWA es precisamente no depender de la tienda de apps, y WebAssembly es otra tecnología distinta."
+  },
+  {
+   "id": "16",
+   "tema": 22,
+   "enunciado": "¿En qué lenguaje se programan las apps con Flutter?",
+   "opciones": [
+    "Kotlin",
+    "Swift",
+    "Dart",
+    "TypeScript"
+   ],
+   "correcta": 2,
+   "explicacion": "**Flutter (Google) usa Dart**. Kotlin es el lenguaje nativo de Android, Swift el de iOS y TypeScript es el lenguaje de Angular. Truco: Flutter y Dart, los dos de Google."
+  },
+  {
+   "id": "17",
+   "tema": 22,
+   "enunciado": "Node.js se caracteriza por:",
+   "opciones": [
+    "Un hilo por petición, como CGI",
+    "El motor V8 y la E/S no bloqueante orientada a eventos",
+    "Ejecutarse en la JVM",
+    "Ser un framework de PHP"
+   ],
+   "correcta": 1,
+   "explicacion": "Node.js ejecuta JavaScript fuera del navegador con el **motor V8**, **monohilo, asíncrono y con E/S no bloqueante orientada a eventos**. CGI lanzaba un proceso por petición, la JVM es de Java y Node.js no tiene relación con PHP."
+  },
+  {
+   "id": "18",
+   "tema": 22,
+   "enunciado": "¿Qué motor de renderizado usa Mozilla Firefox?",
+   "opciones": [
+    "Blink",
+    "WebKit",
+    "Trident",
+    "Gecko"
+   ],
+   "correcta": 3,
+   "explicacion": "Firefox usa **Gecko** (y SpiderMonkey como motor JavaScript). Blink es el de Chrome y Edge, WebKit el de Safari y Trident el del retirado Internet Explorer."
+  },
+  {
+   "id": "19",
+   "tema": 22,
+   "enunciado": "¿Con qué método HTTP hace el navegador la petición previa (preflight) de CORS?",
+   "opciones": [
+    "HEAD",
+    "OPTIONS",
+    "GET",
+    "CONNECT"
+   ],
+   "correcta": 1,
+   "explicacion": "El *preflight* de CORS es una petición **OPTIONS** con la que el navegador pregunta al servidor qué métodos y cabeceras admite desde ese origen. HEAD es un GET sin cuerpo y CONNECT abre un túnel (proxies)."
+  },
+  {
+   "id": "20",
+   "tema": 22,
+   "enunciado": "Un <script src=\"app.js\" defer>:",
+   "opciones": [
+    "Se ejecuta en cuanto se descarga, sin orden",
+    "Bloquea el análisis del HTML",
+    "Se descarga en paralelo y se ejecuta, en orden, tras analizar el HTML",
+    "No se ejecuta hasta que el usuario interactúa"
+   ],
+   "correcta": 2,
+   "explicacion": "Con **defer** el script se descarga en paralelo y se ejecuta **en orden al terminar el análisis del HTML**. La opción a describe async (sin orden garantizado) y la b un <script> sin defer ni async, que sí bloquea el análisis."
+  },
+  {
+   "id": "21",
+   "tema": 22,
+   "enunciado": "En la URL https://www.ejemplo.es:443/ruta/recurso.html?id=5&lang=es#seccion, ¿qué parte NO se envía al servidor en la petición HTTP?",
+   "opciones": [
+    "La consulta ?id=5&lang=es",
+    "El fragmento #seccion",
+    "La ruta /ruta/recurso.html",
+    "El host www.ejemplo.es"
+   ],
+   "correcta": 1,
+   "explicacion": "El **fragmento** (#seccion) lo usa solo el navegador para situarse dentro del documento y **no se envía al servidor**. La ruta y la consulta van en la línea de petición, y el host viaja en la cabecera Host."
+  },
+  {
+   "id": "22",
+   "tema": 22,
+   "enunciado": "¿Qué versión de HTTP introdujo la multiplexación de varios flujos en una sola conexión y la compresión de cabeceras HPACK?",
+   "opciones": [
+    "HTTP/1.0",
+    "HTTP/1.1",
+    "HTTP/3",
+    "HTTP/2"
+   ],
+   "correcta": 3,
+   "explicacion": "**HTTP/2 (2015)** es binario, **multiplexa** flujos en una conexión TCP y comprime cabeceras con **HPACK**. HTTP/1.1 aportó las conexiones persistentes (keep-alive); HTTP/3 también multiplexa, pero sobre QUIC y con QPACK."
+  },
+  {
+   "id": "23",
+   "tema": 22,
+   "enunciado": "Un servidor responde a una petición con el código 304 Not Modified. ¿Qué significa?",
+   "opciones": [
+    "El recurso se ha trasladado de forma permanente",
+    "El recurso se ha trasladado de forma temporal",
+    "El recurso no ha cambiado y el cliente puede usar su copia en caché",
+    "El servidor no admite el método usado"
+   ],
+   "correcta": 2,
+   "explicacion": "**304 Not Modified** indica que el recurso **no ha cambiado** desde la versión que tiene el cliente (por ejemplo, según su ETag), así que puede usar la copia de su caché. 301 es redirección permanente, 302 temporal y 405 método no permitido."
+  },
+  {
+   "id": "24",
+   "tema": 22,
+   "enunciado": "¿Qué atributo de cookie se utiliza principalmente para mitigar los ataques CSRF?",
+   "opciones": [
+    "SameSite",
+    "HttpOnly",
+    "Secure",
+    "Domain"
+   ],
+   "correcta": 0,
+   "explicacion": "**SameSite** (Strict, Lax o None) controla si la cookie se envía en peticiones iniciadas desde otro sitio, y así **mitiga CSRF**. HttpOnly mitiga el robo por XSS, Secure obliga a usar HTTPS y Domain fija a qué dominio se envía."
+  },
+  {
+   "id": "25",
+   "tema": 22,
+   "enunciado": "Un JWT (JSON Web Token) está formado por:",
+   "opciones": [
+    "Un certificado X.509 y su clave privada",
+    "Un identificador de sesión cuyo estado se guarda en el servidor",
+    "Cabecera, carga útil y firma, codificadas en Base64URL",
+    "Usuario, contraseña y sal, cifrados con AES"
+   ],
+   "correcta": 2,
+   "explicacion": "Un JWT tiene tres partes separadas por puntos: **cabecera.carga.firma**, codificadas en **Base64URL**, y se envía en Authorization: Bearer. Permite autenticación **sin estado**, al contrario que la sesión clásica, cuyo estado vive en el servidor."
+  },
+  {
+   "id": "26",
+   "tema": 22,
+   "enunciado": "Según la política del mismo origen, ¿cuál de estas URL tiene el MISMO origen que https://sede.ejemplo.es/tramites?",
+   "opciones": [
+    "http://sede.ejemplo.es/tramites",
+    "https://sede.ejemplo.es:8443/tramites",
+    "https://www.ejemplo.es/tramites",
+    "https://sede.ejemplo.es:443/ayuda/index.html"
+   ],
+   "correcta": 3,
+   "explicacion": "**Origen = esquema + host + puerto**. La d usa https, el mismo host y el **puerto 443, que es el implícito en HTTPS**; la ruta no cuenta. La a cambia el esquema (http, puerto 80), la b el puerto (8443) y la c el host (www)."
+  },
+  {
+   "id": "27",
+   "tema": 22,
+   "enunciado": "¿Qué tecnología ofrece un canal bidireccional y persistente entre navegador y servidor, que se inicia con un upgrade HTTP (código 101)?",
+   "opciones": [
+    "WebSocket",
+    "Server-Sent Events",
+    "XMLHttpRequest",
+    "GraphQL"
+   ],
+   "correcta": 0,
+   "explicacion": "**WebSocket** (ws://, wss://) abre un canal **bidireccional** y persistente tras un *upgrade* HTTP con respuesta 101 Switching Protocols. Server-Sent Events solo envía del servidor al cliente, XMLHttpRequest hace peticiones sueltas y GraphQL es un lenguaje de consulta de API."
+  },
+  {
+   "id": "28",
+   "tema": 22,
+   "enunciado": "¿Cuál de estos elementos fue ELIMINADO en HTML5?",
+   "opciones": [
+    "<details>",
+    "<center>",
+    "<template>",
+    "<dialog>"
+   ],
+   "correcta": 1,
+   "explicacion": "**<center>** se eliminó, igual que <font>, <frame>/<frameset> y <marquee>: la presentación corresponde a CSS. <details>, <template> y <dialog> son, al contrario, elementos que se añadieron con HTML5."
+  },
+  {
+   "id": "29",
+   "tema": 22,
+   "enunciado": "¿Qué elemento HTML semántico representa un contenido autónomo y redistribuible, como una noticia o una entrada de blog?",
+   "opciones": [
+    "<section>",
+    "<aside>",
+    "<div>",
+    "<article>"
+   ],
+   "correcta": 3,
+   "explicacion": "**<article>** es para contenido **autónomo y redistribuible** (tendría sentido fuera de la página). <section> agrupa contenido por tema, <aside> es contenido complementario (barra lateral) y <div> no tiene significado."
+  },
+  {
+   "id": "30",
+   "tema": 22,
+   "enunciado": "Un formulario HTML incluye un <input type=\"file\"> para adjuntar documentos. ¿Qué codificación de envío (enctype) es obligatoria?",
+   "opciones": [
+    "application/x-www-form-urlencoded",
+    "multipart/form-data",
+    "text/plain",
+    "application/json"
+   ],
+   "correcta": 1,
+   "explicacion": "Para **subir ficheros** es obligatoria **multipart/form-data** (y método POST). application/x-www-form-urlencoded es la codificación por defecto, que solo envía pares nombre=valor; application/json no es un enctype de formulario HTML."
+  },
+  {
+   "id": "31",
+   "tema": 22,
+   "enunciado": "¿Cuál de estos fragmentos XML está bien formado?",
+   "opciones": [
+    "<libro><titulo>TAI</libro></titulo>",
+    "<libro id=1><titulo>TAI</titulo></libro>",
+    "<libro id='1'><titulo>TAI</titulo></libro>",
+    "<Libro><titulo>TAI</titulo></libro>"
+   ],
+   "correcta": 2,
+   "explicacion": "La c cumple las reglas: etiquetas cerradas, **anidamiento correcto** y **valor del atributo entre comillas** (en XML valen simples o dobles). La a cierra en orden incorrecto, la b deja el atributo sin comillas y la d falla porque **XML distingue mayúsculas** (Libro no es libro)."
+  },
+  {
+   "id": "32",
+   "tema": 22,
+   "enunciado": "Frente a la DTD, el XML Schema (XSD):",
+   "opciones": [
+    "Está escrito en XML y permite definir tipos de datos",
+    "Usa una sintaxis propia que no es XML",
+    "No permite declarar atributos",
+    "Solo sirve para validar documentos XHTML"
+   ],
+   "correcta": 0,
+   "explicacion": "El **XSD está escrito en XML y tiene tipos de datos** (entero, fecha...). La sintaxis no XML y la falta de tipos son precisamente rasgos de la **DTD**. Ambos permiten declarar atributos y sirven para cualquier vocabulario XML."
+  },
+  {
+   "id": "33",
+   "tema": 22,
+   "enunciado": "Hay que procesar un fichero XML de varios gigabytes en un servidor con poca memoria. ¿Qué analizador es más adecuado?",
+   "opciones": [
+    "DOM",
+    "Un validador DTD",
+    "SAX",
+    "XPath"
+   ],
+   "correcta": 2,
+   "explicacion": "**SAX** lee el documento de forma **secuencial y por eventos**, sin cargarlo entero, así que consume **poca memoria**. DOM construye el árbol completo en memoria, lo que con varios gigabytes no es viable. Un validador DTD y XPath no son modelos de análisis."
+  },
+  {
+   "id": "34",
+   "tema": 22,
+   "enunciado": "¿Cuál de los siguientes NO es un tipo de dato nativo de JSON?",
+   "opciones": [
+    "Booleano",
+    "null",
+    "Array",
+    "Fecha"
+   ],
+   "correcta": 3,
+   "explicacion": "JSON solo tiene **cadena, número, booleano, null, objeto y array**; **no tiene tipo fecha**, que se suele enviar como cadena (por ejemplo, ISO 8601). Booleano, null y array sí son tipos de JSON."
+  },
+  {
+   "id": "35",
+   "tema": 22,
+   "enunciado": "Dada la regla:\n.caja { box-sizing: content-box; width: 200px; padding: 10px; border: 5px solid; margin: 20px; }\n¿Qué ancho ocupa la caja visible (contenido + relleno + borde)?",
+   "opciones": [
+    "200 px",
+    "270 px",
+    "230 px",
+    "215 px"
+   ],
+   "correcta": 2,
+   "explicacion": "Con **content-box** el width mide solo el contenido, así que se suman relleno y borde a cada lado: **200 + 2×10 + 2×5 = 230 px**. 270 px incluiría también el margen, que queda fuera de la caja visible, y 200 px sería el resultado con border-box."
+  },
+  {
+   "id": "36",
+   "tema": 22,
+   "enunciado": "¿Qué declaración CSS oculta un elemento pero mantiene el espacio que ocupa en la página?",
+   "opciones": [
+    "display: none",
+    "visibility: hidden",
+    "position: absolute",
+    "display: inline"
+   ],
+   "correcta": 1,
+   "explicacion": "**visibility: hidden** oculta el elemento pero **sigue ocupando su espacio**. display: none lo quita del flujo y no ocupa nada; position: absolute lo saca del flujo sin ocultarlo, y display: inline solo cambia su forma de caja."
+  },
+  {
+   "id": "37",
+   "tema": 22,
+   "enunciado": "¿Cuál es la especificidad del selector nav ul li.activo a:hover?",
+   "opciones": [
+    "0-1-4",
+    "1-2-4",
+    "0-2-3",
+    "0-2-4"
+   ],
+   "correcta": 3,
+   "explicacion": "Se cuentan identificadores, clases/atributos/pseudoclases y tipos: no hay id (**0**); .activo y :hover son **2**; nav, ul, li y a son **4** tipos. Total **0-2-4**. El error típico es olvidar que la pseudoclase :hover cuenta como una clase (0-1-4)."
+  },
+  {
+   "id": "38",
+   "tema": 22,
+   "enunciado": "En un diseño mobile first, los estilos para pantallas más grandes se añaden normalmente con:",
+   "opciones": [
+    "Media queries con max-width",
+    "La metaetiqueta viewport con initial-scale=2",
+    "Media queries con min-width",
+    "Una plantilla distinta por cada dispositivo"
+   ],
+   "correcta": 2,
+   "explicacion": "En **mobile first** se escribe primero el estilo para la pantalla pequeña y se amplía con **@media (min-width: ...)**. max-width es lo habitual cuando se parte del escritorio y se adapta hacia abajo; una plantilla fija por dispositivo es diseño *adaptive*, no *responsive*."
+  },
+  {
+   "id": "39",
+   "tema": 22,
+   "enunciado": "Con html { font-size: 16px }, un elemento .hijo con font-size: 1.5em está dentro de .padre (font-size: 20px), y dentro de .hijo hay un .nieto con font-size: 2rem. ¿Qué tamaño de fuente tienen .hijo y .nieto?",
+   "opciones": [
+    "24 px y 32 px",
+    "30 px y 32 px",
+    "30 px y 60 px",
+    "24 px y 48 px"
+   ],
+   "correcta": 1,
+   "explicacion": "**em** se calcula sobre el padre: .hijo = 1,5 × 20 = **30 px**. **rem** se calcula sobre la raíz: .nieto = 2 × 16 = **32 px**, aunque esté dentro de .hijo. 60 px saldría de aplicar 2em sobre .hijo, y 24 px de tomar 16 px como base de em."
+  },
+  {
+   "id": "40",
+   "tema": 22,
+   "enunciado": "En JavaScript, ¿qué diferencia hay entre var y let?",
+   "opciones": [
+    "let tiene ámbito de bloque y var tiene ámbito de función",
+    "var tiene ámbito de bloque y let tiene ámbito de función",
+    "let permite redeclarar la variable en el mismo ámbito",
+    "Ninguna; desde ES2015 son sinónimos"
+   ],
+   "correcta": 0,
+   "explicacion": "**let (y const) tienen ámbito de bloque**, mientras que **var tiene ámbito de función** y sufre *hoisting*. La b lo invierte; con let no se puede redeclarar la misma variable en el mismo ámbito (con var sí), y let llegó con ES2015 precisamente para corregir var."
+  },
+  {
+   "id": "41",
+   "tema": 22,
+   "enunciado": "¿Qué devuelve typeof null en JavaScript?",
+   "opciones": [
+    "\"null\"",
+    "\"object\"",
+    "\"undefined\"",
+    "\"number\""
+   ],
+   "correcta": 1,
+   "explicacion": "**typeof null devuelve \"object\"**, una rareza histórica del lenguaje, aunque null es un tipo primitivo. \"undefined\" es lo que devuelve typeof con una variable sin valor, y \"null\" no es un resultado posible de typeof."
+  },
+  {
+   "id": "42",
+   "tema": 22,
+   "enunciado": "¿En qué edición de ECMAScript se incorporaron async y await?",
+   "opciones": [
+    "ES2015 (ES6)",
+    "ES5",
+    "ES2020",
+    "ES2017"
+   ],
+   "correcta": 3,
+   "explicacion": "**async/await llegó en ES2017**. ES2015 trajo las promesas, let/const, clases y módulos (async/await se apoya en esas promesas); ES5 el modo estricto y JSON nativo; ES2020 el encadenamiento opcional ?. y la fusión nula ??."
+  },
+  {
+   "id": "43",
+   "tema": 22,
+   "enunciado": "¿Cuál es el orden de las fases de propagación de un evento en el DOM?",
+   "opciones": [
+    "Captura → objetivo → burbujeo",
+    "Burbujeo → objetivo → captura",
+    "Objetivo → captura → burbujeo",
+    "Captura → burbujeo → objetivo"
+   ],
+   "correcta": 0,
+   "explicacion": "El evento **baja** desde window hasta el elemento (**captura**), llega al **objetivo** y **sube** de nuevo (**burbujeo**). stopPropagation() corta ese recorrido, y el burbujeo es lo que permite la delegación de eventos en el padre."
+  },
+  {
+   "id": "44",
+   "tema": 22,
+   "enunciado": "Respecto a TypeScript, señale la afirmación correcta:",
+   "opciones": [
+    "Lo creó Google para desarrollar Angular",
+    "Es un superconjunto de JavaScript con tipado estático que se transpila a JavaScript",
+    "Los navegadores lo ejecutan directamente, sin conversión previa",
+    "Es un formato binario compilado desde C++ o Rust"
+   ],
+   "correcta": 1,
+   "explicacion": "**TypeScript (Microsoft)** es un **superconjunto de JavaScript con tipado estático** que se **transpila** a JavaScript para ejecutarse. Angular lo usa, pero lo creó Microsoft, no Google. El formato binario compilado desde C++ o Rust es WebAssembly."
+  },
+  {
+   "id": "45",
+   "tema": 22,
+   "enunciado": "¿Cuál de estas herramientas es una librería de interfaces creada por Meta que usa JSX y DOM virtual?",
+   "opciones": [
+    "Angular",
+    "Vue.js",
+    "React",
+    "Svelte"
+   ],
+   "correcta": 2,
+   "explicacion": "**React** (Meta, 2013) es una **librería** de interfaces basada en componentes, con **JSX** y **DOM virtual**. Angular es un framework completo de Google en TypeScript, Vue.js un framework progresivo de Evan You y Svelte compila los componentes y no usa DOM virtual."
+  },
+  {
+   "id": "46",
+   "tema": 22,
+   "enunciado": "¿Qué afirmación sobre Angular es correcta?",
+   "opciones": [
+    "Es una librería de Meta basada en JSX",
+    "Es el mismo producto que AngularJS, de 2010",
+    "Compila los componentes en tiempo de construcción y no usa DOM virtual",
+    "Es un framework completo escrito en TypeScript, con inyección de dependencias"
+   ],
+   "correcta": 3,
+   "explicacion": "**Angular (Google, 2016) es un framework completo en TypeScript** con inyección de dependencias, enlace de datos bidireccional y CLI. No hay que confundirlo con **AngularJS** (2010, JavaScript, descontinuado). La a describe React y la c, Svelte."
+  },
+  {
+   "id": "47",
+   "tema": 22,
+   "enunciado": "En una PWA, ¿qué componente intercepta las peticiones de red y gestiona la caché para que la aplicación funcione sin conexión?",
+   "opciones": [
+    "El service worker",
+    "El manifiesto (manifest.json)",
+    "Un WebView",
+    "Un Web Worker"
+   ],
+   "correcta": 0,
+   "explicacion": "El **service worker** es un script en segundo plano que **intercepta peticiones y gestiona la caché**, lo que permite el uso sin conexión. El manifiesto solo describe la app (nombre, iconos, colores), el WebView es propio de las híbridas y un Web Worker ejecuta código en otro hilo, pero no intercepta peticiones."
+  },
+  {
+   "id": "48",
+   "tema": 22,
+   "enunciado": "Una app hecha con Ionic o Apache Cordova, que muestra la aplicación web dentro de un WebView, es una aplicación:",
+   "opciones": [
+    "Híbrida",
+    "Nativa",
+    "Multiplataforma nativa",
+    "Web progresiva (PWA)"
+   ],
+   "correcta": 0,
+   "explicacion": "Las apps **híbridas** (Apache Cordova, **Ionic**, Capacitor) empaquetan la web dentro de un **WebView**: reutilizan el código web a cambio de menor rendimiento. Las nativas usan Kotlin/Java o Swift; las multiplataforma nativas, React Native o Flutter; y una PWA se usa desde el navegador."
+  },
+  {
+   "id": "49",
+   "tema": 22,
+   "enunciado": "¿Qué métrica de las Core Web Vitals de Google mide la estabilidad visual, es decir, los desplazamientos inesperados del contenido?",
+   "opciones": [
+    "LCP",
+    "CLS",
+    "INP",
+    "TTFB"
+   ],
+   "correcta": 1,
+   "explicacion": "**CLS** (*Cumulative Layout Shift*) mide la **estabilidad visual**. LCP mide la carga del contenido mayor e INP la respuesta a la interacción. TTFB (tiempo hasta el primer byte) es una métrica de rendimiento, pero no es una de las tres Core Web Vitals."
+  },
+  {
+   "id": "50",
+   "tema": 22,
+   "enunciado": "¿Cuál era el principal inconveniente de CGI que resolvió FastCGI?",
+   "opciones": [
+    "Solo admitía programas escritos en Perl",
+    "Lanzaba un proceso nuevo por cada petición",
+    "No podía generar HTML dinámico",
+    "Necesitaba una máquina virtual Java"
+   ],
+   "correcta": 1,
+   "explicacion": "**CGI lanzaba un proceso por cada petición**, lo que era poco eficiente; **FastCGI** usa **procesos persistentes** que atienden muchas peticiones. CGI admitía cualquier lenguaje (Perl, C...) y generaba contenido dinámico; la JVM es de Java (servlets)."
+  },
+  {
+   "id": "51",
+   "tema": 22,
+   "enunciado": "¿Qué interfaz estándar de Python conecta de forma síncrona el servidor web con aplicaciones como Django o Flask?",
+   "opciones": [
+    "ASGI",
+    "FastCGI",
+    "WSGI",
+    "JSP"
+   ],
+   "correcta": 2,
+   "explicacion": "**WSGI** es la interfaz estándar **síncrona** de Python entre servidor y aplicación; su variante **asíncrona es ASGI**. FastCGI es un protocolo genérico, no propio de Python, y JSP son páginas Java."
+  },
+  {
+   "id": "52",
+   "tema": 22,
+   "enunciado": "¿Qué componentes forman la pila MEAN?",
+   "opciones": [
+    "MySQL, Express, Angular y Nginx",
+    "MongoDB, Ember, Apache y Node.js",
+    "MariaDB, Express, Angular y Node.js",
+    "MongoDB, Express, Angular y Node.js"
+   ],
+   "correcta": 3,
+   "explicacion": "**MEAN = MongoDB, Express, Angular y Node.js**, todo JavaScript de extremo a extremo. Si se cambia Angular por React es **MERN**. La pila con MySQL y Apache es LAMP (Linux, Apache, MySQL, PHP)."
+  },
+  {
+   "id": "53",
+   "tema": 22,
+   "enunciado": "¿Qué protocolo añade una capa de identidad (autenticación del usuario) sobre OAuth 2.0?",
+   "opciones": [
+    "OpenID Connect",
+    "SAML",
+    "Kerberos",
+    "LDAP"
+   ],
+   "correcta": 0,
+   "explicacion": "**OpenID Connect** es la **capa de identidad sobre OAuth 2.0**, que por sí solo es un protocolo de **delegación de autorización**. SAML es otro estándar de federación (basado en XML, usado por ejemplo en Cl@ve), no construido sobre OAuth; Kerberos y LDAP tampoco lo son."
+  },
+  {
+   "id": "54",
+   "tema": 22,
+   "enunciado": "¿Qué servidor web, de arquitectura asíncrona, se usa mucho como proxy inverso y balanceador de carga?",
+   "opciones": [
+    "IIS",
+    "Tomcat",
+    "WebLogic",
+    "Nginx"
+   ],
+   "correcta": 3,
+   "explicacion": "**Nginx** es asíncrono y muy usado como **proxy inverso y balanceador**. IIS es el servidor web de Microsoft, Tomcat es un contenedor de servlets y WebLogic un servidor de aplicaciones Jakarta EE completo."
+  },
+  {
+   "id": "55",
+   "tema": 22,
+   "enunciado": "En PHP, ¿qué función hay que llamar antes de usar la superglobal $_SESSION?",
+   "opciones": [
+    "session_start()",
+    "setcookie()",
+    "header()",
+    "ob_start()"
+   ],
+   "correcta": 0,
+   "explicacion": "**$_SESSION requiere session_start()**, que crea o recupera la sesión (identificada normalmente por la cookie PHPSESSID). setcookie() envía una cookie cualquiera, header() envía cabeceras HTTP y ob_start() activa el búfer de salida."
+  },
+  {
+   "id": "56",
+   "tema": 22,
+   "enunciado": "¿Qué mecanismo de almacenamiento del navegador conserva los datos solo mientras está abierta la pestaña?",
+   "opciones": [
+    "localStorage",
+    "IndexedDB",
+    "sessionStorage",
+    "Una cookie con Max-Age"
+   ],
+   "correcta": 2,
+   "explicacion": "**sessionStorage** guarda datos **por pestaña** y se borra al cerrarla. localStorage e IndexedDB son persistentes, y una cookie con Max-Age también persiste hasta que caduca. Ninguno de los tres primeros viaja solo al servidor; las cookies sí, en cada petición."
+  },
+  {
+   "id": "57",
+   "tema": 22,
+   "enunciado": "¿Qué motor de renderizado usa Microsoft Edge desde 2020?",
+   "opciones": [
+    "Trident",
+    "Gecko",
+    "WebKit",
+    "Blink"
+   ],
+   "correcta": 3,
+   "explicacion": "Desde 2020 Edge se basa en **Chromium**, así que usa **Blink** (y V8), igual que Chrome. Trident era el motor de Internet Explorer, Gecko es el de Firefox y WebKit el de Safari (Blink nació en 2013 como bifurcación de WebKit)."
+  },
+  {
+   "id": "58",
+   "tema": 22,
+   "enunciado": "En la ruta de renderizado del navegador, ¿qué fase sigue inmediatamente a la construcción del árbol de renderizado?",
+   "opciones": [
+    "Paint",
+    "Layout (reflow)",
+    "Composite",
+    "Construcción del CSSOM"
+   ],
+   "correcta": 1,
+   "explicacion": "El orden es **DOM → CSSOM → árbol de renderizado → Layout → Paint → Composite**. Tras el árbol de renderizado, el **Layout** calcula posición y tamaño; después se pintan los píxeles y se componen las capas. El CSSOM se construye antes."
+  },
+  {
+   "id": "59",
+   "tema": 22,
+   "enunciado": "¿Qué cabecera HTTP permite limitar desde qué orígenes puede cargar scripts y otros recursos una página, para mitigar XSS?",
+   "opciones": [
+    "Content-Security-Policy",
+    "Strict-Transport-Security",
+    "Access-Control-Allow-Origin",
+    "Cache-Control"
+   ],
+   "correcta": 0,
+   "explicacion": "**CSP (Content-Security-Policy)** restringe de dónde se cargan scripts y recursos y **mitiga XSS**. Strict-Transport-Security (HSTS) obliga a usar HTTPS, Access-Control-Allow-Origin es de CORS y Cache-Control gestiona la caché."
+  },
+  {
+   "id": "60",
+   "tema": 22,
+   "enunciado": "Señale la afirmación INCORRECTA sobre la navegación privada:",
+   "opciones": [
+    "No conserva el historial de las páginas visitadas al cerrar la ventana",
+    "Elimina las cookies de la sesión privada al cerrarla",
+    "Oculta la dirección IP del usuario a los sitios que visita",
+    "Los sitios visitados pueden seguir registrando la conexión"
+   ],
+   "correcta": 2,
+   "explicacion": "La navegación privada **no oculta la IP**: solo evita guardar en el equipo el historial y las cookies al cerrar. Por eso los sitios y la red siguen viendo la conexión. Para ocultar la IP hace falta otra herramienta, como una VPN o un proxy."
+  }
+ ]
 }

@@ -30,7 +30,7 @@
   },
   {
    "id": "s102",
-   "tema": 17,
+   "tema": 18,
    "enunciado": "El equipo técnico desea consultar en la base de datos solamente los datos de todos los alumnos que tienen matrículas asociadas. ¿Cuál de las siguientes consultas SQL en Oracle es correcta conforme al modelo de datos?",
    "opciones": [
     "SELECT * FROM ALUMNO, MATRICULA;",
@@ -45,7 +45,7 @@
   },
   {
    "id": "s103",
-   "tema": 17,
+   "tema": 18,
    "enunciado": "Se quiere obtener de la base de datos el número total de matrículas por programa formativo. ¿Cuál de las siguientes consultas SQL en Oracle cumple correctamente este requisito?",
    "opciones": [
     "SELECT COUNT(*) FROM MATRICULA GROUP id_programa;",
@@ -60,7 +60,7 @@
   },
   {
    "id": "s104",
-   "tema": 19,
+   "tema": 20,
    "enunciado": "Se le solicita crear un controlador REST que permita obtener todos los alumnos registrados mediante HTTP GET en Spring Boot. ¿Cuál es la implementación correcta?",
    "opciones": [
     "@RestController public class AlumnoController { @GetMapping(\"/alumnos\") public List<Alumno> obtenerAlumnos() { return repository.findAll(); } }",
@@ -75,7 +75,7 @@
   },
   {
    "id": "s105",
-   "tema": 23,
+   "tema": 24,
    "enunciado": "El sistema incluye un método que lanza una excepción cuando se recibe un valor inválido desde el backend: public class AlumnoService { public int obtenerMatriculas(int matriculas) { if (matriculas < 0) { throw new IllegalArgumentException(); } return matriculas; } } Se le pide verificar mediante JUnit 6 que la excepción se lanza correctamente. ¿Cuál es la prueba correcta?",
    "opciones": [
     "@Test void testException() { AlumnoService service = new AlumnoService(); assertEquals(IllegalArgumentException.class, service.obtenerMatriculas(-1)); }",
@@ -90,7 +90,7 @@
   },
   {
    "id": "s106",
-   "tema": 16,
+   "tema": 17,
    "enunciado": "El equipo técnico implementa la siguiente clase Java para comparar el identificador de un alumno con un valor específico recibido desde un servicio REST: public class Alumno { private int idAlumno; public boolean esAlumno(int id) { if (idAlumno.equals(id)) { return true; } return false; } } ¿Qué ocurrirá al ejecutar el comando javac Alumno.java ?",
    "opciones": [
     "Se producirá error de compilación porque el tipo int no tiene método equals().",
@@ -105,7 +105,7 @@
   },
   {
    "id": "s107",
-   "tema": 19,
+   "tema": 20,
    "enunciado": "Se necesita ejecutar la aplicación Spring Boot. ¿Cuál es el comando de Maven correcto?",
    "opciones": [
     "mvn spring-boot:launch",
@@ -120,7 +120,7 @@
   },
   {
    "id": "s108",
-   "tema": 19,
+   "tema": 20,
    "enunciado": "En una primera fase de pruebas se detecta un comportamiento erróneo en la aplicación de .NET y se toma la decisión de incluir trazas en ella. ¿Cuál de las siguientes opciones sería la forma correcta de hacerlo?",
    "opciones": [
     "logger.Log(“Ejecución del método finalizada”);",
@@ -135,7 +135,7 @@
   },
   {
    "id": "s109",
-   "tema": 19,
+   "tema": 20,
    "enunciado": "El equipo técnico ha decidido modificar la aplicación desarrollada en C# y .NET con métodos que empleen programación asíncrona. ¿Cuál sería la forma correcta de definir un método \"DevolverDato\"?",
    "opciones": [
     "Thread int DevolverDato()",
@@ -150,7 +150,7 @@
   },
   {
    "id": "s110",
-   "tema": 21,
+   "tema": 22,
    "enunciado": "El equipo técnico necesita definir una estructura HTML5 válida que incluya un contenedor para mostrar el listado de alumnos, cumpliendo el estándar HTML5 W3C y asegurando compatibilidad con navegadores modernos utilizados en el Ministerio. ¿Cuál de las siguientes estructuras es correcta?",
    "opciones": [
     "<html><body><div id=\"alumnos\"></div></body></html>",
@@ -165,7 +165,7 @@
   },
   {
    "id": "s111",
-   "tema": 21,
+   "tema": 22,
    "enunciado": "Se debe garantizar que los documentos XML generados estén bien formados conforme a la especificación XML 1.0 para permitir su procesamiento correcto por sistemas externos. ¿Cuál de los siguientes fragmentos XML está bien formado?",
    "opciones": [
     "<?xml version=\"1.0\" encoding=\"UTF-8\"?><alumno><id_alumno>10</nombre><nombre>Juan Pérez</nombre></alumno>",
@@ -180,7 +180,7 @@
   },
   {
    "id": "s112",
-   "tema": 21,
+   "tema": 22,
    "enunciado": "También se le pide incluir un atributo id_alumno en el elemento <alumno>, garantizando que el documento XML sea válido. ¿Cuál de los siguientes fragmentos XML lo implementaría correctamente?",
    "opciones": [
     "<?xml version=\"1.0\" encoding=\"UTF-8\"?><alumno id_alumno:\"10\"><nombre>Juan Pérez</nombre></alumno>",
@@ -194,7 +194,7 @@
   },
   {
    "id": "s113",
-   "tema": 16,
+   "tema": 17,
    "enunciado": "Le piden ejecutar una llamada REST al backend Spring Boot utilizando JavaScript para obtener el listado de alumnos desde el endpoint \"http://localhost:8080/alumnos\". ¿Cuál es el código correcto?",
    "opciones": [
     "fetch(\"http://localhost:8080/alumnos\").then(response => response.json()).then(data => console.log(data));",
@@ -209,7 +209,7 @@
   },
   {
    "id": "s114",
-   "tema": 16,
+   "tema": 17,
    "enunciado": "Se necesita cargar la librería TensorFlow en Python para poder definir un modelo de red neuronal conforme al diseño del sistema. ¿Cuál es la instrucción correcta?",
    "opciones": [
     "import tensorflow as tf",
@@ -224,7 +224,7 @@
   },
   {
    "id": "s115",
-   "tema": 16,
+   "tema": 17,
    "enunciado": "Se requiere mejorar la experiencia del usuario permitiendo interacción dinámica en EDUCA-DATA 2030. ¿Qué lenguaje permite implementar esta funcionalidad, de forma que los navegadores Google Chrome, Microsoft Edge y Mozilla Firefox la ejecuten de forma nativa?",
    "opciones": [
     "Python 3.11",
@@ -239,7 +239,7 @@
   },
   {
    "id": "s116",
-   "tema": 20,
+   "tema": 21,
    "enunciado": "El sistema implementa un Web Service REST que permite registrar un nuevo alumno en la base de datos. Lo utiliza una aplicación administrativa que envía una solicitud al backend para crear el nuevo registro. Tras crear correctamente el recurso en la base de datos, el Web Service debe devolver el código HTTP adecuado conforme a los estándares REST. ¿Cuál es el código de estado HTTP que existe específicamente para responder a este caso?",
    "opciones": [
     "200 OK",
@@ -253,7 +253,7 @@
   },
   {
    "id": "s117",
-   "tema": 22,
+   "tema": 23,
    "enunciado": "Se debe implementar correctamente la estructura del contenido principal del aplicativo, garantizando accesibilidad a usuarios que utilizan tecnologías de asistencia como lectores de pantalla. ¿Qué actuación se recomienda en las pautas de accesibilidad WCAG 2.1?",
    "opciones": [
     "Utilizar tablas HTML <table> para estructurar todo el contenido.",
@@ -268,7 +268,7 @@
   },
   {
    "id": "s118",
-   "tema": 22,
+   "tema": 23,
    "enunciado": "Se quiere desarrollar un menú desplegable personalizado para el frontend de la aplicación. ¿Qué atributo es imprescindible para que un lector de pantalla informe al usuario de que el menú está desplegado?",
    "opciones": [
     "aria-expanded=\"true\"",
@@ -283,7 +283,7 @@
   },
   {
    "id": "s119",
-   "tema": 23,
+   "tema": 24,
    "enunciado": "Se ha incorporado un nuevo miembro al equipo y en la preparación de su entorno de desarrollo local, después de clonar el repositorio, ha ejecutado el comando git fetch. ¿Qué hace este comando?",
    "opciones": [
     "Descarga objetos y referencias del remoto y fusiona automáticamente esos cambios en la rama actual.",
@@ -298,7 +298,7 @@
   },
   {
    "id": "s120",
-   "tema": 22,
+   "tema": 23,
    "enunciado": "¿Cuál de estas opciones recomienda OWASP para prevenir ataques XSS en la aplicación?",
    "opciones": [
     "Validar y escapar correctamente los datos antes de mostrarlos en el navegador.",
@@ -313,7 +313,7 @@
   },
   {
    "id": "s1r01",
-   "tema": 23,
+   "tema": 24,
    "enunciado": "Se ha optado por utilizar GitHub como repositorio de código, con vistas a usar workflows de GitHub Actions. ¿Dónde deben almacenarse los ficheros de workflows y qué extensión deben tener?",
    "opciones": [
     "En .github/actions y con extensión .yml",
@@ -329,7 +329,7 @@
   },
   {
    "id": "s1r02",
-   "tema": 19,
+   "tema": 20,
    "enunciado": "Para el mantenimiento de la aplicación, se requiere ejecutar un código de limpieza cuando el motor Catalina de Tomcat se detenga por completo, pero antes de que la máquina virtual de Java finalice. ¿Cuál es la opción correcta para ello?",
    "opciones": [
     "Registrar un shutdown hook.",
@@ -346,7 +346,7 @@
   },
   {
    "id": "s1r03",
-   "tema": 23,
+   "tema": 24,
    "enunciado": "Se va a impartir un taller de formación de Git a los miembros que desconocen su estructura y funcionamiento. ¿Cuál de las siguientes opciones enumera correctamente los 4 tipos de datos que componen el modelo de datos de Git?",
    "opciones": [
     "Objects, References, Index y Reflogs.",

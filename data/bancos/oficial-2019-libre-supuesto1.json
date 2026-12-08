@@ -15,7 +15,7 @@
  "preguntas": [
   {
    "id": "s101",
-   "tema": 21,
+   "tema": 22,
    "enunciado": "Se necesita presentar una estadística utilizando HTML5 mediante una tabla en la que una de sus columnas contendrá la descripción de cada Proceso Selectivo. Suponiendo que a dicha columna la denominamos \"Proceso\", ¿qué etiqueta deberá utilizar para definir la celda de encabezado de la tabla para dicha columna, con un formato de letra diferenciado?",
    "opciones": [
     "<th>Proceso</th>",
@@ -29,7 +29,7 @@
   },
   {
    "id": "s102",
-   "tema": 21,
+   "tema": 22,
    "enunciado": "Le indican que debe presentar también una lista de opositores con las notas correspondientes a los dos primeros ejercicios. Las notas se representarán como una lista anidada para cada opositor, debiendo ser el resultado a obtener: • Opositor ◦ Nota 1 ◦ Nota 2 ¿Cuál es el código HTML5 correcto si presentamos un solo opositor?",
    "opciones": [
     "<ul><li>Opositor<ul><li>Nota 1</li><li>Nota 2</li></ul></li></ul>",
@@ -43,7 +43,7 @@
   },
   {
    "id": "s103",
-   "tema": 21,
+   "tema": 22,
    "enunciado": "En el formulario web de inscripción se le pide forzar a la introducción del nombre del opositor como campo obligatorio. Para desarrollar esta petición, de entre las siguientes opciones de código, ¿cuál debería utilizar para incorporarlo en el fragmento de código marcado como [---------------------------------------] ? <form> <label for=\"username\">Nombre de Opositor:</label> [---------------------------------------] <input type=\"submit\" value=\"Confirmar\"/> </form>",
    "opciones": [
     "<input type=\"text\" name=\"username\" required/>",
@@ -57,7 +57,7 @@
   },
   {
    "id": "s104",
-   "tema": 21,
+   "tema": 22,
    "enunciado": "En la página web a la que accederán los aspirantes, se quiere aplicar el color verde a todos los elementos que tengan etiqueta <a> que sean hijos de un elemento con etiqueta <li> ¿Cuál es el código CSS adecuado?",
    "opciones": [
     "li.a {color: green;}",
@@ -71,7 +71,7 @@
   },
   {
    "id": "s105",
-   "tema": 21,
+   "tema": 22,
    "enunciado": "Un compañero le consulta la forma de aplicar el modelo de Diseño de Caja Flexible (o Flexbox) a un elemento div con id=\"principal\". De entre los siguientes, ¿cuál es el código CSS correcto que debería proponer?",
    "opciones": [
     "div#principal {display: flex;}",
@@ -85,7 +85,7 @@
   },
   {
    "id": "s106",
-   "tema": 21,
+   "tema": 22,
    "enunciado": "Se han detectado varios errores en la exportación a XML de los diferentes listados de notas y le solicitan su ayuda. Sin tener en cuenta si la información está bien representada, ¿cuál de los siguientes XML está bien formado?",
    "opciones": [
     "<Opositor>Winston Churchill<Nota1>95</nota1><Nota2>65</nota2></opositor>",
@@ -114,7 +114,7 @@
   },
   {
    "id": "s108",
-   "tema": 16,
+   "tema": 17,
    "enunciado": "Dentro de las tecnologías para el desarrollo web utilizadas en su unidad, se contempla utilizar javascript. ¿Qué valor devuelve la siguiente función javascript? Function prueba() { var i = 1; var j = 0; while (i < 7) { j += i; i += 2; } return j; }",
    "opciones": [
     "2",
@@ -129,7 +129,7 @@
   },
   {
    "id": "s109",
-   "tema": 16,
+   "tema": 17,
    "enunciado": "Utilizando el lenguaje Python, a continuación se muestra la variable opositor, en la que se almacena el nombre y las puntuaciones de tres ejercicios por orden: opositor = {'nombre': 'Sandra Gomez', 'notas': [27, 36, 12]} ¿Cómo asignaría a una variable llamada notaSegundoEjercicio el valor 36?",
    "opciones": [
     "notaSegundoEjercicio = opositor.notas.Value.Item2",
@@ -144,7 +144,7 @@
   },
   {
    "id": "s110",
-   "tema": 16,
+   "tema": 17,
    "enunciado": "Se está valorando la realización de otros desarrollos de Machine Learning para Python y le preguntan cuál de las siguientes podría ser una librería válida para ello.",
    "opciones": [
     "Keras",
@@ -159,7 +159,7 @@
   },
   {
    "id": "s111",
-   "tema": 16,
+   "tema": 17,
    "enunciado": "Le piden opinión porque en uno de los módulos Java se detecta un bucle que concatena una cantidad muy elevada de cadenas de texto, penalizando el rendimiento. ¿Qué clase de java.lang habría que utilizar para mejorar la eficiencia?",
    "opciones": [
     "StringConcat",
@@ -174,7 +174,7 @@
   },
   {
    "id": "s112",
-   "tema": 18,
+   "tema": 19,
    "enunciado": "¿Cómo debe definir el equipo de desarrollo en Java una clase llamada Ejercicio si quiere impedir que se pueda heredar de la misma?",
    "opciones": [
     "closed class Ejercicio",
@@ -188,7 +188,7 @@
   },
   {
    "id": "s113",
-   "tema": 19,
+   "tema": 20,
    "enunciado": "En C# debe crear un objeto de tipo SqlConnection y que se llame al método Dispose, para así liberar recursos al final del bloque de código que aparece entre llaves. ¿Qué instrucción debemos utilizar?",
    "opciones": [
     "using (SqlConnection conn = new SqlConnection(connString)) {conn.Open();}",
@@ -202,7 +202,7 @@
   },
   {
    "id": "s114",
-   "tema": 19,
+   "tema": 20,
    "enunciado": "Para cumplir el cometido que le ha sido asignado va a tener que definir arrays. ¿Cuál es la forma correcta de definir un array de enteros en C#?",
    "opciones": [
     "int[] arrayEnteros = new {1, 2, 3};",
@@ -216,7 +216,7 @@
   },
   {
    "id": "s115",
-   "tema": 15,
+   "tema": 16,
    "enunciado": "Su equipo está estudiando la información existente dispersa en distintas fuentes de datos con el fin de consolidarla. En una base de datos antigua, hay una tabla que contiene el siguiente registro: NIF: 12345678Z Nombre: Emilia PrimerApellido: Pardo SegundoApellido: Bazán Direccion: Atocha 106 Telefonos: 916666666;917777777 ¿En qué forma normal está la tabla?",
    "opciones": [
     "En primera forma normal.",
@@ -231,7 +231,7 @@
   },
   {
    "id": "s116",
-   "tema": 17,
+   "tema": 18,
    "enunciado": "En la base de datos, el campo \"IdFormaAcceso\" de la tabla \"Proceso\" es de tipo char(1) y puede tomar los valores \"L\" (Ingreso Libre) y \"P\" (Promocion Interna). ¿Qué instrucción deberá utilizar para obtener un listado de todos los IdProceso de forma que aparezca el nombre descriptivo de la correspondiente Forma de Acceso?",
    "opciones": [
     "SELECT IdProceso, IF IdFormaAcceso = 'L' THEN 'Ingreso Libre' ELSE 'Promocion Interna' ENDIF AS FormaAcceso FROM Proceso",
@@ -245,7 +245,7 @@
   },
   {
    "id": "s117",
-   "tema": 17,
+   "tema": 18,
    "enunciado": "También le consultan sobre la sentencia SQL a utilizar para obtener el listado del identificador de los opositores (IdOpositor) que tienen más de una entrada en la tabla Solicitud.",
    "opciones": [
     "SELECT IdOpositor, COUNT(IdSolicitud) AS NumeroSolicitudes FROM Solicitud GROUP BY IdOpositor WHERE NumeroSolicitudes > 1",
@@ -260,7 +260,7 @@
   },
   {
    "id": "s118",
-   "tema": 17,
+   "tema": 18,
    "enunciado": "¿Con qué instrucción ANSI SQL incrementaría un diez por ciento el valor de la columna Duracion para todos los registros de la tabla Ejercicio?",
    "opciones": [
     "UPDATE Duracion = Duracion + (0.10 * Duracion) FROM Ejercicio",
@@ -275,7 +275,7 @@
   },
   {
    "id": "s119",
-   "tema": 17,
+   "tema": 18,
    "enunciado": "Si el campo DNI de la tabla Opositor es de tipo char(9), ¿cuál es la instrucción SQL para obtener el listado de todos los registros de la tabla Opositor cuyo DNI empieza por 3?",
    "opciones": [
     "SELECT * FROM Opositor WHERE DNI = 3*",
@@ -290,7 +290,7 @@
   },
   {
    "id": "s120",
-   "tema": 23,
+   "tema": 24,
    "enunciado": "Como repositorio de código en su unidad se utiliza Git, y le preguntan, ¿qué comando, de entre los siguientes, muestra una lista de los commits anteriores?",
    "opciones": [
     "git commit",
@@ -305,7 +305,7 @@
   },
   {
    "id": "s1r01",
-   "tema": 21,
+   "tema": 22,
    "enunciado": "Dentro del código de la página web a la que acceden los opositores, se encuentra el siguiente código HTML: <html><body><h1 id=\"titulo\">Primer ejercicio TAI</h1></body></html> ¿Cuál es el código javascript para obtener la cadena \"Primer ejercicio TAI\"?",
    "opciones": [
     "var titulo = document.getElementById(\"titulo\").firstChild.nodeValue;",
@@ -320,7 +320,7 @@
   },
   {
    "id": "s1r02",
-   "tema": 23,
+   "tema": 24,
    "enunciado": "El equipo de proyecto está estudiando varios framework para valorar su utilización. ¿Cuál es el propósito principal del framework de javascript Jest?",
    "opciones": [
     "Testeado de código.",
@@ -335,7 +335,7 @@
   },
   {
    "id": "s1r03",
-   "tema": 21,
+   "tema": 22,
    "enunciado": "Entre los lenguajes contemplados para el nuevo sistema de información se encuentra Python. De entre los siguientes, ¿cuál es un framework para desarrollo web en Python?",
    "opciones": [
     "Django",
@@ -350,7 +350,7 @@
   },
   {
    "id": "s1r04",
-   "tema": 21,
+   "tema": 22,
    "enunciado": "Se ha realizado un vídeo explicativo para los opositores y se ha publicado en una página web. ¿Qué mostrará el siguiente fragmento de código en un navegador que soporte HTML5?: <video width=\"320\" height=\"240\" controls><source src=\"movie.mp4\" type=\"video/mp4\"><source src=\"movie.ogg\" type=\"video/ogg\">No soportado</video>",
    "opciones": [
     "Se mostrarán los dos vídeos \"movie.mp4\" y \"movie.ogg\".",
@@ -365,7 +365,7 @@
   },
   {
    "id": "s1r05",
-   "tema": 22,
+   "tema": 23,
    "enunciado": "Para intentar obtener información de la base de datos de aspirantes, un usuario malintencionado introduce la siguiente cadena en el campo \"Número de opositor\" de un formulario incluido en la página web de inscripciones al proceso: 100 OR 1=1 ¿Qué técnica está utilizando?",
    "opciones": [
     "Denial of Service.",

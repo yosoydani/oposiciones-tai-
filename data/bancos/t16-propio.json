@@ -1,791 +1,791 @@
 {
-  "titulo": "Tema 16 · test",
-  "fuente": "propio",
-  "tema": 16,
-  "convocatoria": null,
-  "minutos": 45,
-  "origen": "Doc «Tema 16. Lenguajes de programación»: test del doc (01-20) y preguntas nuevas sobre su contenido (21-60)",
-  "actualizado": "2026-11-12",
-  "preguntas": [
-    {
-      "id": "01",
-      "tema": 16,
-      "enunciado": "Con 8 bits en complemento a 2 se pueden representar los enteros:",
-      "opciones": [
-        "0 a 255",
-        "−127 a 127",
-        "−128 a 127",
-        "−128 a 128"
-      ],
-      "correcta": 2,
-      "explicacion": "En **complemento a 2** con n bits el rango es **−2ⁿ⁻¹ a 2ⁿ⁻¹ − 1**: con 8 bits, **−128 a 127**, con un solo cero. −127 a 127 es el rango de signo-magnitud y complemento a 1 (que tienen doble cero) y 0 a 255 el de 8 bits sin signo. Truco: hay un negativo más que positivos porque el cero «ocupa» un hueco positivo."
-    },
-    {
-      "id": "02",
-      "tema": 16,
-      "enunciado": "En IEEE 754 de simple precisión, el exponente ocupa:",
-      "opciones": [
-        "8 bits",
-        "11 bits",
-        "23 bits",
-        "7 bits"
-      ],
-      "correcta": 0,
-      "explicacion": "La simple precisión (32 bits) reparte **1 bit de signo + 8 de exponente + 23 de mantisa**, con sesgo 127. **11 bits** es el exponente de la **doble** precisión (1 + 11 + 52) y **23 bits** es la mantisa de la simple."
-    },
-    {
-      "id": "03",
-      "tema": 16,
-      "enunciado": "En UTF-8 un carácter ocupa:",
-      "opciones": [
-        "Siempre 1 byte",
-        "Siempre 2 bytes",
-        "Siempre 4 bytes",
-        "Entre 1 y 4 bytes"
-      ],
-      "correcta": 3,
-      "explicacion": "**UTF-8** es de **longitud variable**: **1 byte** para los caracteres ASCII y **hasta 4 bytes** para el resto de Unicode, lo que lo hace compatible con ASCII. Siempre 4 bytes es **UTF-32**, y UTF-16 usa 2 o 4 bytes."
-    },
-    {
-      "id": "04",
-      "tema": 16,
-      "enunciado": "En Java, si `a` y `b` son `int` con valores 7 y 2, `a / b` vale:",
-      "opciones": [
-        "3.5",
-        "3",
-        "4",
-        "1"
-      ],
-      "correcta": 1,
-      "explicacion": "Entre dos enteros, `/` hace **división entera** y **trunca hacia 0**: 7 / 2 = **3**. Para obtener 3.5 habría que convertir uno de los operandos a real (`7 / 2.0`). 1 es el resto (`7 % 2`)."
-    },
-    {
-      "id": "05",
-      "tema": 16,
-      "enunciado": "Tras ejecutar `int i = 5; int j = i++;` los valores son:",
-      "opciones": [
-        "j = 5, i = 6",
-        "j = 6, i = 6",
-        "j = 5, i = 5",
-        "j = 6, i = 5"
-      ],
-      "correcta": 0,
-      "explicacion": "El **postincremento** `i++` **devuelve el valor antiguo** (5, que se asigna a j) y **después incrementa** i a 6. Con el preincremento `++i` ambos valdrían 6. Truco: si el `++` va detrás, el incremento llega «después»."
-    },
-    {
-      "id": "06",
-      "tema": 16,
-      "enunciado": "En la expresión `A && B` con evaluación en cortocircuito:",
-      "opciones": [
-        "Siempre se evalúan A y B",
-        "Si A es verdadera, B no se evalúa",
-        "Si A es falsa, B no se evalúa",
-        "Se evalúa primero B"
-      ],
-      "correcta": 2,
-      "explicacion": "Con **cortocircuito**, si **A es falsa** el AND ya es falso y **B no se evalúa**. Si A es verdadera, hay que evaluar B para conocer el resultado. En `||` ocurre al revés: si A es verdadera, B no se evalúa."
-    },
-    {
-      "id": "07",
-      "tema": 16,
-      "enunciado": "¿Qué bucle ejecuta su cuerpo al menos una vez?",
-      "opciones": [
-        "`while`",
-        "`do...while`",
-        "`for`",
-        "`for-each`"
-      ],
-      "correcta": 1,
-      "explicacion": "**`do...while`** comprueba la condición **al final** (postest), así que el cuerpo se ejecuta **al menos una vez**. `while`, `for` y `for-each` comprueban **al principio** y pueden no ejecutarse nunca. Por eso `do...while` es el típico de menús y validación de entradas."
-    },
-    {
-      "id": "08",
-      "tema": 16,
-      "enunciado": "¿Cuántas veces se ejecuta el cuerpo de `for (i = 0; i < 10; i += 3)`?",
-      "opciones": [
-        "3",
-        "10",
-        "5",
-        "4"
-      ],
-      "correcta": 3,
-      "explicacion": "i toma los valores **0, 3, 6 y 9** (con 12 ya no se cumple i < 10): **4 iteraciones**. Con la fórmula, ⌈(10 − 0) / 3⌉ = ⌈3,33⌉ = 4. El 3 sale de olvidar la iteración con i = 0."
-    },
-    {
-      "id": "09",
-      "tema": 16,
-      "enunciado": "En C, si un `case` de un `switch` no termina en `break`:",
-      "opciones": [
-        "La ejecución continúa en el caso siguiente",
-        "Da error de compilación",
-        "Sale del `switch`",
-        "Vuelve al primer `case`"
-      ],
-      "correcta": 0,
-      "explicacion": "Sin `break` se produce el ***fall-through***: la ejecución **continúa con las instrucciones del caso siguiente**. Es legal en C, C++ y Java, y se usa a propósito para agrupar casos (como `case 6: case 7:`). C#, en cambio, prohíbe el *fall-through* implícito entre casos con instrucciones."
-    },
-    {
-      "id": "10",
-      "tema": 16,
-      "enunciado": "Una recursividad es «de cola» cuando:",
-      "opciones": [
-        "Hay dos llamadas recursivas",
-        "La función A llama a B y B a A",
-        "La llamada recursiva es la última operación",
-        "No tiene caso base"
-      ],
-      "correcta": 2,
-      "explicacion": "En la **recursividad de cola** la **llamada recursiva es la última operación** y no queda nada pendiente tras ella, así que el compilador puede convertirla en un bucle sin hacer crecer la pila. Dos llamadas es recursividad **múltiple** y A ↔ B es **indirecta o mutua**. Sin caso base solo hay desbordamiento de pila."
-    },
-    {
-      "id": "11",
-      "tema": 16,
-      "enunciado": "Según el teorema de Böhm-Jacopini, basta con estas estructuras de control:",
-      "opciones": [
-        "Secuencia, `goto` e iteración",
-        "Secuencia, selección e iteración",
-        "Selección, recursividad y excepciones",
-        "Iteración y recursividad"
-      ],
-      "correcta": 1,
-      "explicacion": "El **teorema de Böhm-Jacopini (1966)** demuestra que todo programa con una entrada y una salida puede escribirse con **secuencia, selección e iteración**. Es la base de la programación estructurada, que prescinde precisamente del `goto` (Dijkstra, 1968)."
-    },
-    {
-      "id": "12",
-      "tema": 16,
-      "enunciado": "En Java el paso de parámetros es:",
-      "opciones": [
-        "Por referencia para objetos y por valor para primitivos",
-        "Siempre por referencia",
-        "Por nombre",
-        "Siempre por valor"
-      ],
-      "correcta": 3,
-      "explicacion": "**Java pasa siempre por valor**. Con objetos se copia **el valor de la referencia**: el método puede cambiar el estado del objeto, pero no hacer que la variable del llamante apunte a otro. Por eso «por referencia para objetos» es el error típico. El paso por nombre es de ALGOL 60."
-    },
-    {
-      "id": "13",
-      "tema": 16,
-      "enunciado": "En C, para que una función modifique una variable del llamante se le pasa:",
-      "opciones": [
-        "Un puntero a la variable",
-        "La variable con `var`",
-        "La variable con `ref`",
-        "No es posible"
-      ],
-      "correcta": 0,
-      "explicacion": "**C solo pasa por valor**; el paso por referencia se **simula con un puntero**: se llama con `f(&x)` y dentro se modifica `*p`. `var` es la forma de Pascal y `ref` la de C#."
-    },
-    {
-      "id": "14",
-      "tema": 16,
-      "enunciado": "Los parámetros formales son:",
-      "opciones": [
-        "Los valores que se pasan en la llamada",
-        "Los declarados en la definición del subprograma",
-        "Las variables globales",
-        "Los valores devueltos"
-      ],
-      "correcta": 1,
-      "explicacion": "Los **parámetros formales** son los **declarados en la definición** del subprograma (`int suma(int a, int b)`). Los valores o variables que se pasan **en la llamada** son los **parámetros reales**, actuales o argumentos (`suma(x, 3)`)."
-    },
-    {
-      "id": "15",
-      "tema": 16,
-      "enunciado": "En C, `int m[3][4]` empieza en la dirección 1000 y cada `int` ocupa 4 bytes. La dirección de `m[2][1]` es:",
-      "opciones": [
-        "1024",
-        "1028",
-        "1036",
-        "1009"
-      ],
-      "correcta": 2,
-      "explicacion": "C almacena las matrices **por filas**: dir = base + (i · C + j) · t = 1000 + (2 · 4 + 1) · 4 = 1000 + 36 = **1036**. 1009 sale de olvidar multiplicar por el tamaño del `int`, y 1028 de usar el número de filas en lugar del de columnas: 1000 + (2 · 3 + 1) · 4."
-    },
-    {
-      "id": "16",
-      "tema": 16,
-      "enunciado": "¿Qué lenguaje almacena las matrices por columnas (*column-major*)?",
-      "opciones": [
-        "C",
-        "Pascal",
-        "C++",
-        "Fortran"
-      ],
-      "correcta": 3,
-      "explicacion": "**Fortran** (igual que MATLAB y R) guarda las matrices **por columnas**. **C, C++ y Pascal** las guardan **por filas** (*row-major*). En Java, una matriz es un vector de vectores."
-    },
-    {
-      "id": "17",
-      "tema": 16,
-      "enunciado": "Un registro se caracteriza por:",
-      "opciones": [
-        "Agrupar campos heterogéneos accesibles por nombre",
-        "Agrupar elementos homogéneos accesibles por índice",
-        "Ser siempre dinámico",
-        "No poder formar vectores"
-      ],
-      "correcta": 0,
-      "explicacion": "Un **registro** (`struct`, `record`) agrupa **campos de distinto tipo** a los que se accede por **nombre** (`e.nombre`). Elementos homogéneos accesibles por índice es la definición de **vector**. Los registros pueden ser estáticos y formar vectores de registros (`struct Empleado plantilla[100]`)."
-    },
-    {
-      "id": "18",
-      "tema": 16,
-      "enunciado": "La búsqueda binaria en un vector de n elementos:",
-      "opciones": [
-        "Tiene coste O(n) y no exige orden",
-        "Tiene coste O(log n) y exige vector ordenado",
-        "Tiene coste O(n²)",
-        "Tiene coste O(1)"
-      ],
-      "correcta": 1,
-      "explicacion": "La **búsqueda binaria** divide el intervalo a la mitad en cada paso, con coste **O(log n)**, pero **exige que el vector esté ordenado**. O(n) sin exigir orden corresponde a la **búsqueda secuencial**. Con un millón de elementos bastan unas 20 comparaciones."
-    },
-    {
-      "id": "19",
-      "tema": 16,
-      "enunciado": "El orden de las divisiones de un programa COBOL es:",
-      "opciones": [
-        "DATA, IDENTIFICATION, PROCEDURE, ENVIRONMENT",
-        "ENVIRONMENT, IDENTIFICATION, DATA, PROCEDURE",
-        "IDENTIFICATION, ENVIRONMENT, DATA, PROCEDURE",
-        "IDENTIFICATION, DATA, ENVIRONMENT, PROCEDURE"
-      ],
-      "correcta": 2,
-      "explicacion": "Un programa COBOL tiene cuatro divisiones en este orden: **IDENTIFICATION, ENVIRONMENT, DATA y PROCEDURE**. Truco: «quién soy, dónde corro, qué datos uso y qué hago» (IEDP)."
-    },
-    {
-      "id": "20",
-      "tema": 16,
-      "enunciado": "En Java, `-7 % 3` vale:",
-      "opciones": [
-        "2",
-        "1",
-        "−2",
-        "−1"
-      ],
-      "correcta": 3,
-      "explicacion": "En Java y C el resto toma el **signo del dividendo**: −7 = 3 · (−2) + (−1), así que **−7 % 3 = −1**. En **Python** valdría **2**, porque allí el resto toma el signo del divisor. Es un dato muy preguntado por esa diferencia."
-    },
-    {
-      "id": "21",
-      "tema": 16,
-      "enunciado": "¿Qué lenguaje es el representante clásico del paradigma lógico, basado en hechos y reglas a partir de los cuales el motor deduce?",
-      "opciones": [
-        "Haskell",
-        "Smalltalk",
-        "Prolog",
-        "COBOL"
-      ],
-      "correcta": 2,
-      "explicacion": "**Prolog** es el lenguaje del **paradigma lógico**: se escriben **hechos y reglas** y el motor de inferencia deduce las respuestas. **Haskell** es funcional, **Smalltalk** orientado a objetos y **COBOL** imperativo. Lógico y funcional son las dos ramas del paradigma declarativo."
-    },
-    {
-      "id": "22",
-      "tema": 16,
-      "enunciado": "¿Cuál fue el primer lenguaje de alto nivel de uso extendido, creado por J. Backus en IBM en 1957 para el cálculo científico?",
-      "opciones": [
-        "FORTRAN",
-        "COBOL",
-        "LISP",
-        "ALGOL 60"
-      ],
-      "correcta": 0,
-      "explicacion": "**FORTRAN** (*FORmula TRANslation*, 1957, John Backus en IBM) fue el primer lenguaje de alto nivel extendido, orientado al **cálculo científico**. **LISP** (1958, McCarthy) es funcional, **COBOL** (1959, CODASYL) es de gestión y **ALGOL 60** introdujo los bloques y la notación BNF."
-    },
-    {
-      "id": "23",
-      "tema": 16,
-      "enunciado": "El lenguaje C++, concebido inicialmente como «C con clases», fue creado por:",
-      "opciones": [
-        "Bjarne Stroustrup",
-        "Dennis Ritchie",
-        "Niklaus Wirth",
-        "James Gosling"
-      ],
-      "correcta": 0,
-      "explicacion": "**C++** es obra de **Bjarne Stroustrup**. **Dennis Ritchie** creó C (1972) en Bell Labs, **Niklaus Wirth** creó Pascal (1970) y **James Gosling** creó Java (1995) en Sun."
-    },
-    {
-      "id": "24",
-      "tema": 16,
-      "enunciado": "Señale la respuesta INCORRECTA sobre compiladores e intérpretes:",
-      "opciones": [
-        "Un programa compilado suele ejecutarse más rápido que uno interpretado",
-        "Un compilador detecta los errores de sintaxis antes de la ejecución",
-        "Un compilador JIT genera código nativo en tiempo de ejecución",
-        "Un intérprete traduce todo el programa antes de empezar a ejecutarlo"
-      ],
-      "correcta": 3,
-      "explicacion": "Es falso: el **intérprete** traduce y ejecuta **instrucción a instrucción**; traducir todo antes de ejecutar es lo que hace el **compilador**. Las demás son ciertas: lo compilado es más rápido, los errores sintácticos se detectan en compilación y el **JIT** compila a código nativo durante la ejecución."
-    },
-    {
-      "id": "25",
-      "tema": 16,
-      "enunciado": "La fase del compilador que divide el código fuente en unidades mínimas (tokens), como palabras clave, identificadores y literales, es el análisis:",
-      "opciones": [
-        "Léxico",
-        "Sintáctico",
-        "Semántico",
-        "De optimización"
-      ],
-      "correcta": 0,
-      "explicacion": "El **análisis léxico** lee los caracteres y forma **tokens**. Después, el **sintáctico** comprueba la estructura según la gramática y construye el árbol, y el **semántico** verifica los tipos. La optimización actúa sobre el código intermedio."
-    },
-    {
-      "id": "26",
-      "tema": 16,
-      "enunciado": "En la plataforma .NET, el código fuente se compila a:",
-      "opciones": [
-        "Bytecode, que ejecuta la JVM",
-        "CIL, que ejecuta el CLR",
-        "Código máquina nativo, sin máquina virtual",
-        "DEX, que ejecuta ART"
-      ],
-      "correcta": 1,
-      "explicacion": "En .NET se compila a **CIL** (*Common Intermediate Language*), que ejecuta el **CLR** con compilación **JIT**. El **bytecode y la JVM** son la solución equivalente de **Java**, y DEX/ART pertenecen a Android. Ambas plataformas son soluciones híbridas entre compilación e interpretación."
-    },
-    {
-      "id": "27",
-      "tema": 16,
-      "enunciado": "Python se considera un lenguaje de tipado:",
-      "opciones": [
-        "Estático y fuerte",
-        "Dinámico y débil",
-        "Dinámico y fuerte",
-        "Estático y débil"
-      ],
-      "correcta": 2,
-      "explicacion": "Python comprueba los tipos **en ejecución** (**dinámico**) pero **no los mezcla implícitamente** (**fuerte**): `'5' + 1` lanza `TypeError`. Estático o dinámico indica **cuándo** se comprueba el tipo; fuerte o débil, si hay **conversiones implícitas**. JavaScript es dinámico y débil."
-    },
-    {
-      "id": "28",
-      "tema": 16,
-      "enunciado": "En JavaScript, ¿qué valores producen las expresiones `'5' + 1` y `'5' - 1`?",
-      "opciones": [
-        "6 y 4",
-        "'51' y '41'",
-        "6 y '4'",
-        "'51' y 4"
-      ],
-      "correcta": 3,
-      "explicacion": "JavaScript tiene **tipado débil**: con `+` y una cadena, **concatena** (`'5' + 1` = **'51'**), pero `-` solo es aritmético, así que convierte la cadena en número (`'5' - 1` = **4**). Es el ejemplo clásico de conversiones implícitas. En Python, la primera expresión daría `TypeError`."
-    },
-    {
-      "id": "29",
-      "tema": 16,
-      "enunciado": "Con 8 bits en complemento a 2, el número −6 se representa como:",
-      "opciones": [
-        "11111001",
-        "11111010",
-        "10000110",
-        "00000110"
-      ],
-      "correcta": 1,
-      "explicacion": "+6 = `00000110`; se **invierten los bits** (`11111001`) y se **suma 1**: **`11111010`**. `11111001` es −6 en **complemento a 1** (sin sumar 1), `10000110` es −6 en **signo-magnitud** y `00000110` es +6."
-    },
-    {
-      "id": "30",
-      "tema": 16,
-      "enunciado": "¿Cuál de las siguientes representaciones de enteros con signo tiene un único cero?",
-      "opciones": [
-        "Signo-magnitud",
-        "Complemento a 1",
-        "Ninguna: todas tienen +0 y −0",
-        "Complemento a 2"
-      ],
-      "correcta": 3,
-      "explicacion": "El **complemento a 2** tiene **un solo cero**, y por eso gana un valor negativo más (−128 a 127 con 8 bits) y es la representación que usan los ordenadores. **Signo-magnitud** y **complemento a 1** tienen **doble cero** (+0 y −0)."
-    },
-    {
-      "id": "31",
-      "tema": 16,
-      "enunciado": "En IEEE 754 de doble precisión (64 bits), el sesgo del exponente es:",
-      "opciones": [
-        "127",
-        "1024",
-        "1023",
-        "2047"
-      ],
-      "correcta": 2,
-      "explicacion": "La doble precisión usa **11 bits de exponente** con **sesgo 1023** (2¹⁰ − 1) y 52 bits de mantisa. **127** es el sesgo de la **simple** precisión (8 bits de exponente). 2047 es el valor máximo del exponente (todo a 1), reservado para infinito y NaN."
-    },
-    {
-      "id": "32",
-      "tema": 16,
-      "enunciado": "¿Por qué en la mayoría de los lenguajes `0.1 + 0.2 == 0.3` es falso?",
-      "opciones": [
-        "Porque 0,1 no tiene representación exacta en binario y se acumula un error de redondeo",
-        "Porque `==` compara las referencias de los objetos y no su valor",
-        "Porque la suma de dos reales se trunca a un número entero",
-        "Porque los literales reales se almacenan como cadenas de texto"
-      ],
-      "correcta": 0,
-      "explicacion": "En **coma flotante (IEEE 754)**, **0,1 no tiene representación binaria exacta**, y la suma da un valor ligeramente distinto de 0,3. Por eso no se deben comparar reales con `==` y para importes se usan tipos decimales (`BigDecimal` en Java, `DECIMAL` en SQL). Comparar referencias es lo que pasa con objetos `String` en Java, no con reales."
-    },
-    {
-      "id": "33",
-      "tema": 16,
-      "enunciado": "En coma flotante IEEE 754, un valor con el exponente con todos los bits a 1 y la mantisa distinta de 0 representa:",
-      "opciones": [
-        "Infinito",
-        "Un número subnormal",
-        "Cero",
-        "NaN (*Not a Number*)"
-      ],
-      "correcta": 3,
-      "explicacion": "Exponente todo a 1 con **mantisa ≠ 0** es **NaN**; con **mantisa 0** es **±infinito**. Los **subnormales** tienen exponente 0 y mantisa ≠ 0, y el **cero** tiene exponente y mantisa a 0."
-    },
-    {
-      "id": "34",
-      "tema": 16,
-      "enunciado": "¿Cuántos bits utiliza el código ASCII estándar?",
-      "opciones": [
-        "8",
-        "7",
-        "16",
-        "Entre 8 y 32"
-      ],
-      "correcta": 1,
-      "explicacion": "**ASCII** usa **7 bits** (128 caracteres). Las extensiones de 8 bits, como ISO-8859-1 o ISO-8859-15 (que incluye €), son posteriores. 16 bits es la unidad de **UTF-16** y entre 8 y 32 bits es lo que ocupa un carácter en UTF-8."
-    },
-    {
-      "id": "35",
-      "tema": 16,
-      "enunciado": "En Java, ¿qué se obtiene al evaluar `Integer.MAX_VALUE + 1`?",
-      "opciones": [
-        "Una excepción `ArithmeticException`",
-        "`Integer.MIN_VALUE` (−2.147.483.648), sin ningún error",
-        "Un valor `long` igual a 2.147.483.648",
-        "`Integer.MAX_VALUE`, porque el resultado se satura"
-      ],
-      "correcta": 1,
-      "explicacion": "Es un **desbordamiento (overflow)**: en complemento a 2 de 32 bits, sumar 1 al máximo «da la vuelta» al **mínimo**, `Integer.MIN_VALUE`, y Java **no lanza ningún error**. No hay promoción automática a `long` ni saturación. `ArithmeticException` solo aparece, por ejemplo, al dividir un entero entre 0."
-    },
-    {
-      "id": "36",
-      "tema": 16,
-      "enunciado": "Según las leyes de De Morgan, NOT (A AND B) es equivalente a:",
-      "opciones": [
-        "(NOT A) AND (NOT B)",
-        "NOT A AND B",
-        "A OR B",
-        "(NOT A) OR (NOT B)"
-      ],
-      "correcta": 3,
-      "explicacion": "Por **De Morgan**, **NOT (A AND B) = (NOT A) OR (NOT B)**, y NOT (A OR B) = (NOT A) AND (NOT B). Truco: al negar el paréntesis, se niega cada operando y **el AND se cambia por OR** (y viceversa)."
-    },
-    {
-      "id": "37",
-      "tema": 16,
-      "enunciado": "La operación lógica XOR (o exclusivo) entre A y B es verdadera cuando:",
-      "opciones": [
-        "Los dos operandos son verdaderos",
-        "Exactamente uno de los dos operandos es verdadero",
-        "Al menos uno de los dos operandos es verdadero",
-        "Los dos operandos son falsos"
-      ],
-      "correcta": 1,
-      "explicacion": "**XOR** es verdadero **solo si los operandos son distintos**: uno verdadero y el otro falso. «Al menos uno» es el **OR**, que también es verdadero con los dos verdaderos, justo el caso en que XOR es falso. En C y Java, el XOR de bits es el operador `^`."
-    },
-    {
-      "id": "38",
-      "tema": 16,
-      "enunciado": "En Java, ¿cuál es el valor de `r` tras ejecutar `int r = 10 - 4 - 3 * 2 % 4;`?",
-      "opciones": [
-        "0",
-        "2",
-        "4",
-        "6"
-      ],
-      "correcta": 2,
-      "explicacion": "Primero los multiplicativos, de izquierda a derecha: `3 * 2` = 6 y `6 % 4` = 2. Después las restas, asociativas por la izquierda: (10 − 4) − 2 = **4**. 0 saldría de restar 3 · 2 sin hacer el `%`, y 6 de calcular solo 10 − 4."
-    },
-    {
-      "id": "39",
-      "tema": 16,
-      "enunciado": "¿Cuánto valen en Java las expresiones `9 & 5` y `9 | 5`?",
-      "opciones": [
-        "13 y 1",
-        "0 y 14",
-        "1 y 13",
-        "1 y 12"
-      ],
-      "correcta": 2,
-      "explicacion": "En binario 9 = `1001` y 5 = `0101`. El **AND de bits** solo deja los bits comunes: `0001` = **1**. El **OR de bits** deja los que están en cualquiera: `1101` = **13**. Invertir los resultados es el error típico."
-    },
-    {
-      "id": "40",
-      "tema": 16,
-      "enunciado": "En JavaScript, la diferencia entre `==` y `===` es que:",
-      "opciones": [
-        "`==` compara sin hacer conversiones de tipo, y `===` convierte antes de comparar",
-        "`===` compara sin hacer conversiones de tipo, y `==` convierte antes de comparar",
-        "`===` compara solo referencias de objetos, y `==` compara valores",
-        "Ninguna: son sinónimos desde ECMAScript 6"
-      ],
-      "correcta": 1,
-      "explicacion": "**`===`** es la **igualdad estricta**: exige el mismo tipo y valor, sin conversiones (`'5' === 5` es falso). **`==`** aplica **conversiones implícitas** antes de comparar (`'5' == 5` es verdadero). No son sinónimos en ninguna versión de ECMAScript."
-    },
-    {
-      "id": "41",
-      "tema": 16,
-      "enunciado": "En Java, para comprobar si dos objetos `String` tienen el mismo contenido se debe usar:",
-      "opciones": [
-        "El operador `==`",
-        "El operador `===`",
-        "El método `equals()`",
-        "El método `hashCode()` de uno de ellos"
-      ],
-      "correcta": 2,
-      "explicacion": "Con objetos, **`==` compara referencias** (si son el mismo objeto), no el contenido; para comparar el texto se usa **`equals()`**. `===` no existe en Java. Que dos cadenas tengan el mismo `hashCode()` no garantiza que sean iguales."
-    },
-    {
-      "id": "42",
-      "tema": 16,
-      "enunciado": "En la instrucción `if (a) if (b) x(); else y();`, ¿a qué `if` pertenece el `else`?",
-      "opciones": [
-        "Al `if` más externo, el de `a`",
-        "Al `if` más cercano, el de `b`",
-        "A los dos `if` a la vez",
-        "A ninguno: es un error de compilación"
-      ],
-      "correcta": 1,
-      "explicacion": "Es el problema del **else colgante** (*dangling else*): por regla, el `else` se asocia al **`if` más cercano** que no tenga ya `else`, aquí el de `b`. Para asociarlo al de `a` hay que usar llaves. Es código válido, no un error."
-    },
-    {
-      "id": "43",
-      "tema": 16,
-      "enunciado": "En C, ¿qué ocurre con la instrucción `if (x = 5) { ... }`?",
-      "opciones": [
-        "Compara x con 5 y entra solo si son iguales",
-        "Produce siempre un error de compilación",
-        "Asigna 5 a x y la condición es siempre verdadera",
-        "Asigna 5 a x y la condición es siempre falsa"
-      ],
-      "correcta": 2,
-      "explicacion": "En C, `=` es **asignación**: guarda 5 en x y la expresión vale 5, que es distinto de 0 y por tanto **verdadero**: siempre entra. Para comparar hay que usar **`==`**. El compilador puede avisar, pero es código válido."
-    },
-    {
-      "id": "44",
-      "tema": 16,
-      "enunciado": "En Pascal, el bucle `repeat ... until C`:",
-      "opciones": [
-        "Repite el cuerpo hasta que C sea verdadera y lo ejecuta al menos una vez",
-        "Repite el cuerpo mientras C sea verdadera y puede no ejecutarlo nunca",
-        "Repite el cuerpo mientras C sea verdadera y lo ejecuta al menos una vez",
-        "Comprueba C al principio y repite hasta que sea falsa"
-      ],
-      "correcta": 0,
-      "explicacion": "`repeat ... until C` es **postest** (al menos una ejecución) y repite **hasta que C sea verdadera**, es decir, mientras sea falsa. `do ... while (C)` de C y Java también es postest, pero con la condición **opuesta**: repite **mientras** C sea verdadera. Es el detalle que más se confunde."
-    },
-    {
-      "id": "45",
-      "tema": 16,
-      "enunciado": "En un bucle que lee datos de entrada, el valor especial que indica que no hay más datos (por ejemplo, un −1) se llama:",
-      "opciones": [
-        "Centinela",
-        "Acumulador",
-        "Contador",
-        "Bandera o interruptor"
-      ],
-      "correcta": 0,
-      "explicacion": "El **centinela** es un valor especial que **marca el final de la entrada**. El **acumulador** va sumando o multiplicando valores, el **contador** se incrementa en una cantidad fija y la **bandera** es una variable lógica que indica si ha ocurrido algo."
-    },
-    {
-      "id": "46",
-      "tema": 16,
-      "enunciado": "Si el caso base de una función recursiva nunca se alcanza, en Java se produce normalmente:",
-      "opciones": [
-        "Una excepción `ArrayIndexOutOfBoundsException`",
-        "Un bucle infinito que no consume memoria",
-        "Un error de compilación",
-        "Un desbordamiento de pila (`StackOverflowError`)"
-      ],
-      "correcta": 3,
-      "explicacion": "Cada llamada apila un **registro de activación** (parámetros, locales, dirección de retorno); sin caso base la pila crece hasta agotarse: **`StackOverflowError`**. A diferencia de un bucle infinito, la recursión infinita sí consume memoria. El compilador no detecta este error."
-    },
-    {
-      "id": "47",
-      "tema": 16,
-      "enunciado": "¿Qué valor devuelve `g(48, 18)` con la siguiente función? `int g(int a, int b) { if (b == 0) return a; return g(b, a % b); }`",
-      "opciones": [
-        "12",
-        "6",
-        "18",
-        "2"
-      ],
-      "correcta": 1,
-      "explicacion": "Traza: g(48, 18) → g(18, 48 % 18 = 12) → g(12, 18 % 12 = 6) → g(6, 12 % 6 = 0) → devuelve **6**. Es el **algoritmo de Euclides** del máximo común divisor, y además es recursividad **de cola**. 12 es el valor de b en la segunda llamada, no el resultado."
-    },
-    {
-      "id": "48",
-      "tema": 16,
-      "enunciado": "La versión recursiva ingenua de Fibonacci, `fib(n) = fib(n − 1) + fib(n − 2)`, tiene un coste:",
-      "opciones": [
-        "Exponencial; con memoización o con una versión iterativa pasa a ser lineal",
-        "Lineal, igual que la versión iterativa",
-        "Logarítmico, porque divide el problema en cada llamada",
-        "Cuadrático; con memoización pasa a ser logarítmico"
-      ],
-      "correcta": 0,
-      "explicacion": "Cada llamada genera **dos** llamadas (recursividad **múltiple**) y se recalculan los mismos valores una y otra vez: coste **exponencial**. Con **memoización** (programación dinámica) o con un bucle, cada valor se calcula una vez: coste **lineal**. No divide el problema a la mitad, así que no es logarítmico."
-    },
-    {
-      "id": "49",
-      "tema": 16,
-      "enunciado": "Respecto a la diferencia entre procedimiento y función, es correcto que:",
-      "opciones": [
-        "La función devuelve un valor y se invoca dentro de una expresión",
-        "El procedimiento devuelve un valor y se invoca dentro de una expresión",
-        "La función no puede recibir parámetros",
-        "El procedimiento no puede modificar ningún parámetro"
-      ],
-      "correcta": 0,
-      "explicacion": "La **función** devuelve **un valor** (con `return`) y se usa **dentro de una expresión** (`x = raiz(16) + 1`). El **procedimiento** no devuelve valor y se llama como instrucción independiente, aunque puede devolver resultados mediante **parámetros de salida**. En C y Java, un procedimiento es una función `void`."
-    },
-    {
-      "id": "50",
-      "tema": 16,
-      "enunciado": "Señale la respuesta INCORRECTA sobre la sobrecarga de métodos en Java:",
-      "opciones": [
-        "La firma incluye el nombre y el número, orden y tipo de los parámetros",
-        "El lenguaje C no admite la sobrecarga de funciones",
-        "Los métodos sobrecargados comparten el mismo nombre",
-        "Dos métodos pueden sobrecargarse si solo difieren en el tipo de retorno"
-      ],
-      "correcta": 3,
-      "explicacion": "Es falso: en Java **el tipo de retorno no forma parte de la firma**, así que dos métodos que solo difieran en él **no compilan**. La sobrecarga exige una **lista de parámetros distinta**. Las demás afirmaciones son correctas: C no admite sobrecarga, a diferencia de C++, Java y C#."
-    },
-    {
-      "id": "51",
-      "tema": 16,
-      "enunciado": "¿Qué modo de paso de parámetros copia el valor del argumento al entrar en el subprograma y lo copia de vuelta al salir?",
-      "opciones": [
-        "Por referencia",
-        "Por resultado",
-        "Por valor-resultado (copia-restauración)",
-        "Por nombre"
-      ],
-      "correcta": 2,
-      "explicacion": "El paso **por valor-resultado** (copia-restauración) copia al **entrar** y vuelve a copiar al **salir**, así que los cambios se ven al terminar. **Por referencia** se trabaja directamente sobre la variable original, **por resultado** solo se copia a la salida y **por nombre** (ALGOL 60) se pasa la expresión sin evaluar."
-    },
-    {
-      "id": "52",
-      "tema": 16,
-      "enunciado": "En C++, la declaración `void inc(int &x)` indica que el parámetro `x` se pasa:",
-      "opciones": [
-        "Por valor",
-        "Por referencia",
-        "Mediante un puntero, que hay que desreferenciar con `*x`",
-        "Por resultado"
-      ],
-      "correcta": 1,
-      "explicacion": "En C++ el **`&` en la declaración** del parámetro indica **paso por referencia**: `x` es un alias de la variable del llamante y los cambios se ven fuera. Con un puntero se declararía `int *x` y se desreferenciaría con `*x`, como en C. Sin `&` sería paso por valor."
-    },
-    {
-      "id": "53",
-      "tema": 16,
-      "enunciado": "¿Qué valores tienen `a` y `b` tras ejecutar este código en Python? `def f(lista, n): lista.append(4); n = n + 1` y luego `a = [1, 2, 3]; b = 10; f(a, b)`",
-      "opciones": [
-        "a = [1, 2, 3] y b = 10",
-        "a = [1, 2, 3, 4] y b = 11",
-        "a = [1, 2, 3] y b = 11",
-        "a = [1, 2, 3, 4] y b = 10"
-      ],
-      "correcta": 3,
-      "explicacion": "Python pasa **referencias a objetos** (*call by sharing*): `append` **modifica la lista mutable** a la que también apunta `a`, así que el cambio se ve fuera. En cambio, `n = n + 1` crea un **nuevo entero** y solo reasigna la variable local; `b` sigue valiendo **10**."
-    },
-    {
-      "id": "54",
-      "tema": 16,
-      "enunciado": "En C, dada la función `int cuenta(void) { static int n = 0; n++; return n; }`, ¿qué devuelve la tercera llamada a `cuenta()`?",
-      "opciones": [
-        "1",
-        "0",
-        "3",
-        "6"
-      ],
-      "correcta": 2,
-      "explicacion": "Una variable local **`static`** se inicializa una sola vez y **conserva su valor entre llamadas** (está en la zona de datos estáticos, no en la pila): las llamadas devuelven 1, 2 y **3**. Sin `static`, n se crearía de nuevo cada vez y siempre devolvería 1. 6 sería la suma 1 + 2 + 3."
-    },
-    {
-      "id": "55",
-      "tema": 16,
-      "enunciado": "Los criterios de calidad de un diseño modular recomiendan módulos con:",
-      "opciones": [
-        "Baja cohesión y alto acoplamiento",
-        "Alta cohesión y alto acoplamiento",
-        "Baja cohesión y bajo acoplamiento",
-        "Alta cohesión y bajo acoplamiento"
-      ],
-      "correcta": 3,
-      "explicacion": "Se buscan módulos con **alta cohesión** (cada uno hace **una sola cosa**) y **bajo acoplamiento** (**poca dependencia** entre ellos). Así son más fáciles de entender, probar y reutilizar. Truco: «muy unido por dentro, poco atado por fuera»."
-    },
-    {
-      "id": "56",
-      "tema": 16,
-      "enunciado": "¿Qué coste tiene acceder al elemento `v[i]` de un vector?",
-      "opciones": [
-        "O(n), lineal",
-        "O(1), constante",
-        "O(log n), logarítmico",
-        "O(n²), cuadrático"
-      ],
-      "correcta": 1,
-      "explicacion": "Los elementos de un vector están en **posiciones contiguas**, así que la dirección se calcula directamente (base + i · t): **acceso directo O(1)**. O(n) es el coste de una **búsqueda secuencial** y O(log n) el de la **búsqueda binaria**."
-    },
-    {
-      "id": "57",
-      "tema": 16,
-      "enunciado": "¿En cuál de los siguientes lenguajes el primer elemento de un vector tiene, por defecto, el índice 1?",
-      "opciones": [
-        "COBOL",
-        "Java",
-        "C",
-        "Python"
-      ],
-      "correcta": 0,
-      "explicacion": "**COBOL**, como Fortran, MATLAB o Lua, empieza a numerar por **1**. **C, C++, Java, C#, Python y JavaScript** empiezan por **0**. En Pascal el rango de índices lo define el programador (`array[1..10]`)."
-    },
-    {
-      "id": "58",
-      "tema": 16,
-      "enunciado": "En C, si `p` es un puntero a una estructura con un campo `salario`, ¿cómo se accede a ese campo?",
-      "opciones": [
-        "`p.salario`",
-        "`*p.salario`",
-        "`&p.salario`",
-        "`p->salario`"
-      ],
-      "correcta": 3,
-      "explicacion": "Con un puntero a estructura se usa el operador **flecha**: `p->salario`, equivalente a `(*p).salario`. El **punto** (`e.salario`) se usa con la variable de tipo estructura, no con el puntero. `*p.salario` no es válido porque `.` tiene más precedencia que `*`."
-    },
-    {
-      "id": "59",
-      "tema": 16,
-      "enunciado": "Durante la ejecución de un programa, la memoria reservada dinámicamente con `malloc` en C o con `new` en Java se ubica en:",
-      "opciones": [
-        "La pila (stack)",
-        "La zona de código",
-        "El montículo (heap)",
-        "La zona de datos estáticos"
-      ],
-      "correcta": 2,
-      "explicacion": "La **memoria dinámica** (`malloc`, `new`) está en el **montículo (heap)**; en Java la libera el recolector de basura. La **pila** guarda los registros de activación (locales, parámetros, dirección de retorno), la zona de **código** las instrucciones y la de **datos estáticos** las globales y `static`."
-    },
-    {
-      "id": "60",
-      "tema": 16,
-      "enunciado": "En Python, los bloques de código (por ejemplo, el cuerpo de un `if` o de una función) se delimitan mediante:",
-      "opciones": [
-        "El sangrado (indentación)",
-        "Llaves `{ }`",
-        "Las palabras `begin` y `end`",
-        "Punto y coma al final del bloque"
-      ],
-      "correcta": 0,
-      "explicacion": "En Python los bloques se marcan con el **sangrado**, que es obligatorio y forma parte de la sintaxis. Las **llaves** son propias de C, Java o JavaScript y **`begin ... end`** de Pascal. Por convenio (PEP 8) se usan 4 espacios por nivel."
-    }
-  ]
+ "titulo": "Tema 16 · test",
+ "fuente": "propio",
+ "tema": 16,
+ "convocatoria": null,
+ "minutos": 45,
+ "origen": "Doc «Tema 15. Modelado de datos y diseño de bases de datos»: test del doc (01-20) y preguntas nuevas sobre su contenido (21-60)",
+ "actualizado": "2026-11-12",
+ "preguntas": [
+  {
+   "id": "01",
+   "tema": 16,
+   "enunciado": "¿Quién propuso el modelo Entidad/Relación y en qué año?",
+   "opciones": [
+    "E. F. Codd, 1970",
+    "P. P. Chen, 1976",
+    "R. Fagin, 1977",
+    "C. J. Date, 1981"
+   ],
+   "correcta": 1,
+   "explicacion": "El modelo **Entidad/Relación** lo propuso **Peter P. Chen en 1976** en *ACM TODS*. **Codd** propuso en **1970** el modelo **relacional**, y Fagin es el autor de la 4FN (1977). Truco: primero llegó el relacional (1970) y seis años después el E/R para diseñar sobre él."
+  },
+  {
+   "id": "02",
+   "tema": 16,
+   "enunciado": "En la notación de Chen, una entidad débil se representa con:",
+   "opciones": [
+    "Un rombo doble",
+    "Una elipse discontinua",
+    "Un rectángulo doble",
+    "Un triángulo"
+   ],
+   "correcta": 2,
+   "explicacion": "La **entidad débil** se dibuja con un **rectángulo doble**. El **rombo doble** es la relación que la identifica, la **elipse discontinua** un atributo derivado y el **triángulo** la jerarquía de generalización. Truco: la débil «necesita refuerzo», de ahí el doble trazo."
+  },
+  {
+   "id": "03",
+   "tema": 16,
+   "enunciado": "En la arquitectura ANSI/SPARC, el nivel del que puede haber varios esquemas es el:",
+   "opciones": [
+    "Externo",
+    "Conceptual",
+    "Interno",
+    "Físico"
+   ],
+   "correcta": 0,
+   "explicacion": "Del nivel **externo** hay **un esquema por usuario o aplicación** (vistas), así que puede haber varios. Los niveles **conceptual** e **interno** (este último también llamado físico) son **únicos** para toda la BD."
+  },
+  {
+   "id": "04",
+   "tema": 16,
+   "enunciado": "Poder crear un índice sin modificar el esquema conceptual es un ejemplo de:",
+   "opciones": [
+    "Independencia lógica",
+    "Integridad referencial",
+    "Independencia de la distribución",
+    "Independencia física"
+   ],
+   "correcta": 3,
+   "explicacion": "Un índice pertenece al **nivel interno**; cambiarlo sin afectar al conceptual es **independencia física**. La **independencia lógica** se refiere a cambios del esquema conceptual que no afectan a los externos. La independencia de la distribución es otra de las reglas de Codd (la 11)."
+  },
+  {
+   "id": "05",
+   "tema": 16,
+   "enunciado": "Al pasar al modelo relacional una relación N:M entre dos entidades:",
+   "opciones": [
+    "Se propaga la clave del lado N al lado M",
+    "Se crea una tabla nueva con las claves de ambas entidades",
+    "Se fusionan ambas entidades en una tabla",
+    "No se representa"
+   ],
+   "correcta": 1,
+   "explicacion": "Toda relación **N:M** genera **siempre una tabla nueva** con las PK de ambas entidades como FK; su clave es la combinación de ambas y en ella van los atributos de la relación. Propagar una clave solo sirve para las 1:N, y fusionar tablas es una opción de algunas 1:1."
+  },
+  {
+   "id": "06",
+   "tema": 16,
+   "enunciado": "En una relación 1:N entre DEPARTAMENTO (1) y EMPLEADO (N), la clave ajena se coloca en:",
+   "opciones": [
+    "DEPARTAMENTO",
+    "Una tabla intermedia obligatoria",
+    "EMPLEADO",
+    "Ambas tablas"
+   ],
+   "correcta": 2,
+   "explicacion": "En una **1:N** la PK del lado **1** (DEPARTAMENTO) pasa como **FK al lado N** (EMPLEADO), y no se crea tabla nueva. Ponerla en DEPARTAMENTO obligaría a guardar varios empleados en una celda, lo que viola la 1FN. Truco: la FK «viaja hacia los muchos»."
+  },
+  {
+   "id": "07",
+   "tema": 16,
+   "enunciado": "Un atributo multivaluado se transforma en el modelo relacional en:",
+   "opciones": [
+    "Una tabla nueva con la clave de la entidad y el atributo",
+    "Varias columnas en la misma tabla",
+    "Una vista",
+    "Un índice único"
+   ],
+   "correcta": 0,
+   "explicacion": "La **1FN** exige valores atómicos, así que el multivaluado (p. ej., teléfonos) va a una **tabla nueva** con la **PK de la entidad + el atributo**, que juntos forman la clave. Varias columnas (telefono1, telefono2…) es un grupo repetitivo que limita el número de valores. Una vista o un índice no almacenan datos nuevos."
+  },
+  {
+   "id": "08",
+   "tema": 16,
+   "enunciado": "La regla de integridad de entidad establece que:",
+   "opciones": [
+    "Toda clave ajena debe existir en la tabla referenciada",
+    "Ningún atributo de la clave primaria puede ser nulo",
+    "No puede haber atributos derivados",
+    "Toda entidad debe participar en una relación"
+   ],
+   "correcta": 1,
+   "explicacion": "La **integridad de entidad** exige que **ningún atributo de la clave primaria sea nulo**. Que la clave ajena exista en la tabla referenciada (o sea nula) es la **integridad referencial**. Las otras dos no son reglas de integridad del modelo."
+  },
+  {
+   "id": "09",
+   "tema": 16,
+   "enunciado": "Una clave candidata es:",
+   "opciones": [
+    "Cualquier conjunto de atributos que identifica una tupla",
+    "La clave elegida por el diseñador",
+    "Un atributo que referencia otra tabla",
+    "Una superclave mínima"
+   ],
+   "correcta": 3,
+   "explicacion": "La **clave candidata** es una **superclave mínima** (irreducible): si se le quita un atributo deja de identificar. Cualquier conjunto que identifica es una **superclave**, la candidata elegida es la **primaria** y la que referencia otra tabla es la **clave ajena**."
+  },
+  {
+   "id": "10",
+   "tema": 16,
+   "enunciado": "¿Cuántas reglas publicó Codd en 1985 contando la regla 0?",
+   "opciones": [
+    "10",
+    "12",
+    "13",
+    "14"
+   ],
+   "correcta": 2,
+   "explicacion": "Se conocen como «las **12 reglas de Codd**», pero están numeradas **de 0 a 12**: contando la regla 0 (fundamental) son **13**. Por eso 12 es el distractor típico. La regla 12 es la de **no subversión**."
+  },
+  {
+   "id": "11",
+   "tema": 16,
+   "enunciado": "¿Cuál de estos operadores del álgebra relacional NO es básico (primitivo)?",
+   "opciones": [
+    "Intersección",
+    "Diferencia",
+    "Producto cartesiano",
+    "Unión"
+   ],
+   "correcta": 0,
+   "explicacion": "La **intersección es derivada**: R ∩ S = R − (R − S). Los **cinco básicos** son selección, proyección, unión, diferencia y producto cartesiano (más el renombrado como auxiliar). Combinación y división también son derivados."
+  },
+  {
+   "id": "12",
+   "tema": 16,
+   "enunciado": "La proyección (π) del álgebra relacional equivale en SQL a:",
+   "opciones": [
+    "`WHERE`",
+    "`SELECT DISTINCT` con las columnas indicadas",
+    "`GROUP BY`",
+    "`CROSS JOIN`"
+   ],
+   "correcta": 1,
+   "explicacion": "La **proyección** elige **columnas** y, como el resultado es un conjunto, **elimina duplicados**: equivale a **`SELECT DISTINCT`** con esas columnas. `WHERE` corresponde a la **selección (σ)** y `CROSS JOIN` al producto cartesiano."
+  },
+  {
+   "id": "13",
+   "tema": 16,
+   "enunciado": "Si R tiene 3 tuplas y 2 atributos y S tiene 4 tuplas y 3 atributos, R × S tiene:",
+   "opciones": [
+    "7 tuplas y 5 atributos",
+    "12 tuplas y 6 atributos",
+    "12 tuplas y 5 atributos",
+    "7 tuplas y 6 atributos"
+   ],
+   "correcta": 2,
+   "explicacion": "En el producto cartesiano la **cardinalidad se multiplica** (3 × 4 = **12** tuplas) y el **grado se suma** (2 + 3 = **5** atributos). Las otras opciones mezclan las dos reglas. Truco: filas por filas, columnas más columnas."
+  },
+  {
+   "id": "14",
+   "tema": 16,
+   "enunciado": "La segunda forma normal (2FN) elimina:",
+   "opciones": [
+    "Las dependencias transitivas",
+    "Los grupos repetitivos",
+    "Las dependencias multivaluadas",
+    "Las dependencias parciales respecto de la clave"
+   ],
+   "correcta": 3,
+   "explicacion": "La **2FN** exige que los atributos no primos dependan de la **clave completa**: elimina las **dependencias parciales**. Las **transitivas** las elimina la **3FN**, los **grupos repetitivos** la **1FN** y las **multivaluadas** la **4FN**."
+  },
+  {
+   "id": "15",
+   "tema": 16,
+   "enunciado": "Una relación está en FNBC cuando:",
+   "opciones": [
+    "Todo determinante es clave candidata",
+    "No tiene dependencias multivaluadas",
+    "Sus atributos son atómicos",
+    "No tiene claves compuestas"
+   ],
+   "correcta": 0,
+   "explicacion": "La **FNBC** (Boyce y Codd, 1974) exige que **todo determinante** de una DF no trivial sea **superclave (clave candidata)**. Sin dependencias multivaluadas es la **4FN** y con atributos atómicos la **1FN**. Tener claves compuestas no impide estar en FNBC."
+  },
+  {
+   "id": "16",
+   "tema": 16,
+   "enunciado": "La cuarta forma normal (4FN) trata las:",
+   "opciones": [
+    "Dependencias de combinación",
+    "Dependencias multivaluadas",
+    "Dependencias parciales",
+    "Dependencias transitivas"
+   ],
+   "correcta": 1,
+   "explicacion": "La **4FN** (Fagin, 1977) elimina las **dependencias multivaluadas** no triviales. Las de **combinación** son cosa de la **5FN**, las **parciales** de la **2FN** y las **transitivas** de la **3FN**."
+  },
+  {
+   "id": "17",
+   "tema": 16,
+   "enunciado": "Una relación en 1FN cuya clave primaria está formada por un solo atributo:",
+   "opciones": [
+    "Está necesariamente en 3FN",
+    "Está necesariamente en FNBC",
+    "Está necesariamente en 2FN",
+    "No puede estar en 2FN"
+   ],
+   "correcta": 2,
+   "explicacion": "Con una clave **simple** no existe una «parte» de la clave de la que depender, así que no puede haber **dependencias parciales**: está en **2FN** (en rigor, siempre que no haya otra clave candidata compuesta). En cambio, sí puede tener **dependencias transitivas**, por lo que no está necesariamente en 3FN ni en FNBC."
+  },
+  {
+   "id": "18",
+   "tema": 16,
+   "enunciado": "¿Cuál NO es un axioma de Armstrong?",
+   "opciones": [
+    "Reflexividad",
+    "Aumentatividad",
+    "Transitividad",
+    "Conmutatividad"
+   ],
+   "correcta": 3,
+   "explicacion": "Los **axiomas de Armstrong** son **reflexividad, aumentatividad y transitividad**, correctos y completos para inferir dependencias funcionales. La **conmutatividad** no es uno de ellos: X → Y no implica Y → X. Unión, descomposición y pseudotransitividad son reglas derivadas."
+  },
+  {
+   "id": "19",
+   "tema": 16,
+   "enunciado": "Respecto a las descomposiciones, es cierto que:",
+   "opciones": [
+    "A FNBC siempre se puede llegar sin pérdida y conservando todas las dependencias",
+    "A 3FN siempre se puede llegar sin pérdida y conservando las dependencias",
+    "La 5FN elimina las dependencias parciales",
+    "La desnormalización es propia del diseño conceptual"
+   ],
+   "correcta": 1,
+   "explicacion": "Hasta **3FN** siempre existe una descomposición **sin pérdida y que conserva las dependencias** (algoritmo de síntesis de Bernstein). A **FNBC** siempre se llega sin pérdida, pero **no siempre conservando las dependencias**. La 5FN trata dependencias de combinación y la desnormalización es del diseño **físico**."
+  },
+  {
+   "id": "20",
+   "tema": 16,
+   "enunciado": "La acción referencial que aplica el estándar SQL si no se indica ninguna en `ON DELETE` es:",
+   "opciones": [
+    "`CASCADE`",
+    "`SET NULL`",
+    "`NO ACTION`",
+    "`SET DEFAULT`"
+   ],
+   "correcta": 2,
+   "explicacion": "Si no se indica nada, el estándar SQL aplica **`NO ACTION`**: rechaza el borrado si deja filas huérfanas, comprobándolo al final de la sentencia. `CASCADE`, `SET NULL` y `SET DEFAULT` hay que declararlas explícitamente."
+  },
+  {
+   "id": "21",
+   "tema": 16,
+   "enunciado": "En una base de datos, la descripción de su estructura, que cambia poco (la «intensión»), se denomina:",
+   "opciones": [
+    "Instancia",
+    "Ocurrencia",
+    "Extensión",
+    "Esquema"
+   ],
+   "correcta": 3,
+   "explicacion": "El **esquema** (intensión) describe la **estructura** y apenas cambia. La **instancia** o **extensión** son los datos almacenados en un momento dado y cambian continuamente. Una **ocurrencia** es cada elemento concreto de un tipo de entidad."
+  },
+  {
+   "id": "22",
+   "tema": 16,
+   "enunciado": "¿Cuál de los siguientes es un modelo de datos conceptual, independiente del SGBD?",
+   "opciones": [
+    "El modelo relacional",
+    "El modelo jerárquico",
+    "El modelo Entidad/Relación",
+    "El modelo en red (CODASYL)"
+   ],
+   "correcta": 2,
+   "explicacion": "El **modelo E/R** (y los diagramas de clases UML) es **conceptual**: de alto nivel e **independiente del SGBD**. El **relacional**, el **jerárquico** y el **en red** son modelos **lógicos**: dependen del tipo de SGBD, aunque no del producto concreto."
+  },
+  {
+   "id": "23",
+   "tema": 16,
+   "enunciado": "¿En qué fase del diseño de una base de datos se aplica la normalización?",
+   "opciones": [
+    "En el diseño conceptual",
+    "En el diseño lógico",
+    "En el diseño físico",
+    "En la recogida y análisis de requisitos"
+   ],
+   "correcta": 1,
+   "explicacion": "La **normalización** forma parte del **diseño lógico**, junto con el paso del esquema E/R al modelo relacional. El **conceptual** produce el diagrama E/R y el **físico** decide índices, particiones y, en su caso, la desnormalización controlada."
+  },
+  {
+   "id": "24",
+   "tema": 16,
+   "enunciado": "En Métrica versión 3, el diseño físico de datos se elabora en el proceso:",
+   "opciones": [
+    "ASI (Análisis del Sistema de Información)",
+    "DSI (Diseño del Sistema de Información)",
+    "EVS (Estudio de Viabilidad del Sistema)",
+    "CSI (Construcción del Sistema de Información)"
+   ],
+   "correcta": 1,
+   "explicacion": "En **Métrica v3**, el modelo **conceptual y lógico** de datos se elabora en **ASI** y el **diseño físico** de datos en **DSI**. EVS es el estudio de viabilidad y CSI la construcción. Truco: el **A**nálisis dice qué datos hay y el **D**iseño cómo se almacenan."
+  },
+  {
+   "id": "25",
+   "tema": 16,
+   "enunciado": "¿Qué estrategia de diseño conceptual parte de un concepto central y va añadiendo los conceptos que lo rodean?",
+   "opciones": [
+    "Dentro-fuera (inside-out)",
+    "Descendente (top-down)",
+    "Ascendente (bottom-up)",
+    "Mixta"
+   ],
+   "correcta": 0,
+   "explicacion": "La estrategia **dentro-fuera (inside-out)** arranca de un **concepto central** y se extiende a su alrededor. La **descendente** va de lo general al detalle, la **ascendente** parte de atributos sueltos para construir entidades y relaciones, y la **mixta** combina varias."
+  },
+  {
+   "id": "26",
+   "tema": 16,
+   "enunciado": "En la notación de Chen, un atributo derivado, como la edad calculada a partir de la fecha de nacimiento, se representa con:",
+   "opciones": [
+    "Una elipse doble",
+    "Una elipse con el nombre subrayado",
+    "Una elipse discontinua",
+    "Un rombo"
+   ],
+   "correcta": 2,
+   "explicacion": "El atributo **derivado** se dibuja con **elipse discontinua**. La **elipse doble** es un atributo **multivaluado**, el nombre **subrayado** marca el **identificador** y el **rombo** representa una relación. Truco: discontinua porque «no se guarda del todo», se calcula."
+  },
+  {
+   "id": "27",
+   "tema": 16,
+   "enunciado": "La relación «EMPLEADO supervisa a EMPLEADO» es una relación de grado:",
+   "opciones": [
+    "2 (binaria), porque participan dos empleados",
+    "3 (ternaria)",
+    "1 (unaria o reflexiva)",
+    "N (n-aria)"
+   ],
+   "correcta": 2,
+   "explicacion": "El **grado** es el número de **entidades distintas** que participan: aquí solo EMPLEADO, así que es **unaria o reflexiva (grado 1)**, aunque cada ocurrencia se asocie con otra. Que haya dos ocurrencias implicadas es el error típico que lleva a decir «binaria»."
+  },
+  {
+   "id": "28",
+   "tema": 16,
+   "enunciado": "En la cardinalidad de participación (mínima, máxima), una mínima de 0 indica:",
+   "opciones": [
+    "Participación obligatoria (total)",
+    "Participación opcional (parcial)",
+    "Que la relación es N:M",
+    "Que la entidad es débil"
+   ],
+   "correcta": 1,
+   "explicacion": "Una **mínima 0** significa **participación opcional (parcial)**: puede haber ocurrencias de la entidad que no se relacionen. Una mínima **1** es participación **obligatoria (total)**. El tipo de correspondencia (1:1, 1:N, N:M) depende de las **máximas**."
+  },
+  {
+   "id": "29",
+   "tema": 16,
+   "enunciado": "«Cada expediente lo presenta un único ciudadano; un ciudadano puede presentar varios expedientes o ninguno». ¿Qué tipo de correspondencia hay entre CIUDADANO y EXPEDIENTE?",
+   "opciones": [
+    "1:1",
+    "N:M",
+    "1:N",
+    "N:1 con participación obligatoria del ciudadano"
+   ],
+   "correcta": 2,
+   "explicacion": "Por cada expediente hay **un** ciudadano (1,1) y cada ciudadano tiene **(0,N)** expedientes: la correspondencia es **1:N**. En el paso a tablas, la PK de CIUDADANO va como FK `NOT NULL` en EXPEDIENTE. La participación del ciudadano es **opcional** (mínima 0), no obligatoria."
+  },
+  {
+   "id": "30",
+   "tema": 16,
+   "enunciado": "Señale la respuesta INCORRECTA sobre las entidades débiles:",
+   "opciones": [
+    "Toda dependencia en identificación implica dependencia en existencia",
+    "El discriminante o clave parcial distingue las ocurrencias de la débil dentro de su entidad fuerte",
+    "Toda dependencia en existencia implica dependencia en identificación",
+    "LÍNEA_FACTURA, identificada por num_factura + num_línea, depende en identificación de FACTURA"
+   ],
+   "correcta": 2,
+   "explicacion": "Es falso: la implicación va solo en un sentido. **Toda dependencia en identificación implica dependencia en existencia, pero no al revés**: FAMILIAR puede depender en existencia de EMPLEADO y tener identificador propio. Las demás afirmaciones son correctas."
+  },
+  {
+   "id": "31",
+   "tema": 16,
+   "enunciado": "En una jerarquía de generalización, una ocurrencia del supertipo puede pertenecer a varios subtipos a la vez y también puede no pertenecer a ninguno. La jerarquía es:",
+   "opciones": [
+    "Exclusiva (disjunta) y total",
+    "Inclusiva (solapada) y total",
+    "Exclusiva (disjunta) y parcial",
+    "Inclusiva (solapada) y parcial"
+   ],
+   "correcta": 3,
+   "explicacion": "Pertenecer a **varios subtipos** a la vez es una jerarquía **inclusiva (solapada)**, y poder **no estar en ninguno** es completitud **parcial**. Exclusiva significa un único subtipo como máximo y total que toda ocurrencia está en alguno. Truco: disyunción = ¿cuántos subtipos?; completitud = ¿es obligatorio alguno?"
+  },
+  {
+   "id": "32",
+   "tema": 16,
+   "enunciado": "En el modelo E/R extendido, la generalización es:",
+   "opciones": [
+    "Un proceso descendente: se parte del supertipo para obtener los subtipos",
+    "La conversión de una relación con sus entidades en una entidad",
+    "La dependencia de una entidad débil respecto de una fuerte",
+    "Un proceso ascendente: se parte de los subtipos para obtener el supertipo común"
+   ],
+   "correcta": 3,
+   "explicacion": "La **generalización** es **ascendente**: de varios subtipos (ALUMNO, PROFESOR) se obtiene el supertipo común (PERSONA). La **especialización** es el proceso **descendente** inverso. Tratar una relación como entidad es la **agregación**."
+  },
+  {
+   "id": "33",
+   "tema": 16,
+   "enunciado": "En el modelo E/R extendido, tratar una relación junto con sus entidades como si fuera una entidad, para relacionarla con otra, se denomina:",
+   "opciones": [
+    "Agregación",
+    "Generalización",
+    "Especialización",
+    "Dependencia en identificación"
+   ],
+   "correcta": 0,
+   "explicacion": "La **agregación** permite tratar una **relación (con sus entidades) como una entidad** de nivel superior y relacionarla con otras. La **generalización** y la **especialización** construyen jerarquías ES-UN, y la dependencia en identificación caracteriza a las entidades débiles."
+  },
+  {
+   "id": "34",
+   "tema": 16,
+   "enunciado": "En la notación de pata de gallo (crow's foot), el símbolo del tridente en el extremo de una línea indica:",
+   "opciones": [
+    "Muchos",
+    "Cero",
+    "Uno",
+    "Entidad débil"
+   ],
+   "correcta": 0,
+   "explicacion": "En pata de gallo, el **tridente** significa **muchos**, el **círculo** significa **cero** y la **raya** significa **uno**. Combinando dos símbolos se expresan mínimo y máximo (círculo + tridente = 0..N). La notación no tiene un símbolo de entidad débil en el extremo de las líneas."
+  },
+  {
+   "id": "35",
+   "tema": 16,
+   "enunciado": "En un diagrama de clases UML, la multiplicidad `1..*` significa:",
+   "opciones": [
+    "Cero o más",
+    "Exactamente uno",
+    "Uno o más",
+    "Cero o uno"
+   ],
+   "correcta": 2,
+   "explicacion": "**`1..*`** es **uno o más** (mínimo 1, máximo muchos), equivalente a (1,N). Cero o más es `0..*`, exactamente uno es `1` y cero o uno es `0..1`."
+  },
+  {
+   "id": "36",
+   "tema": 16,
+   "enunciado": "A diferencia de una relación del modelo relacional teórico, una tabla SQL:",
+   "opciones": [
+    "No admite valores nulos en ninguna columna",
+    "Puede contener filas duplicadas si no se declara una clave",
+    "Debe tener siempre una clave primaria declarada",
+    "Solo admite columnas de tipo numérico o texto"
+   ],
+   "correcta": 1,
+   "explicacion": "Una **relación teórica es un conjunto** y no admite tuplas duplicadas, pero una **tabla SQL sí puede tener filas repetidas** si no se declara clave primaria ni `UNIQUE`. Por eso SQL tiene `DISTINCT`. Las tablas SQL admiten nulos, no exigen PK y tienen muchos más tipos de datos."
+  },
+  {
+   "id": "37",
+   "tema": 16,
+   "enunciado": "Un identificador sin significado de negocio, como un contador autonumérico (`IDENTITY`), es una clave:",
+   "opciones": [
+    "Natural",
+    "Alternativa",
+    "Ajena",
+    "Subrogada o artificial"
+   ],
+   "correcta": 3,
+   "explicacion": "La clave **subrogada (artificial)** es un identificador **sin significado**, generado por el sistema. La **natural** tiene significado en el negocio (DNI, NIF), la **alternativa** es una candidata no elegida como primaria y la **ajena** referencia otra tabla."
+  },
+  {
+   "id": "38",
+   "tema": 16,
+   "enunciado": "¿Qué diferencia hay entre las acciones referenciales `RESTRICT` y `NO ACTION` en SQL?",
+   "opciones": [
+    "`RESTRICT` rechaza la operación de inmediato y `NO ACTION` lo comprueba al final de la sentencia",
+    "`RESTRICT` propaga el borrado y `NO ACTION` lo rechaza",
+    "`NO ACTION` pone la clave ajena a nulo y `RESTRICT` la deja como está",
+    "`RESTRICT` es la acción por defecto del estándar y `NO ACTION` debe indicarse"
+   ],
+   "correcta": 0,
+   "explicacion": "Las dos rechazan la operación si deja huérfanos, pero **`RESTRICT` lo hace de inmediato** y **`NO ACTION` comprueba al final de la sentencia**; además, `NO ACTION` es la acción **por defecto** del estándar. Propagar es `CASCADE` y poner a nulo, `SET NULL`."
+  },
+  {
+   "id": "39",
+   "tema": 16,
+   "enunciado": "¿Qué acción referencial pone a nulo la clave ajena de las filas hijas cuando se borra la fila padre a la que referencian?",
+   "opciones": [
+    "`SET DEFAULT`",
+    "`CASCADE`",
+    "`RESTRICT`",
+    "`SET NULL`"
+   ],
+   "correcta": 3,
+   "explicacion": "**`SET NULL`** deja a **nulo** la FK de las filas que referenciaban la fila borrada; solo es posible si la FK admite nulos. `SET DEFAULT` pone el valor por defecto, `CASCADE` borra también las hijas y `RESTRICT` impide el borrado."
+  },
+  {
+   "id": "40",
+   "tema": 16,
+   "enunciado": "Con la lógica trivaluada de SQL, ¿cuál es el resultado de `(FALSO OR DESCONOCIDO) AND VERDADERO`?",
+   "opciones": [
+    "VERDADERO",
+    "DESCONOCIDO",
+    "FALSO",
+    "Un error, porque no se puede operar con desconocidos"
+   ],
+   "correcta": 1,
+   "explicacion": "Paso a paso: **FALSO OR DESCONOCIDO = DESCONOCIDO** (el OR solo es seguro si hay un verdadero) y después **DESCONOCIDO AND VERDADERO = DESCONOCIDO**. FALSO saldría solo si algún operando del AND fuera falso. SQL opera con DESCONOCIDO sin error; en un `WHERE`, la fila simplemente no se selecciona."
+  },
+  {
+   "id": "41",
+   "tema": 16,
+   "enunciado": "La regla de Codd que impide que un lenguaje de bajo nivel (registro a registro) pueda saltarse las reglas de integridad es la de:",
+   "opciones": [
+    "Independencia de la integridad",
+    "Regla fundamental",
+    "No subversión",
+    "Independencia de la distribución"
+   ],
+   "correcta": 2,
+   "explicacion": "La regla 12, de **no subversión**, impide que un **lenguaje de bajo nivel** eluda las restricciones de integridad. La 10, de **independencia de la integridad**, exige que las restricciones estén en el catálogo y no en los programas; la 0 es la fundamental y la 11 la de independencia de la distribución."
+  },
+  {
+   "id": "42",
+   "tema": 16,
+   "enunciado": "¿Cuál de las siguientes decisiones pertenece al diseño físico de una base de datos?",
+   "opciones": [
+    "Identificar las entidades y relaciones del sistema",
+    "Elegir las claves primarias y ajenas de cada tabla",
+    "Normalizar las tablas hasta la 3FN",
+    "Crear índices bitmap y particionar una tabla por rango de fechas"
+   ],
+   "correcta": 3,
+   "explicacion": "El **diseño físico** depende del SGBD concreto y decide **cómo se almacena** la información: **índices**, **particionado**, *tablespaces*, vistas materializadas. Identificar entidades es diseño **conceptual**, y elegir PK y FK o normalizar es diseño **lógico**."
+  },
+  {
+   "id": "43",
+   "tema": 16,
+   "enunciado": "En una relación 1:1 en la que una entidad participa de forma obligatoria y la otra de forma opcional, lo recomendable al pasar a tablas es:",
+   "opciones": [
+    "Propagar la clave como FK `UNIQUE` a la tabla de la entidad con participación opcional",
+    "Crear siempre una tabla intermedia con las dos claves",
+    "Fusionar siempre las dos entidades en una sola tabla",
+    "Propagar la clave como FK `UNIQUE` a la tabla de la entidad con participación obligatoria"
+   ],
+   "correcta": 3,
+   "explicacion": "En una 1:1 se propaga una PK como **FK `UNIQUE`**, y conviene hacerlo **hacia la entidad con participación obligatoria**: todas sus filas tendrán valor y se **evitan los nulos**. Si se pusiera en el lado opcional, muchas filas quedarían con la FK a nulo. La fusión solo es natural cuando ambas participaciones son (1,1)."
+  },
+  {
+   "id": "44",
+   "tema": 16,
+   "enunciado": "Al pasar a tablas una entidad débil en identificación, su clave primaria está formada por:",
+   "opciones": [
+    "Solo el discriminante de la entidad débil",
+    "Solo la clave primaria de la entidad fuerte",
+    "La clave primaria de la entidad fuerte más el discriminante",
+    "Una clave subrogada sin relación con la entidad fuerte"
+   ],
+   "correcta": 2,
+   "explicacion": "La tabla de la débil tiene como **PK la de la fuerte + el discriminante** (p. ej., num_factura + num_línea), y la parte de la fuerte es además **FK**, normalmente con `ON DELETE CASCADE`. El discriminante solo no basta, porque se repite entre ocurrencias de distintas fuertes."
+  },
+  {
+   "id": "45",
+   "tema": 16,
+   "enunciado": "Al transformar una jerarquía de generalización, la opción de crear solo tablas para los subtipos (cada una repitiendo los atributos del supertipo) es adecuada cuando la jerarquía es:",
+   "opciones": [
+    "Parcial e inclusiva",
+    "Parcial y exclusiva",
+    "Total e inclusiva",
+    "Total y exclusiva"
+   ],
+   "correcta": 3,
+   "explicacion": "Solo tablas de subtipos funciona si la jerarquía es **total** (toda ocurrencia está en algún subtipo, así que no se pierde ninguna) y **exclusiva** (está en uno solo, así que no se duplican datos). Si fuera parcial, las ocurrencias sin subtipo no tendrían tabla, y si fuera inclusiva se repetirían en varias."
+  },
+  {
+   "id": "46",
+   "tema": 16,
+   "enunciado": "Un esquema E/R tiene 4 entidades fuertes, 2 relaciones 1:N, 1 relación N:M y 1 atributo multivaluado. ¿Cuántas tablas tendrá como mínimo el modelo relacional?",
+   "opciones": [
+    "6",
+    "8",
+    "7",
+    "5"
+   ],
+   "correcta": 0,
+   "explicacion": "Mínimo de tablas = **entidades + relaciones N:M + atributos multivaluados** = 4 + 1 + 1 = **6**. Las **1:N no generan tabla**: se resuelven con una FK en el lado N. 8 saldría contando también las dos 1:N."
+  },
+  {
+   "id": "47",
+   "tema": 16,
+   "enunciado": "La relación ternaria N:M:P entre PROFESOR, ASIGNATURA y AULA se transforma en una tabla cuya clave primaria está formada por:",
+   "opciones": [
+    "Las claves de dos de las tres entidades, elegidas libremente",
+    "Las claves primarias de las tres entidades",
+    "Solo la clave de la entidad con más ocurrencias",
+    "Una clave subrogada, obligatoria en las relaciones ternarias"
+   ],
+   "correcta": 1,
+   "explicacion": "Una ternaria genera una **tabla nueva** con las PK de todas las entidades, y la clave depende de las cardinalidades: en una **N:M:P** la forman **las tres claves**. Solo cuando algún lado es 1 puede bastar con un subconjunto. Una clave subrogada es posible, pero nunca obligatoria."
+  },
+  {
+   "id": "48",
+   "tema": 16,
+   "enunciado": "Un EMPLEADO trabaja en (1,1) DEPARTAMENTO. Al pasar a tablas, la clave ajena `cod_dpto` de EMPLEADO debe declararse:",
+   "opciones": [
+    "`NOT NULL`",
+    "`UNIQUE`",
+    "`PRIMARY KEY`",
+    "Sin restricciones adicionales"
+   ],
+   "correcta": 0,
+   "explicacion": "La **cardinalidad mínima 1** en el lado que recibe la FK se traduce en **`NOT NULL`**: todo empleado debe tener departamento. `UNIQUE` impediría que dos empleados compartieran departamento, convirtiendo la relación en 1:1. Sin restricción, la participación sería opcional."
+  },
+  {
+   "id": "49",
+   "tema": 16,
+   "enunciado": "Señale la afirmación correcta sobre el álgebra y el cálculo relacional:",
+   "opciones": [
+    "El álgebra es declarativa y el cálculo es procedimental",
+    "El cálculo tiene más capacidad expresiva que el álgebra",
+    "Ambos son declarativos, pero solo el álgebra es relacionalmente completa",
+    "El álgebra es procedimental, el cálculo es declarativo y ambos tienen la misma capacidad expresiva"
+   ],
+   "correcta": 3,
+   "explicacion": "El **álgebra** es **procedimental** (indica cómo obtener el resultado) y el **cálculo** es **declarativo** (indica qué se quiere). Codd demostró que tienen **la misma capacidad expresiva**; un lenguaje con esa capacidad se llama relacionalmente completo, como SQL."
+  },
+  {
+   "id": "50",
+   "tema": 16,
+   "enunciado": "La propiedad por la que toda operación del álgebra relacional toma relaciones y devuelve una relación, lo que permite anidar operaciones, se denomina:",
+   "opciones": [
+    "Completitud relacional",
+    "Propiedad de cierre",
+    "Compatibilidad de unión",
+    "Independencia lógica"
+   ],
+   "correcta": 1,
+   "explicacion": "La **propiedad de cierre** garantiza que el resultado de cada operación es otra **relación**, así que las operaciones se pueden **anidar**. La completitud relacional mide la capacidad expresiva de un lenguaje y la compatibilidad de unión es el requisito para unir, restar o intersecar relaciones."
+  },
+  {
+   "id": "51",
+   "tema": 16,
+   "enunciado": "En el álgebra relacional, la combinación natural (natural join) entre R y S:",
+   "opciones": [
+    "Admite cualquier comparador (<, >, ≠) en la condición",
+    "Conserva las tuplas sin pareja rellenándolas con nulos",
+    "Empareja por los atributos del mismo nombre y elimina las columnas repetidas",
+    "Devuelve solo los atributos de R que tienen pareja en S"
+   ],
+   "correcta": 2,
+   "explicacion": "El **natural join** es un equi-join sobre los **atributos del mismo nombre** que **elimina las columnas repetidas**. Admitir cualquier comparador es el **theta-join**, conservar tuplas sin pareja es el **outer join** y devolver solo los atributos de R con pareja es el **semi-join**."
+  },
+  {
+   "id": "52",
+   "tema": 16,
+   "enunciado": "Con `EMPLEADO(dni, nombre, salario, cod_dpto)` y `DEPARTAMENTO(cod_dpto, nombre_dpto, ciudad)`, la expresión π cod_dpto (DEPARTAMENTO) − π cod_dpto (EMPLEADO) obtiene:",
+   "opciones": [
+    "Los códigos de los departamentos que no tienen empleados",
+    "Los códigos de los departamentos que tienen algún empleado",
+    "Los empleados que no tienen departamento asignado",
+    "Los códigos de todos los departamentos sin repeticiones"
+   ],
+   "correcta": 0,
+   "explicacion": "Se toman todos los códigos de departamento y se les **restan** los que aparecen en EMPLEADO: quedan los **departamentos sin empleados**. Los que tienen algún empleado saldrían con la **intersección**. Recuerda que la diferencia es un operador básico y no conmutativo: R − S no es S − R."
+  },
+  {
+   "id": "53",
+   "tema": 16,
+   "enunciado": "El cálculo relacional de dominios es la base del lenguaje:",
+   "opciones": [
+    "QBE (Query By Example)",
+    "SQL",
+    "QUEL",
+    "OQL"
+   ],
+   "correcta": 0,
+   "explicacion": "El **cálculo de dominios**, cuyas variables recorren valores, es la base de **QBE** (IBM, M. Zloof). El **cálculo de tuplas** es la base de **QUEL** (Ingres) y de **SQL**. OQL es el lenguaje de consulta de las BD orientadas a objetos (ODMG)."
+  },
+  {
+   "id": "54",
+   "tema": 16,
+   "enunciado": "En la tabla `EMP_DPTO(dni, nombre, cod_dpto, nombre_dpto)`, al borrar el último empleado de un departamento se pierde el nombre del departamento. Es una anomalía de:",
+   "opciones": [
+    "Inserción",
+    "Borrado",
+    "Modificación",
+    "Integridad referencial"
+   ],
+   "correcta": 1,
+   "explicacion": "Perder información al **eliminar** una fila es una **anomalía de borrado**. No poder dar de alta un departamento sin empleados sería una anomalía de **inserción**, y tener que cambiar el nombre del departamento en muchas filas, una de **modificación**. Las tres se resuelven separando DEPARTAMENTO (3FN)."
+  },
+  {
+   "id": "55",
+   "tema": 16,
+   "enunciado": "A partir de las dependencias X → Y y WY → Z se puede deducir WX → Z. Esta regla derivada de los axiomas de Armstrong se llama:",
+   "opciones": [
+    "Unión",
+    "Pseudotransitividad",
+    "Descomposición",
+    "Aumentatividad"
+   ],
+   "correcta": 1,
+   "explicacion": "Es la **pseudotransitividad**. La **unión** deduce X → YZ de X → Y y X → Z, y la **descomposición** hace lo contrario. La **aumentatividad** es un axioma (de X → Y se deduce XZ → YZ), no una regla derivada."
+  },
+  {
+   "id": "56",
+   "tema": 16,
+   "enunciado": "En R(A, B, C, D, E) se cumplen A → B, B → C y CD → E. ¿Cuál es el cierre del conjunto de atributos (AD)⁺?",
+   "opciones": [
+    "{A, B, C, D}",
+    "{A, B, D}",
+    "{A, B, C, D, E}",
+    "{A, D, E}"
+   ],
+   "correcta": 2,
+   "explicacion": "Se parte de {A, D}: con A → B se añade **B**; con B → C, **C**; y como ya están C y D, con CD → E se añade **E**. El cierre es **{A, B, C, D, E}**, todos los atributos, así que **AD es superclave** de R. Quedarse en {A, B, C, D} es olvidar aplicar CD → E."
+  },
+  {
+   "id": "57",
+   "tema": 16,
+   "enunciado": "La relación IMPARTE(alumno, asignatura, profesor) cumple (alumno, asignatura) → profesor y profesor → asignatura. ¿Qué se puede afirmar?",
+   "opciones": [
+    "Está en 3FN pero no en FNBC, porque profesor es determinante y no es superclave",
+    "No está en 2FN, porque hay una dependencia parcial de la clave",
+    "Está en FNBC, porque todos sus atributos son primos",
+    "Solo está en 1FN, porque la clave tiene más de un atributo"
+   ],
+   "correcta": 0,
+   "explicacion": "Las claves candidatas son (alumno, asignatura) y (alumno, profesor), así que **todos los atributos son primos** y la relación está en **3FN**. Pero **profesor** determina asignatura **sin ser superclave**, y eso incumple la **FNBC**. Que todos los atributos sean primos basta para la 3FN, no para la FNBC."
+  },
+  {
+   "id": "58",
+   "tema": 16,
+   "enunciado": "Según el teorema de Heath, la descomposición de R en R1 y R2 es sin pérdida de información si:",
+   "opciones": [
+    "R1 y R2 tienen el mismo grado",
+    "R1 ∩ R2 → R1 o R1 ∩ R2 → R2",
+    "R1 ∩ R2 es el conjunto vacío",
+    "R1 y R2 tienen la misma cardinalidad"
+   ],
+   "correcta": 1,
+   "explicacion": "La descomposición es **sin pérdida** si los atributos comunes **determinan funcionalmente R1 o R2**, es decir, si R1 ∩ R2 es superclave de alguna de las dos. Si la intersección fuera vacía, la combinación sería un producto cartesiano lleno de **tuplas espurias**. El grado y la cardinalidad no influyen."
+  },
+  {
+   "id": "59",
+   "tema": 16,
+   "enunciado": "En SUMINISTRO(proveedor, pieza, proyecto) existe una regla cíclica entre proveedores, piezas y proyectos que genera una dependencia de combinación. Para llevarla a 5FN:",
+   "opciones": [
+    "Se descompone sin pérdida en dos proyecciones binarias",
+    "No admite ninguna descomposición sin pérdida",
+    "Se elimina una dependencia transitiva entre atributos no primos",
+    "Se descompone sin pérdida en tres proyecciones binarias, pero no en dos"
+   ],
+   "correcta": 3,
+   "explicacion": "La **5FN** trata las **dependencias de combinación**: esta relación no se puede descomponer sin pérdida en **dos** proyecciones, pero sí en **tres**: (proveedor, pieza), (pieza, proyecto) y (proveedor, proyecto). Eliminar transitivas es tarea de la 3FN."
+  },
+  {
+   "id": "60",
+   "tema": 16,
+   "enunciado": "¿Qué forma normal, definida por Fagin en 1981, exige que toda restricción sea consecuencia lógica de los dominios y las claves?",
+   "opciones": [
+    "FNDC (forma normal dominio-clave)",
+    "5FN (de proyección-combinación)",
+    "FNBC (Boyce-Codd)",
+    "4FN"
+   ],
+   "correcta": 0,
+   "explicacion": "La **FNDC (dominio-clave)**, de Fagin (1981), exige que **toda restricción se deduzca de dominios y claves**, y elimina cualquier anomalía. La **5FN** (Fagin, 1979) trata las dependencias de combinación, la **4FN** (Fagin, 1977) las multivaluadas y la **FNBC** (1974) los determinantes que no son clave."
+  }
+ ]
 }

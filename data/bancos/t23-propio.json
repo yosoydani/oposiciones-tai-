@@ -1,791 +1,791 @@
 {
-  "titulo": "Tema 23 · test",
-  "fuente": "propio",
-  "tema": 23,
-  "convocatoria": null,
-  "minutos": 45,
-  "origen": "Doc «Tema 23. Repositorios, metodologías, pruebas y control de versiones»: test del doc (01-20) y preguntas nuevas sobre su contenido (21-60)",
-  "actualizado": "2026-11-12",
-  "preguntas": [
-    {
-      "id": "01",
-      "tema": 23,
-      "enunciado": "¿Qué rasgo distingue al modelo en espiral de Boehm?",
-      "opciones": [
-        "Fases estrictamente secuenciales",
-        "El análisis explícito de riesgos en cada iteración",
-        "La ausencia de planificación",
-        "El uso obligatorio de UML"
-      ],
-      "correcta": 1,
-      "explicacion": "La espiral de **Boehm (1986)** incluye en cada vuelta un **análisis explícito de riesgos** (identificarlos y resolverlos), por eso encaja en proyectos grandes y arriesgados. Las fases estrictamente secuenciales son de la cascada y el uso de UML es propio de RUP, no de la espiral."
-    },
-    {
-      "id": "02",
-      "tema": 23,
-      "enunciado": "En Métrica v3, las pruebas de aceptación se realizan en el proceso:",
-      "opciones": [
-        "ASI",
-        "DSI",
-        "CSI",
-        "IAS"
-      ],
-      "correcta": 3,
-      "explicacion": "Las pruebas de implantación y de **aceptación** se hacen en **IAS** (Implantación y Aceptación del Sistema). En ASI se especifica el plan de pruebas, en DSI se diseña y en CSI se ejecutan las pruebas unitarias, de integración y de sistema."
-    },
-    {
-      "id": "03",
-      "tema": 23,
-      "enunciado": "¿Cuál de estas NO es una interfaz de Métrica v3?",
-      "opciones": [
-        "Gestión de Proyectos",
-        "Seguridad",
-        "Estudio de Viabilidad del Sistema",
-        "Gestión de la Configuración"
-      ],
-      "correcta": 2,
-      "explicacion": "El **Estudio de Viabilidad del Sistema (EVS)** es un **proceso** de desarrollo, no una interfaz. Las cuatro interfaces son **GP** (Gestión de Proyectos), **SEG** (Seguridad), **GC** (Gestión de la Configuración) y **CAL** (Aseguramiento de la Calidad)."
-    },
-    {
-      "id": "04",
-      "tema": 23,
-      "enunciado": "El proceso MSI de Métrica v3 contempla los mantenimientos:",
-      "opciones": [
-        "Correctivo y evolutivo",
-        "Adaptativo y perfectivo",
-        "Los cuatro tipos",
-        "Solo el preventivo"
-      ],
-      "correcta": 0,
-      "explicacion": "MSI solo cubre el mantenimiento **correctivo** (corregir errores) y el **evolutivo** (nuevas necesidades). El adaptativo y el perfectivo quedan fuera porque requieren una metodología específica. Truco: MSI = «C y E»."
-    },
-    {
-      "id": "05",
-      "tema": 23,
-      "enunciado": "Según la Guía Scrum 2020, la duración máxima del Daily Scrum es:",
-      "opciones": [
-        "5 minutos",
-        "15 minutos",
-        "30 minutos",
-        "1 hora"
-      ],
-      "correcta": 1,
-      "explicacion": "El **Daily Scrum dura como máximo 15 minutos**, y en él los Developers inspeccionan el progreso hacia el Sprint Goal. Para un Sprint de un mes, el Sprint Planning dura hasta 8 horas, la Review 4 y la Retrospective 3."
-    },
-    {
-      "id": "06",
-      "tema": 23,
-      "enunciado": "En la Guía Scrum 2020, el compromiso asociado al Product Backlog es:",
-      "opciones": [
-        "El Sprint Goal",
-        "La Definition of Done",
-        "El Product Goal",
-        "La velocidad del equipo"
-      ],
-      "correcta": 2,
-      "explicacion": "El compromiso del Product Backlog es el **Product Goal**, novedad de la guía de 2020. El Sprint Goal es el del Sprint Backlog y la Definition of Done la del Incremento. La velocidad es una práctica habitual, pero no forma parte de la Guía."
-    },
-    {
-      "id": "07",
-      "tema": 23,
-      "enunciado": "¿Quién puede cancelar un Sprint en Scrum?",
-      "opciones": [
-        "El Scrum Master",
-        "Los Developers por mayoría",
-        "El Product Owner",
-        "Cualquier interesado"
-      ],
-      "correcta": 2,
-      "explicacion": "**Solo el Product Owner** puede cancelar un Sprint, y lo hace si el **Sprint Goal queda obsoleto**. Ni el Scrum Master, ni los Developers, ni los interesados tienen esa facultad."
-    },
-    {
-      "id": "08",
-      "tema": 23,
-      "enunciado": "Una práctica esencial de Kanban es:",
-      "opciones": [
-        "Sprints de duración fija",
-        "Limitar el trabajo en curso (WIP)",
-        "Programación en parejas obligatoria",
-        "El rol de Scrum Master"
-      ],
-      "correcta": 1,
-      "explicacion": "Kanban **limita el trabajo en curso (WIP)** por columna y funciona como **sistema pull**. No tiene iteraciones fijas (eso es Scrum) ni roles prescritos, y la programación en parejas es una práctica de XP."
-    },
-    {
-      "id": "09",
-      "tema": 23,
-      "enunciado": "La diferencia entre entrega continua y despliegue continuo es que:",
-      "opciones": [
-        "En la entrega continua el paso a producción requiere una decisión manual",
-        "El despliegue continuo no ejecuta pruebas",
-        "La entrega continua no usa integración continua",
-        "Son sinónimos"
-      ],
-      "correcta": 0,
-      "explicacion": "En la **entrega continua** el software siempre está listo, pero el **paso a producción es manual**; en el **despliegue continuo** cada cambio que supera las pruebas llega **automáticamente** a producción. Ambas se apoyan en la integración continua y en pruebas automáticas."
-    },
-    {
-      "id": "10",
-      "tema": 23,
-      "enunciado": "¿Cuál es una técnica de caja negra?",
-      "opciones": [
-        "Cobertura de decisiones",
-        "Camino básico",
-        "Análisis de valores límite",
-        "Prueba de bucles"
-      ],
-      "correcta": 2,
-      "explicacion": "El **análisis de valores límite** se basa en la **especificación** sin mirar el código, igual que las particiones de equivalencia: es caja negra. La cobertura de decisiones, el camino básico y la prueba de bucles necesitan conocer el código, así que son de caja blanca."
-    },
-    {
-      "id": "11",
-      "tema": 23,
-      "enunciado": "Un grafo de flujo tiene 9 aristas y 7 nodos. Su complejidad ciclomática es:",
-      "opciones": [
-        "2",
-        "3",
-        "4",
-        "16"
-      ],
-      "correcta": 2,
-      "explicacion": "**V(G) = aristas − nodos + 2 = 9 − 7 + 2 = 4**. El 2 sale de olvidar sumar 2 y el 16 de sumar aristas y nodos. Ese 4 es el número de caminos independientes, es decir, los casos mínimos para cubrir el camino básico."
-    },
-    {
-      "id": "12",
-      "tema": 23,
-      "enunciado": "En la integración descendente (top-down), los módulos inferiores aún no disponibles se sustituyen por:",
-      "opciones": [
-        "Drivers",
-        "Stubs",
-        "Oráculos",
-        "Mutantes"
-      ],
-      "correcta": 1,
-      "explicacion": "En la integración **descendente** los módulos inferiores se simulan con **stubs** (resguardos). Los **drivers** (conductores) simulan los módulos superiores en la integración ascendente. El oráculo dice si un resultado es correcto y los mutantes se usan en las pruebas de mutación."
-    },
-    {
-      "id": "13",
-      "tema": 23,
-      "enunciado": "Las pruebas que comprueban que un cambio no ha estropeado funcionalidades que ya funcionaban son de:",
-      "opciones": [
-        "Estrés",
-        "Humo",
-        "Regresión",
-        "Aceptación"
-      ],
-      "correcta": 2,
-      "explicacion": "Las pruebas de **regresión** verifican que un cambio **no rompe lo que ya funcionaba**, y conviene automatizarlas. Las de estrés llevan el sistema más allá de sus límites, las de humo comprueban rápido que lo básico funciona y las de aceptación validan las necesidades del usuario."
-    },
-    {
-      "id": "14",
-      "tema": 23,
-      "enunciado": "El ciclo de TDD es:",
-      "opciones": [
-        "Código, prueba, despliegue",
-        "Escribir una prueba que falla, código mínimo para que pase, refactorizar",
-        "Diseño, código, prueba de sistema",
-        "Prueba de aceptación, código, documentación"
-      ],
-      "correcta": 1,
-      "explicacion": "TDD (Kent Beck) sigue el ciclo **rojo → verde → refactorizar**: primero una **prueba que falla**, luego el **código mínimo** para que pase y después mejorar el código con las pruebas en verde. Lo clave es que la prueba se escribe **antes** que el código."
-    },
-    {
-      "id": "15",
-      "tema": 23,
-      "enunciado": "git fetch:",
-      "opciones": [
-        "Descarga los cambios del remoto sin integrarlos en la rama actual",
-        "Sube los commits locales",
-        "Equivale a git pull",
-        "Borra las ramas remotas"
-      ],
-      "correcta": 0,
-      "explicacion": "**git fetch descarga** los cambios del remoto **sin integrarlos**. **git pull = fetch + merge** (o rebase con --rebase), así que no son equivalentes. Para subir commits se usa git push."
-    },
-    {
-      "id": "16",
-      "tema": 23,
-      "enunciado": "Para deshacer un commit ya publicado en una rama compartida sin reescribir la historia se usa:",
-      "opciones": [
-        "git reset --hard",
-        "git commit --amend",
-        "git rebase -i",
-        "git revert"
-      ],
-      "correcta": 3,
-      "explicacion": "**git revert** crea un **commit nuevo que invierte** los cambios de otro, sin tocar la historia, así que es seguro en ramas compartidas. reset --hard, commit --amend y rebase -i reescriben la historia, y hacerlo con commits ya publicados causa problemas a los demás."
-    },
-    {
-      "id": "17",
-      "tema": 23,
-      "enunciado": "Sobre git rebase, es cierto que:",
-      "opciones": [
-        "Crea siempre un commit de fusión con dos padres",
-        "Reescribe los commits y no debe usarse en ramas ya compartidas",
-        "Solo funciona con SVN",
-        "No cambia los hashes"
-      ],
-      "correcta": 1,
-      "explicacion": "**rebase reescribe** los commits sobre la punta de otra rama, con **hashes nuevos**, y deja un historial lineal; por eso **no debe usarse en ramas ya publicadas**. El commit de fusión con dos padres es lo que crea git merge (salvo en fast-forward)."
-    },
-    {
-      "id": "18",
-      "tema": 23,
-      "enunciado": "Subversion (SVN) es un sistema:",
-      "opciones": [
-        "Distribuido creado por Linus Torvalds",
-        "Centralizado con números de revisión globales",
-        "Distribuido de Atlassian",
-        "Local sin servidor"
-      ],
-      "correcta": 1,
-      "explicacion": "SVN es **centralizado**, con **numeración de revisiones global y secuencial** (r1, r2...) y commits atómicos. Nació en 2000 en CollabNet y hoy es un proyecto Apache. El distribuido de Linus Torvalds es Git, y Atlassian es la empresa de Bitbucket."
-    },
-    {
-      "id": "19",
-      "tema": 23,
-      "enunciado": "¿Qué etiqueta de Javadoc documenta una excepción que puede lanzar un método?",
-      "opciones": [
-        "@exception-type",
-        "@return",
-        "@throws",
-        "@see"
-      ],
-      "correcta": 2,
-      "explicacion": "**@throws** (o su sinónimo @exception) documenta las excepciones que puede lanzar un método. @return describe el valor devuelto, @see remite a otro elemento y @exception-type no existe."
-    },
-    {
-      "id": "20",
-      "tema": 23,
-      "enunciado": "La OpenAPI Specification es:",
-      "opciones": [
-        "Un framework Java para crear servicios SOAP",
-        "Un formato estándar en YAML o JSON para describir API REST",
-        "Un sistema de control de versiones",
-        "Un lenguaje de consulta de grafos"
-      ],
-      "correcta": 1,
-      "explicacion": "**OpenAPI** (antes especificación Swagger) es el estándar para **describir API REST en YAML o JSON**: rutas, parámetros, esquemas, respuestas y seguridad. Los servicios SOAP se describen con WSDL, y el lenguaje de consulta de grafos de API es GraphQL."
-    },
-    {
-      "id": "21",
-      "tema": 23,
-      "enunciado": "En la convención de directorios de Subversion, ¿dónde se guardan las instantáneas fijas de las versiones publicadas?",
-      "opciones": [
-        "trunk",
-        "branches",
-        "tags",
-        "releases"
-      ],
-      "correcta": 2,
-      "explicacion": "En SVN, **/tags** guarda **instantáneas fijas** (versiones publicadas), **/trunk** es la línea principal de desarrollo y **/branches** contiene las ramas. Ramas y etiquetas se crean con svn copy, que es una copia barata. releases no forma parte de la convención."
-    },
-    {
-      "id": "22",
-      "tema": 23,
-      "enunciado": "En Git, ¿qué zona contiene los cambios seleccionados con git add para incluirlos en el próximo commit?",
-      "opciones": [
-        "El directorio de trabajo",
-        "El área de preparación (staging o índice)",
-        "El repositorio local (.git)",
-        "El repositorio remoto (origin)"
-      ],
-      "correcta": 1,
-      "explicacion": "git add pasa los cambios al **área de preparación** (staging o **índice**), y git commit los confirma después en el repositorio local. El directorio de trabajo es donde se editan los ficheros, y el remoto solo recibe los cambios con git push."
-    },
-    {
-      "id": "23",
-      "tema": 23,
-      "enunciado": "Una librería está en la versión 2.4.7 y publica una nueva versión que solo añade funciones compatibles hacia atrás. Según el versionado semántico, ¿qué número le corresponde?",
-      "opciones": [
-        "2.4.8",
-        "3.0.0",
-        "2.5.7",
-        "2.5.0"
-      ],
-      "correcta": 3,
-      "explicacion": "En SemVer **MAYOR.MENOR.PARCHE**, añadir funciones compatibles sube la **MENOR** y **pone a cero el PARCHE**: **2.5.0**. 2.4.8 sería una simple corrección, 3.0.0 un cambio incompatible y 2.5.7 es el error de no reiniciar el parche."
-    },
-    {
-      "id": "24",
-      "tema": 23,
-      "enunciado": "¿Qué elementos forman las coordenadas con las que Maven identifica cada artefacto?",
-      "opciones": [
-        "groupId, artifactId y version",
-        "name, path y checksum",
-        "package, class y release",
-        "repository, branch y tag"
-      ],
-      "correcta": 0,
-      "explicacion": "Maven identifica cada artefacto por sus coordenadas **groupId:artifactId:version**. Busca primero en el repositorio **local** (~/.m2) y después en los remotos, como Maven Central o un repositorio corporativo."
-    },
-    {
-      "id": "25",
-      "tema": 23,
-      "enunciado": "En gestión de la configuración, ¿cómo se llama una configuración revisada y aprobada que solo puede cambiarse mediante el procedimiento formal de control de cambios?",
-      "opciones": [
-        "Rama de funcionalidad",
-        "Versión SNAPSHOT",
-        "Línea base",
-        "Etiqueta ligera"
-      ],
-      "correcta": 2,
-      "explicacion": "Una **línea base** (*baseline*) es una configuración **revisada y aprobada** que solo cambia mediante el **control formal de cambios**. Una versión SNAPSHOT es justo lo contrario, una versión en desarrollo que va cambiando, y las ramas y etiquetas son mecanismos del control de versiones."
-    },
-    {
-      "id": "26",
-      "tema": 23,
-      "enunciado": "Las herramientas CASE que cubren la construcción, las pruebas y la implantación, con funciones como la generación de código y la depuración, se denominan:",
-      "opciones": [
-        "Upper CASE",
-        "Middle CASE",
-        "I-CASE",
-        "Lower CASE"
-      ],
-      "correcta": 3,
-      "explicacion": "Las **Lower CASE** (L-CASE) cubren las fases finales: **construcción, pruebas e implantación**, con generación de código. Las Upper CASE cubren la planificación y el análisis de requisitos, las Middle CASE el análisis y el diseño, y las I-CASE todo el ciclo con un repositorio común."
-    },
-    {
-      "id": "27",
-      "tema": 23,
-      "enunciado": "Obtener el diagrama entidad-relación a partir de una base de datos que ya existe es un ejemplo de:",
-      "opciones": [
-        "Ingeniería directa",
-        "Ingeniería inversa",
-        "Ingeniería de ida y vuelta",
-        "Andamiaje (scaffolding)"
-      ],
-      "correcta": 1,
-      "explicacion": "La **ingeniería inversa** va **del código o la base de datos al modelo**. La directa hace el camino contrario (del modelo al código, por ejemplo el DDL desde un modelo de datos), la de ida y vuelta sincroniza ambos sentidos y el andamiaje genera la estructura de un proyecto."
-    },
-    {
-      "id": "28",
-      "tema": 23,
-      "enunciado": "En la arquitectura dirigida por modelos (MDA) de la OMG, ¿en qué orden se transforman los modelos hasta llegar al código?",
-      "opciones": [
-        "PIM → CIM → PSM → código",
-        "CIM → PIM → PSM → código",
-        "CIM → PSM → PIM → código",
-        "PSM → PIM → CIM → código"
-      ],
-      "correcta": 1,
-      "explicacion": "El orden es **CIM** (independiente de la computación) → **PIM** (independiente de la plataforma) → **PSM** (específico de la plataforma) → **código**. Truco: se va de lo más abstracto a lo más concreto, y la plataforma (la «S» de *Specific*) aparece al final."
-    },
-    {
-      "id": "29",
-      "tema": 23,
-      "enunciado": "Hoy en día, ¿qué designa el nombre «Swagger»?",
-      "opciones": [
-        "La especificación estándar que mantiene la OpenAPI Initiative",
-        "Un conjunto de herramientas, como Swagger UI, Swagger Editor y Swagger Codegen",
-        "Un formato para describir servicios SOAP",
-        "Un estándar para describir API basadas en eventos"
-      ],
-      "correcta": 1,
-      "explicacion": "Hoy **Swagger** es el nombre de las **herramientas** de SmartBear (Swagger UI, Editor, Codegen), mientras que la especificación se llama **OpenAPI** y la mantiene la OpenAPI Initiative (Linux Foundation). Los servicios SOAP se describen con WSDL y las API de eventos con AsyncAPI."
-    },
-    {
-      "id": "30",
-      "tema": 23,
-      "enunciado": "¿Qué formato se utiliza para describir API basadas en eventos y mensajería?",
-      "opciones": [
-        "WSDL",
-        "RAML",
-        "OpenAPI",
-        "AsyncAPI"
-      ],
-      "correcta": 3,
-      "explicacion": "**AsyncAPI** describe **API basadas en eventos y mensajería**. OpenAPI y RAML describen API REST, y WSDL describe servicios SOAP."
-    },
-    {
-      "id": "31",
-      "tema": 23,
-      "enunciado": "¿Qué modelo de ciclo de vida es una variante de la cascada que asocia cada fase de definición con su nivel de prueba correspondiente?",
-      "opciones": [
-        "Modelo en V",
-        "Espiral",
-        "Incremental",
-        "RAD"
-      ],
-      "correcta": 0,
-      "explicacion": "El **modelo en V** empareja cada fase de definición con un nivel de prueba (por ejemplo, requisitos del usuario con aceptación), así que **planifica la verificación desde el inicio**, aunque es igual de rígido que la cascada. La espiral destaca por el análisis de riesgos y el incremental por las entregas parciales."
-    },
-    {
-      "id": "32",
-      "tema": 23,
-      "enunciado": "En el modelo de prototipado, ¿cómo se llama el prototipo que se construye solo para aclarar los requisitos con el usuario y después se descarta?",
-      "opciones": [
-        "Evolutivo",
-        "Desechable",
-        "Incremental",
-        "Iterativo"
-      ],
-      "correcta": 1,
-      "explicacion": "El prototipo **desechable** solo sirve para **validar requisitos** y luego se tira. El **evolutivo**, en cambio, se va refinando hasta convertirse en el producto. El riesgo del prototipado es acabar usando como producto un prototipo que no se diseñó para ello."
-    },
-    {
-      "id": "33",
-      "tema": 23,
-      "enunciado": "¿Cuáles son, en orden, las fases de RUP?",
-      "opciones": [
-        "Inicio, elaboración, construcción y transición",
-        "Análisis, diseño, construcción y pruebas",
-        "Inicio, planificación, ejecución y cierre",
-        "Elaboración, inicio, construcción y transición"
-      ],
-      "correcta": 0,
-      "explicacion": "Las fases de RUP son **inicio** (*inception*), **elaboración**, **construcción** y **transición**, cada una con sus iteraciones. Análisis, diseño o pruebas son **disciplinas**, que se trabajan en todas las fases, y la opción c recuerda a las fases de la gestión de proyectos."
-    },
-    {
-      "id": "34",
-      "tema": 23,
-      "enunciado": "En Métrica v3, ¿en qué proceso se estudian las alternativas de solución, su coste-beneficio y sus riesgos para proponer una solución?",
-      "opciones": [
-        "PSI",
-        "ASI",
-        "EVS",
-        "DSI"
-      ],
-      "correcta": 2,
-      "explicacion": "En el **Estudio de Viabilidad del Sistema (EVS)** se analizan las alternativas, su coste-beneficio y los riesgos para obtener la **solución propuesta**. PSI es la planificación de sistemas de información, ASI produce el catálogo de requisitos y los modelos, y DSI el diseño detallado."
-    },
-    {
-      "id": "35",
-      "tema": 23,
-      "enunciado": "En Métrica v3, las pruebas unitarias, de integración y de sistema se ejecutan en el proceso:",
-      "opciones": [
-        "DSI",
-        "CSI",
-        "IAS",
-        "ASI"
-      ],
-      "correcta": 1,
-      "explicacion": "Las pruebas **unitarias, de integración y de sistema** se ejecutan en **CSI** (Construcción del Sistema de Información). Las de implantación y aceptación van en IAS, y el plan de pruebas se especifica en ASI."
-    },
-    {
-      "id": "36",
-      "tema": 23,
-      "enunciado": "En el modelo de madurez CMMI, ¿qué nombre recibe el nivel 4?",
-      "opciones": [
-        "Definido",
-        "Gestionado",
-        "En optimización",
-        "Gestionado cuantitativamente"
-      ],
-      "correcta": 3,
-      "explicacion": "Los niveles de CMMI son: 1 **inicial**, 2 **gestionado**, 3 **definido**, 4 **gestionado cuantitativamente** y 5 **en optimización**. El error típico es confundir el 2 y el 4, que se llaman parecido; el 4 añade la medición cuantitativa."
-    },
-    {
-      "id": "37",
-      "tema": 23,
-      "enunciado": "Según el Manifiesto ágil de 2001, se valora más el software funcionando que:",
-      "opciones": [
-        "Los procesos y herramientas",
-        "La negociación contractual",
-        "La documentación extensiva",
-        "Seguir un plan"
-      ],
-      "correcta": 2,
-      "explicacion": "El manifiesto valora el **software funcionando por encima de la documentación extensiva**. Las otras parejas son individuos e interacciones sobre procesos y herramientas, colaboración con el cliente sobre negociación contractual, y respuesta ante el cambio sobre seguir un plan."
-    },
-    {
-      "id": "38",
-      "tema": 23,
-      "enunciado": "Según la Guía Scrum 2020, ¿cuál es la duración máxima de la Sprint Retrospective en un Sprint de un mes?",
-      "opciones": [
-        "1 hora",
-        "4 horas",
-        "8 horas",
-        "3 horas"
-      ],
-      "correcta": 3,
-      "explicacion": "Para un Sprint de un mes, la **Retrospective dura hasta 3 horas**, la **Review 4 horas** y el **Planning 8 horas**; en Sprints más cortos, los eventos suelen ser más breves. Truco: 8-4-3, de la planificación al cierre."
-    },
-    {
-      "id": "39",
-      "tema": 23,
-      "enunciado": "Según la Guía Scrum 2020, el Scrum Team es:",
-      "opciones": [
-        "Autogestionado y multifuncional, normalmente de 10 personas o menos",
-        "Autoorganizado, con un equipo de desarrollo separado del Product Owner y del Scrum Master",
-        "Dirigido por el Scrum Master, que asigna las tareas",
-        "De 3 a 9 Developers más el Product Owner y el Scrum Master, sin límite total"
-      ],
-      "correcta": 0,
-      "explicacion": "La guía de 2020 define un equipo **autogestionado**, **multifuncional** y pequeño, **normalmente de 10 personas o menos**, sin subequipos ni jerarquías. «Autoorganizado» y el «equipo de desarrollo» son términos de la guía de 2017, y el Scrum Master no asigna tareas: es un líder que sirve."
-    },
-    {
-      "id": "40",
-      "tema": 23,
-      "enunciado": "¿Cuál de estas prácticas NO es propia de la Programación Extrema (XP)?",
-      "opciones": [
-        "Programación en parejas",
-        "Desarrollo guiado por pruebas (TDD)",
-        "Limitar el trabajo en curso de cada columna de un tablero",
-        "Refactorización"
-      ],
-      "correcta": 2,
-      "explicacion": "**Limitar el WIP por columna** es la práctica central de **Kanban**, no de XP. La programación en parejas, el TDD y la refactorización son prácticas de XP (Kent Beck), junto con la integración continua, las entregas pequeñas y el cliente in situ."
-    },
-    {
-      "id": "41",
-      "tema": 23,
-      "enunciado": "¿Qué estrategia de despliegue libera la nueva versión primero a un pequeño porcentaje de usuarios antes de extenderla a todos?",
-      "opciones": [
-        "Canary",
-        "Blue-green",
-        "Rolling",
-        "Feature flags"
-      ],
-      "correcta": 0,
-      "explicacion": "El despliegue **canary** expone la nueva versión a **un porcentaje de usuarios** para vigilar su comportamiento. Blue-green mantiene dos entornos y conmuta entre ellos, rolling actualiza por lotes de servidores y los feature flags activan o desactivan funcionalidades sin desplegar."
-    },
-    {
-      "id": "42",
-      "tema": 23,
-      "enunciado": "¿Dónde se definen los flujos de trabajo de CI/CD de GitHub Actions?",
-      "opciones": [
-        "En el fichero .gitlab-ci.yml",
-        "En ficheros .yml del directorio .github/workflows/",
-        "En el fichero Jenkinsfile",
-        "En el fichero pom.xml"
-      ],
-      "correcta": 1,
-      "explicacion": "GitHub Actions lee los flujos de **.github/workflows/*.yml**. .gitlab-ci.yml es el fichero de **GitLab CI/CD**, el Jenkinsfile es el de Jenkins y pom.xml es el descriptor de construcción de Maven."
-    },
-    {
-      "id": "43",
-      "tema": 23,
-      "enunciado": "La pregunta «¿estamos construyendo el producto correcto?», es decir, el que necesita el usuario, corresponde a la:",
-      "opciones": [
-        "Verificación",
-        "Depuración",
-        "Validación",
-        "Inspección"
-      ],
-      "correcta": 2,
-      "explicacion": "La **validación** comprueba que se construye el **producto correcto** (lo que necesita el usuario), y la **verificación** que se construye **correctamente** (conforme a la especificación). La depuración localiza y corrige defectos, y no es probar."
-    },
-    {
-      "id": "44",
-      "tema": 23,
-      "enunciado": "Un programador se equivoca al escribir una condición; el código queda con una imperfección y, al ejecutarlo, la pantalla muestra un importe incorrecto. Según la terminología de pruebas, ese importe incorrecto observable es:",
-      "opciones": [
-        "Un error",
-        "Un defecto",
-        "Una equivocación",
-        "Un fallo"
-      ],
-      "correcta": 3,
-      "explicacion": "La cadena es **error → defecto → fallo**: el **error** es la acción humana equivocada, el **defecto** la imperfección que queda en el código y el **fallo** el **comportamiento observable incorrecto** al ejecutarlo. «Equivocación» es otro nombre del error."
-    },
-    {
-      "id": "45",
-      "tema": 23,
-      "enunciado": "Un campo admite edades de 18 a 65 años, ambas incluidas. Aplicando el análisis de valores límite, ¿qué valores se prueban como mínimo?",
-      "opciones": [
-        "17, 18, 65 y 66",
-        "18, 40 y 65",
-        "0, 18, 65 y 100",
-        "19 y 64"
-      ],
-      "correcta": 0,
-      "explicacion": "Los valores límite se prueban **en cada frontera y justo fuera de ella**: **17, 18, 65 y 66** (a veces también 19 y 64). Un valor central como 40 es propio de las **particiones de equivalencia** (<18, 18-65 y >65), no de los valores límite."
-    },
-    {
-      "id": "46",
-      "tema": 23,
-      "enunciado": "¿Cuál es la complejidad ciclomática de este método? (todas las condiciones son simples)\nif (a > 0) { x = 1; }\nwhile (i < n) {\n  if (v[i] == 0) { c++; }\n  i++;\n}",
-      "opciones": [
-        "3",
-        "5",
-        "4",
-        "2"
-      ],
-      "correcta": 2,
-      "explicacion": "**V(G) = número de decisiones + 1**. Hay **3 decisiones** (el primer if, el while y el if anidado), así que V(G) = 3 + 1 = **4**. El 3 sale de olvidar sumar 1, y anidar un if no cuenta doble: cada condición simple suma una sola vez."
-    },
-    {
-      "id": "47",
-      "tema": 23,
-      "enunciado": "Las pruebas de aceptación que realizan los usuarios en su propio entorno, fuera del entorno del desarrollador, se denominan:",
-      "opciones": [
-        "Pruebas alfa",
-        "Pruebas de humo",
-        "Pruebas de regresión",
-        "Pruebas beta"
-      ],
-      "correcta": 3,
-      "explicacion": "Las pruebas **beta** las hacen usuarios **en su propio entorno**; las **alfa**, usuarios **en el entorno del desarrollador**. Las de humo comprueban rápido lo básico tras una construcción y las de regresión que un cambio no rompe lo anterior."
-    },
-    {
-      "id": "48",
-      "tema": 23,
-      "enunciado": "¿Qué doble de prueba, además de simular una dependencia, verifica las llamadas que ha recibido?",
-      "opciones": [
-        "Stub",
-        "Mock",
-        "Dummy",
-        "Fake"
-      ],
-      "correcta": 1,
-      "explicacion": "Un **mock verifica las llamadas recibidas** (cuáles, cuántas veces, con qué argumentos). Un **stub** solo devuelve respuestas predefinidas, un dummy se pasa sin usarse y un fake es una implementación simplificada que funciona (por ejemplo, una base de datos en memoria)."
-    },
-    {
-      "id": "49",
-      "tema": 23,
-      "enunciado": "En BDD, los escenarios escritos en Gherkin siguen la estructura:",
-      "opciones": [
-        "Given / When / Then",
-        "Arrange / Act / Assert",
-        "Rojo / Verde / Refactorizar",
-        "Setup / Exercise / Teardown"
-      ],
-      "correcta": 0,
-      "explicacion": "Gherkin usa **Given / When / Then** (Dado / Cuando / Entonces) para escribir escenarios en lenguaje natural, que después ejecuta una herramienta como **Cucumber**. Rojo / Verde / Refactorizar es el ciclo de TDD."
-    },
-    {
-      "id": "50",
-      "tema": 23,
-      "enunciado": "¿Qué hace git reset --soft HEAD~1?",
-      "opciones": [
-        "Elimina el último commit y descarta todos sus cambios",
-        "Deshace el último commit y deja sus cambios en el directorio de trabajo, pero fuera del índice",
-        "Deshace el último commit y conserva sus cambios en el índice y en el directorio de trabajo",
-        "Crea un commit nuevo que invierte el último"
-      ],
-      "correcta": 2,
-      "explicacion": "**--soft** mueve HEAD al commit anterior y **conserva el índice y el directorio de trabajo**, así que los cambios quedan preparados para volver a confirmarlos. La opción a es **--hard** (lo descarta todo), la b es **--mixed** (la opción por defecto) y la d es **git revert**."
-    },
-    {
-      "id": "51",
-      "tema": 23,
-      "enunciado": "Se ejecuta git merge feature y la rama actual no ha avanzado desde que se creó feature. ¿Qué hace Git por defecto?",
-      "opciones": [
-        "Crea un commit de fusión con dos padres",
-        "Genera siempre un conflicto",
-        "Reescribe los commits de feature con hashes nuevos",
-        "Avanza el puntero de la rama actual (fast-forward), sin commit de fusión"
-      ],
-      "correcta": 3,
-      "explicacion": "Si la rama destino no ha avanzado, el merge es un **fast-forward**: Git solo **mueve el puntero** y no crea commit de fusión. Para forzar ese commit se usa **--no-ff**. Reescribir los commits con hashes nuevos es lo que hace rebase."
-    },
-    {
-      "id": "52",
-      "tema": 23,
-      "enunciado": "¿Qué comando de Git guarda temporalmente los cambios sin confirmar para poder cambiar de rama y recuperarlos después?",
-      "opciones": [
-        "git stash",
-        "git restore",
-        "git revert",
-        "git tag"
-      ],
-      "correcta": 0,
-      "explicacion": "**git stash** aparta los cambios sin confirmar y **git stash pop** los recupera. git restore descarta los cambios del directorio de trabajo (se pierden), git revert crea un commit que deshace otro y git tag pone etiquetas."
-    },
-    {
-      "id": "53",
-      "tema": 23,
-      "enunciado": "¿Qué comando de Git hace una búsqueda binaria en el historial para localizar el commit que introdujo un fallo?",
-      "opciones": [
-        "git bisect",
-        "git blame",
-        "git cherry-pick",
-        "git log --graph"
-      ],
-      "correcta": 0,
-      "explicacion": "**git bisect** hace una **búsqueda binaria**: se marcan un commit bueno y uno malo, y Git va partiendo el intervalo hasta dar con el culpable. git blame muestra el autor de cada línea, cherry-pick aplica un commit concreto y log --graph dibuja el historial."
-    },
-    {
-      "id": "54",
-      "tema": 23,
-      "enunciado": "¿Cuál de estos sistemas de control de versiones es distribuido?",
-      "opciones": [
-        "CVS",
-        "Subversion",
-        "Mercurial",
-        "Perforce"
-      ],
-      "correcta": 2,
-      "explicacion": "**Mercurial** es **distribuido**, como Git y Bazaar: cada clon tiene el repositorio completo y se puede trabajar sin conexión. CVS, Subversion y Perforce son **centralizados**: un servidor con el repositorio y clientes con una copia de trabajo."
-    },
-    {
-      "id": "55",
-      "tema": 23,
-      "enunciado": "Durante un git merge surge un conflicto. Una vez editado el fichero para eliminar las marcas <<<<<<<, ======= y >>>>>>>, ¿cómo se completa la fusión?",
-      "opciones": [
-        "Con git push --force",
-        "Con git add del fichero y git commit",
-        "Con git reset --hard",
-        "Con git stash pop"
-      ],
-      "correcta": 1,
-      "explicacion": "Tras resolver el conflicto se marca el fichero como resuelto con **git add** y se completa la fusión con **git commit** (en un rebase sería git rebase --continue). reset --hard descartaría el trabajo y push --force sobrescribiría el remoto."
-    },
-    {
-      "id": "56",
-      "tema": 23,
-      "enunciado": "¿Qué estrategia de ramas utiliza las ramas main, develop, feature/*, release/* y hotfix/*?",
-      "opciones": [
-        "GitHub Flow",
-        "Trunk-based development",
-        "GitLab Flow",
-        "Git Flow"
-      ],
-      "correcta": 3,
-      "explicacion": "**Git Flow** (Vincent Driessen, 2010) usa **main, develop, feature/*, release/* y hotfix/*** y encaja con versiones planificadas. GitHub Flow tiene solo main y ramas cortas con pull request; GitLab Flow añade ramas de entorno; y en trunk-based todos integran a menudo en la rama principal."
-    },
-    {
-      "id": "57",
-      "tema": 23,
-      "enunciado": "En GitLab, ¿cómo se denomina la solicitud para integrar una rama en otra con revisión de código, comentarios y ejecución de CI?",
-      "opciones": [
-        "Merge request",
-        "Pull request",
-        "Fork",
-        "Issue"
-      ],
-      "correcta": 0,
-      "explicacion": "En **GitLab** se llama **merge request**; en GitHub y Bitbucket, **pull request**. Un fork es una copia propia de un repositorio ajeno y una issue es una incidencia (error, tarea o mejora)."
-    },
-    {
-      "id": "58",
-      "tema": 23,
-      "enunciado": "Según el artículo 157 de la Ley 40/2015, antes de desarrollar una nueva aplicación, las Administraciones deben:",
-      "opciones": [
-        "Publicar su código en GitHub",
-        "Licenciarla con la GPL",
-        "Consultar si existen soluciones disponibles para su reutilización",
-        "Obtener autorización previa de la Comisión Europea"
-      ],
-      "correcta": 2,
-      "explicacion": "El **art. 157 de la Ley 40/2015** obliga a **consultar si ya existen soluciones reutilizables** antes de desarrollar o adquirir una nueva, y a poner a disposición de otras Administraciones las aplicaciones propias. El art. 158 regula la transferencia de tecnología (directorios de aplicaciones, como el CTT)."
-    },
-    {
-      "id": "59",
-      "tema": 23,
-      "enunciado": "¿Qué licencia de código abierto elaboró la Comisión Europea?",
-      "opciones": [
-        "MIT",
-        "EUPL",
-        "Apache 2.0",
-        "GPL"
-      ],
-      "correcta": 1,
-      "explicacion": "La **EUPL** (*European Union Public Licence*) es la licencia de la **Comisión Europea**. La GPL es una licencia *copyleft* de la Free Software Foundation, y Apache 2.0 y MIT son licencias permisivas."
-    },
-    {
-      "id": "60",
-      "tema": 23,
-      "enunciado": "¿Qué es un fork en una plataforma de desarrollo colaborativo como GitHub?",
-      "opciones": [
-        "Una rama protegida que exige revisión antes de integrar",
-        "Una etiqueta anotada que marca una versión",
-        "Un commit que combina todos los de una rama",
-        "Una copia propia de un repositorio ajeno para proponer cambios sin tener permiso de escritura"
-      ],
-      "correcta": 3,
-      "explicacion": "Un **fork** es una **copia propia de un repositorio ajeno** en la plataforma. Permite trabajar y luego abrir un pull request al original **sin permiso de escritura** en él. El flujo típico es fork → clone → rama → commits → push al fork → pull request. La opción c describe un *squash merge*."
-    }
-  ]
+ "titulo": "Tema 23 · test",
+ "fuente": "propio",
+ "tema": 23,
+ "convocatoria": null,
+ "minutos": 45,
+ "origen": "Doc «Tema 22. Accesibilidad, usabilidad y seguridad en el desarrollo»: test del doc (01-20) y preguntas nuevas sobre su contenido (21-60)",
+ "actualizado": "2026-11-12",
+ "preguntas": [
+  {
+   "id": "01",
+   "tema": 23,
+   "enunciado": "¿Qué nivel de conformidad WCAG exige la normativa europea y española de accesibilidad web del sector público?",
+   "opciones": [
+    "A",
+    "AA",
+    "AAA",
+    "Ninguno, solo recomienda"
+   ],
+   "correcta": 1,
+   "explicacion": "Se exige el **nivel AA**: la norma armonizada EN 301 549 V3.2.1, que da presunción de conformidad con el RD 1112/2018 y la Directiva 2016/2102, incorpora **WCAG 2.1 AA**. El nivel A es el mínimo y el AAA no se exige como política general para sitios enteros."
+  },
+  {
+   "id": "02",
+   "tema": 23,
+   "enunciado": "Los cuatro principios de las WCAG son:",
+   "opciones": [
+    "Perceptible, operable, comprensible y robusto",
+    "Perceptible, usable, compatible y robusto",
+    "Visible, operable, sencillo y seguro",
+    "Accesible, usable, comprensible y fiable"
+   ],
+   "correcta": 0,
+   "explicacion": "Los principios son **POUR: perceptible, operable, comprensible y robusto**, que el art. 5 del RD 1112/2018 también recoge. Las demás opciones mezclan términos parecidos («usable», «compatible»); «Compatible» es el nombre de la pauta 4.1, no un principio."
+  },
+  {
+   "id": "03",
+   "tema": 23,
+   "enunciado": "Según el criterio 1.4.3 (AA), la relación de contraste mínima del texto normal es:",
+   "opciones": [
+    "3:1",
+    "4,5:1",
+    "7:1",
+    "21:1"
+   ],
+   "correcta": 1,
+   "explicacion": "El criterio 1.4.3 Contraste (mínimo), de nivel AA, exige **4,5:1** para el texto normal. 3:1 es lo que se pide al texto grande, 7:1 es el contraste mejorado (1.4.6, AAA) y 21:1 es el máximo posible (negro sobre blanco)."
+  },
+  {
+   "id": "04",
+   "tema": 23,
+   "enunciado": "¿Qué criterio de éxito elimina WCAG 2.2?",
+   "opciones": [
+    "1.1.1 Contenido no textual",
+    "2.4.7 Foco visible",
+    "4.1.1 Procesamiento",
+    "4.1.2 Nombre, función, valor"
+   ],
+   "correcta": 2,
+   "explicacion": "WCAG 2.2 **retira el 4.1.1 Procesamiento** (*Parsing*) por considerarlo obsoleto. 1.1.1, 2.4.7 y 4.1.2 siguen vigentes. Truco: 2.2 añade 9 criterios y quita 1."
+  },
+  {
+   "id": "05",
+   "tema": 23,
+   "enunciado": "El criterio 2.5.8 Tamaño del objetivo (mínimo), de WCAG 2.2, fija:",
+   "opciones": [
+    "24 × 24 píxeles CSS, nivel AA",
+    "44 × 44 píxeles CSS, nivel A",
+    "48 × 48 píxeles, nivel AAA",
+    "16 × 16 píxeles, nivel AA"
+   ],
+   "correcta": 0,
+   "explicacion": "El 2.5.8, nuevo en WCAG 2.2, pide objetivos de al menos **24 × 24 px CSS** en **nivel AA**. Los 44 × 44 px corresponden al 2.5.5 Tamaño del objetivo (mejorado), que es de nivel AAA, no A."
+  },
+  {
+   "id": "06",
+   "tema": 23,
+   "enunciado": "El Real Decreto 1112/2018 transpone:",
+   "opciones": [
+    "La Directiva (UE) 2019/882",
+    "La Directiva (UE) 2016/2102",
+    "La Directiva (UE) 2022/2555",
+    "El Reglamento (UE) 2016/679"
+   ],
+   "correcta": 1,
+   "explicacion": "El RD 1112/2018 transpone la **Directiva (UE) 2016/2102**, sobre accesibilidad de sitios web y apps del **sector público**. La Directiva 2019/882 (Acta Europea de Accesibilidad) la transpone la Ley 11/2023, la 2022/2555 es la NIS2 y el Reglamento 2016/679 es el RGPD, que además no necesita transposición."
+  },
+  {
+   "id": "07",
+   "tema": 23,
+   "enunciado": "Según el RD 1112/2018, las aplicaciones móviles del sector público deben ser accesibles desde:",
+   "opciones": [
+    "20-9-2019",
+    "20-9-2020",
+    "23-6-2021",
+    "28-6-2025"
+   ],
+   "correcta": 2,
+   "explicacion": "Las **apps móviles** deben ser accesibles desde el **23-6-2021**. Las webs nuevas, desde el 20-9-2019 (un año después de la entrada en vigor), las ya existentes desde el 20-9-2020 (dos años), y el 28-6-2025 es la fecha de aplicación de la Ley 11/2023."
+  },
+  {
+   "id": "08",
+   "tema": 23,
+   "enunciado": "Una reclamación del art. 13 del RD 1112/2018 que no se resuelve en plazo:",
+   "opciones": [
+    "Se entiende estimada a los 20 días hábiles",
+    "Se entiende desestimada a los 2 meses",
+    "Se entiende estimada a los 3 meses",
+    "Pasa al Defensor del Pueblo"
+   ],
+   "correcta": 1,
+   "explicacion": "La reclamación del art. 13 tiene un plazo de resolución de **2 meses** y el **silencio es desestimatorio**. Los 20 días hábiles son el plazo para responder a una queja o solicitud de información accesible (art. 12), no a una reclamación."
+  },
+  {
+   "id": "09",
+   "tema": 23,
+   "enunciado": "En la AGE, las unidades responsables de accesibilidad se designan en:",
+   "opciones": [
+    "Las Subsecretarías de cada departamento",
+    "La Secretaría General de Administración Digital",
+    "Las Delegaciones del Gobierno",
+    "Cada unidad que publique contenidos"
+   ],
+   "correcta": 0,
+   "explicacion": "Según el art. 16 del RD 1112/2018, en la AGE las unidades responsables de accesibilidad están en las **Subsecretarías** de cada departamento; en las comunidades autónomas hay una para todo su ámbito. La SGAD es la que ejerce el seguimiento y publica el Observatorio de Accesibilidad Web."
+  },
+  {
+   "id": "10",
+   "tema": 23,
+   "enunciado": "La declaración de accesibilidad debe actualizarse:",
+   "opciones": [
+    "Cada tres años",
+    "Solo cuando cambie la normativa",
+    "Al menos una vez al año o tras cada revisión",
+    "Cada seis meses"
+   ],
+   "correcta": 2,
+   "explicacion": "El art. 15 del RD 1112/2018 obliga a actualizar la declaración **al menos una vez al año o tras cada revisión**. Cada tres años es la periodicidad del informe a la Comisión Europea, no de la declaración."
+  },
+  {
+   "id": "11",
+   "tema": 23,
+   "enunciado": "La versión de EN 301 549 citada hoy como norma armonizada en el DOUE es:",
+   "opciones": [
+    "V1.1.2, que incorpora WCAG 2.0",
+    "V2.1.2, que incorpora WCAG 2.2",
+    "V3.2.1, que incorpora WCAG 2.1 AA",
+    "V4.1.1, que incorpora WCAG 3.0"
+   ],
+   "correcta": 2,
+   "explicacion": "La armonizada vigente es la **V3.2.1 (2021)**, que incorpora **WCAG 2.1 AA** (en España, UNE-EN 301549:2022). La V2.1.2 incorporaba WCAG 2.1, no 2.2, y la V4.1.1, publicada en 2026, incorpora WCAG 2.2 y aún no está citada en el DOUE. WCAG 3.0 es solo un borrador."
+  },
+  {
+   "id": "12",
+   "tema": 23,
+   "enunciado": "La Ley 11/2023, en materia de accesibilidad de productos y servicios:",
+   "opciones": [
+    "Transpone la Directiva (UE) 2019/882 y sus requisitos se aplican desde el 28-6-2025",
+    "Deroga el RD 1112/2018",
+    "Solo afecta a sitios web públicos",
+    "Obliga a las microempresas que prestan servicios sin excepción"
+   ],
+   "correcta": 0,
+   "explicacion": "Su **título I transpone la Directiva (UE) 2019/882** (Acta Europea de Accesibilidad) y los requisitos se aplican desde el **28-6-2025**. No deroga el RD 1112/2018, que sigue regulando el sector público; se dirige sobre todo a productos y servicios del sector privado y **exime a las microempresas** que prestan servicios."
+  },
+  {
+   "id": "13",
+   "tema": 23,
+   "enunciado": "Según ISO 9241-11, la usabilidad se mide por:",
+   "opciones": [
+    "Rapidez, seguridad y coste",
+    "Efectividad, eficiencia y satisfacción",
+    "Accesibilidad, fiabilidad y portabilidad",
+    "Estética, consistencia y ayuda"
+   ],
+   "correcta": 1,
+   "explicacion": "ISO 9241-11 define la usabilidad como el grado en que un producto permite a usuarios concretos lograr objetivos con **efectividad, eficiencia y satisfacción** en un contexto de uso. Truco: las tres «E/S». Fiabilidad y portabilidad son características de calidad del software, no de usabilidad."
+  },
+  {
+   "id": "14",
+   "tema": 23,
+   "enunciado": "En el ENS (RD 311/2022), la medida de bloqueo del puesto de trabajo es:",
+   "opciones": [
+    "mp.eq.1",
+    "mp.eq.2",
+    "mp.info.6",
+    "op.exp.6"
+   ],
+   "correcta": 1,
+   "explicacion": "El **bloqueo del puesto** es la medida **mp.eq.2**. mp.eq.1 es el puesto de trabajo despejado, mp.info.6 las copias de seguridad y op.exp.6 la protección frente a código dañino."
+  },
+  {
+   "id": "15",
+   "tema": 23,
+   "enunciado": "Una copia de seguridad diferencial guarda:",
+   "opciones": [
+    "Todos los datos",
+    "Los cambios desde la última copia de cualquier tipo",
+    "Los cambios desde la última copia completa",
+    "Solo los ficheros de sistema"
+   ],
+   "correcta": 2,
+   "explicacion": "La **diferencial** guarda los cambios **desde la última completa**, y para restaurar basta con la completa más la última diferencial. La opción b describe la **incremental**, que parte de la última copia de cualquier tipo; la opción a es la copia completa."
+  },
+  {
+   "id": "16",
+   "tema": 23,
+   "enunciado": "En el OWASP Top 10:2025, la categoría A01 es:",
+   "opciones": [
+    "Inyección",
+    "Fallos criptográficos",
+    "Pérdida de control de acceso",
+    "Configuración de seguridad incorrecta"
+   ],
+   "correcta": 2,
+   "explicacion": "**A01:2025 es la Pérdida de control de acceso** (*Broken Access Control*), que además absorbe SSRF. En 2025 la configuración incorrecta es A02, los fallos criptográficos A04 y la inyección A05."
+  },
+  {
+   "id": "17",
+   "tema": 23,
+   "enunciado": "¿Qué categoría es nueva en el OWASP Top 10:2025?",
+   "opciones": [
+    "Diseño inseguro",
+    "Manejo inadecuado de condiciones excepcionales",
+    "Inyección",
+    "Fallos de autenticación"
+   ],
+   "correcta": 1,
+   "explicacion": "**A10:2025 Manejo inadecuado de condiciones excepcionales** es nueva, igual que A03 Fallos en la cadena de suministro de software. Diseño inseguro ya existía en 2021 (era A04), y la inyección y los fallos de autenticación vienen de ediciones anteriores."
+  },
+  {
+   "id": "18",
+   "tema": 23,
+   "enunciado": "La defensa principal contra la inyección SQL es:",
+   "opciones": [
+    "Cifrar la base de datos",
+    "Usar HTTPS",
+    "Consultas parametrizadas",
+    "Ocultar los mensajes de error"
+   ],
+   "correcta": 2,
+   "explicacion": "Las **consultas parametrizadas** (*prepared statements*) separan el código SQL de los datos, así que la entrada nunca se interpreta como SQL. Cifrar la base de datos o usar HTTPS protegen otras cosas, y ocultar los errores solo dificulta la explotación, no la evita."
+  },
+  {
+   "id": "19",
+   "tema": 23,
+   "enunciado": "Un script malicioso guardado en un comentario de un foro y ejecutado en el navegador de cada visitante es un:",
+   "opciones": [
+    "XSS almacenado",
+    "XSS reflejado",
+    "CSRF",
+    "SSRF"
+   ],
+   "correcta": 0,
+   "explicacion": "Es **XSS almacenado** (persistente): el código **queda guardado en el servidor** y se sirve a todos los visitantes, por eso es el más grave. En el XSS reflejado el código va en la propia petición; CSRF fuerza acciones sin ejecutar código en la página y SSRF hace que el servidor haga peticiones."
+  },
+  {
+   "id": "20",
+   "tema": 23,
+   "enunciado": "El SAST se caracteriza por:",
+   "opciones": [
+    "Atacar la aplicación en ejecución desde fuera",
+    "Analizar el código fuente sin ejecutarlo",
+    "Proteger la aplicación en producción",
+    "Ser una prueba manual de intrusión"
+   ],
+   "correcta": 1,
+   "explicacion": "**SAST = análisis estático** del código fuente **sin ejecutarlo** (caja blanca), por ejemplo con SonarQube o Semgrep. La opción a es el DAST, la c el RASP y la d el pentesting. Truco: la S de SAST es de *Static*; la D de DAST, de *Dynamic*."
+  },
+  {
+   "id": "21",
+   "tema": 23,
+   "enunciado": "¿Cómo se denomina la actividad de concebir desde el origen entornos, productos y servicios utilizables por todas las personas, en la mayor medida posible, sin necesidad de adaptación ni diseño especializado?",
+   "opciones": [
+    "Ajustes razonables",
+    "Accesibilidad universal",
+    "Diseño universal o diseño para todas las personas",
+    "Productos de apoyo"
+   ],
+   "correcta": 2,
+   "explicacion": "Es el **diseño universal** o «diseño para todas las personas»: se piensa **desde el origen** y **sin adaptación**. La accesibilidad universal es la condición que deben cumplir los entornos y productos (el resultado), los ajustes razonables son adaptaciones para un caso concreto y los productos de apoyo son tecnologías para la persona."
+  },
+  {
+   "id": "22",
+   "tema": 23,
+   "enunciado": "Las adaptaciones concretas para un caso particular cuando el diseño universal no basta, sin imponer una carga desproporcionada, se denominan:",
+   "opciones": [
+    "Ajustes razonables",
+    "Productos de apoyo",
+    "Diseño para todas las personas",
+    "Medidas de acción positiva"
+   ],
+   "correcta": 0,
+   "explicacion": "Son **ajustes razonables**: medidas **para un caso particular** cuando el diseño universal no es suficiente, siempre que no supongan una carga desproporcionada. Los productos de apoyo son tecnologías como lectores de pantalla o líneas braille, y el diseño para todas las personas actúa desde el origen, no caso por caso."
+  },
+  {
+   "id": "23",
+   "tema": 23,
+   "enunciado": "¿Cuál de los siguientes NO es uno de los siete principios del diseño universal formulados en 1997?",
+   "opciones": [
+    "Uso equitativo",
+    "Tolerancia al error",
+    "Bajo esfuerzo físico",
+    "Consistencia y estándares"
+   ],
+   "correcta": 3,
+   "explicacion": "**Consistencia y estándares** es una de las **heurísticas de Nielsen**, no un principio del diseño universal. Los siete principios del Center for Universal Design (Ron Mace, 1997) son: uso equitativo, flexibilidad, uso simple e intuitivo, información perceptible, tolerancia al error, bajo esfuerzo físico, y tamaño y espacio para el acercamiento y uso."
+  },
+  {
+   "id": "24",
+   "tema": 23,
+   "enunciado": "¿Cuál de las siguientes es una de las diez heurísticas de usabilidad de Nielsen?",
+   "opciones": [
+    "Tamaño y espacio para el acercamiento y uso",
+    "Reconocer antes que recordar",
+    "Uso equitativo",
+    "Información perceptible"
+   ],
+   "correcta": 1,
+   "explicacion": "**Reconocer antes que recordar** es una heurística de Nielsen (1994): el usuario no debería tener que memorizar información entre pantallas. Las otras tres opciones son principios del **diseño universal**, una confusión típica entre las dos listas."
+  },
+  {
+   "id": "25",
+   "tema": 23,
+   "enunciado": "¿Qué método de evaluación de la usabilidad realizan expertos, sin usuarios, revisando la interfaz frente a un conjunto de principios reconocidos?",
+   "opciones": [
+    "Test de usuarios",
+    "Pruebas A/B",
+    "Encuesta con la escala SUS",
+    "Evaluación heurística"
+   ],
+   "correcta": 3,
+   "explicacion": "La **evaluación heurística** la hacen **expertos sin usuarios**, comprobando la interfaz frente a principios como las heurísticas de Nielsen. El test de usuarios, las pruebas A/B y la encuesta SUS (10 ítems) son métodos **con usuarios**."
+  },
+  {
+   "id": "26",
+   "tema": 23,
+   "enunciado": "¿Qué norma ISO describe el diseño centrado en el usuario como un proceso iterativo de entender el contexto, especificar requisitos, diseñar y evaluar?",
+   "opciones": [
+    "ISO 9241-210",
+    "ISO 9241-11",
+    "ISO/IEC 40500",
+    "ISO/IEC 27001"
+   ],
+   "correcta": 0,
+   "explicacion": "El **diseño centrado en el usuario** se recoge en la **ISO 9241-210**. La ISO 9241-11 define la usabilidad (efectividad, eficiencia y satisfacción), la ISO/IEC 40500 es la versión ISO de las WCAG y la ISO/IEC 27001 trata los sistemas de gestión de la seguridad de la información."
+  },
+  {
+   "id": "27",
+   "tema": 23,
+   "enunciado": "¿Qué norma regula las condiciones básicas de acceso de las personas con discapacidad a las tecnologías, productos y servicios relacionados con la sociedad de la información y medios de comunicación social?",
+   "opciones": [
+    "El Real Decreto 1494/2007, de 12 de noviembre",
+    "El Real Decreto 1112/2018, de 7 de septiembre",
+    "La Ley 11/2023, de 8 de mayo",
+    "El Real Decreto 311/2022, de 3 de mayo"
+   ],
+   "correcta": 0,
+   "explicacion": "Es el **RD 1494/2007**, al que alude el enunciado del tema. El RD 1112/2018 derogó sus arts. 5 a 7 (accesibilidad web) al regular las webs y apps del sector público; la Ley 11/2023 trata productos y servicios del sector privado y el RD 311/2022 es el ENS."
+  },
+  {
+   "id": "28",
+   "tema": 23,
+   "enunciado": "¿Qué pautas de la WAI (W3C) se dirigen a las herramientas de autor, como gestores de contenidos y editores?",
+   "opciones": [
+    "WCAG",
+    "UAAG",
+    "WAI-ARIA",
+    "ATAG"
+   ],
+   "correcta": 3,
+   "explicacion": "Las **ATAG** (*Authoring Tool Accessibility Guidelines*) se dirigen a las **herramientas de autor**. Las WCAG son para el contenido web, las UAAG para navegadores y reproductores (*user agents*) y WAI-ARIA aporta atributos para aplicaciones dinámicas. Truco: la A de ATAG es de *Authoring*."
+  },
+  {
+   "id": "29",
+   "tema": 23,
+   "enunciado": "¿Cuántos criterios de conformidad tiene WCAG 2.2?",
+   "opciones": [
+    "78",
+    "86",
+    "61",
+    "87"
+   ],
+   "correcta": 1,
+   "explicacion": "WCAG 2.2 tiene **86 criterios** (31 A, 24 AA y 31 AAA). Sale de los **78 de WCAG 2.1 + 9 nuevos − 1 retirado** (el 4.1.1). 87 es el error de olvidar la retirada del 4.1.1, y 61 era la cifra de WCAG 2.0."
+  },
+  {
+   "id": "30",
+   "tema": 23,
+   "enunciado": "La pauta «2.1 Accesible por teclado» de WCAG 2.2 pertenece al principio:",
+   "opciones": [
+    "Operable",
+    "Perceptible",
+    "Comprensible",
+    "Robusto"
+   ],
+   "correcta": 0,
+   "explicacion": "Todas las pautas que empiezan por 2 son del principio **Operable** (teclado, tiempo suficiente, convulsiones, navegable y modalidades de entrada). Las que empiezan por 1 son de Perceptible, las de 3 de Comprensible y la 4.1 de Robusto. Truco: el primer número indica el principio en el orden POUR."
+  },
+  {
+   "id": "31",
+   "tema": 23,
+   "enunciado": "Un texto de 14 pt en negrita sobre fondo blanco tiene una relación de contraste de 3,5:1. Según WCAG 2.2:",
+   "opciones": [
+    "No cumple el 1.4.3, que exige 4,5:1 a todo texto",
+    "Cumple el contraste mejorado (1.4.6, AAA)",
+    "No cumple ningún criterio, porque el mínimo es 7:1",
+    "Cumple el 1.4.3 (AA), porque es texto grande"
+   ],
+   "correcta": 3,
+   "explicacion": "14 pt en negrita es **texto grande** (igual que 18 pt normal), y para él el 1.4.3 (AA) exige solo **3:1**, así que 3,5:1 **cumple**. No llega al AAA (1.4.6), que pide 4,5:1 en texto grande y 7:1 en texto normal. El 4,5:1 del 1.4.3 es para texto normal."
+  },
+  {
+   "id": "32",
+   "tema": 23,
+   "enunciado": "El criterio 1.4.4 Cambio de tamaño del texto (AA) exige que el texto pueda ampliarse sin pérdida de contenido ni de funcionalidad hasta el:",
+   "opciones": [
+    "150 %",
+    "400 %",
+    "200 %",
+    "300 %"
+   ],
+   "correcta": 2,
+   "explicacion": "El 1.4.4 exige poder ampliar el texto hasta el **200 %** sin pérdida. No hay que confundirlo con el 1.4.10 Reajuste (AA), que exige que no haga falta desplazarse en dos dimensiones con un ancho de **320 px CSS**."
+  },
+  {
+   "id": "33",
+   "tema": 23,
+   "enunciado": "Un formulario indica qué campos son obligatorios solo poniendo su etiqueta en color rojo. ¿Qué criterio WCAG incumple?",
+   "opciones": [
+    "1.4.3 Contraste (mínimo)",
+    "1.4.1 Uso del color",
+    "2.4.7 Foco visible",
+    "3.1.1 Idioma de la página"
+   ],
+   "correcta": 1,
+   "explicacion": "El **1.4.1 Uso del color** (nivel A) prohíbe que el color sea **el único medio** de transmitir información: hay que añadir, por ejemplo, un asterisco o el texto «obligatorio». El problema no es el contraste (1.4.3), sino que la información depende solo del color."
+  },
+  {
+   "id": "34",
+   "tema": 23,
+   "enunciado": "¿Cuál de estos criterios de conformidad es NUEVO en WCAG 2.2?",
+   "opciones": [
+    "1.4.10 Reajuste",
+    "2.4.7 Foco visible",
+    "3.3.8 Autenticación accesible (mínimo)",
+    "4.1.3 Mensajes de estado"
+   ],
+   "correcta": 2,
+   "explicacion": "El **3.3.8 Autenticación accesible (mínimo)**, de nivel AA, es uno de los 9 nuevos de WCAG 2.2: no se pueden exigir pruebas cognitivas como recordar o transcribir. El 1.4.10 y el 4.1.3 llegaron con WCAG 2.1, y el 2.4.7 Foco visible existe desde WCAG 2.0 (el nuevo es el 2.4.11 Foco no oculto)."
+  },
+  {
+   "id": "35",
+   "tema": 23,
+   "enunciado": "Según la primera regla de uso de WAI-ARIA, para crear un botón accesible lo correcto es:",
+   "opciones": [
+    "Usar el elemento nativo <button>",
+    "Usar un <div> con role=\"button\"",
+    "Usar un <span> con aria-label",
+    "Usar un <div> con tabindex=\"0\" y aria-pressed"
+   ],
+   "correcta": 0,
+   "explicacion": "La **primera regla de ARIA** dice que, si existe un **elemento HTML nativo** con la semántica necesaria, se use ese en lugar de ARIA. <button> ya trae rol, foco y manejo del teclado. Un <div> con role=\"button\" obliga a programar a mano el foco y las teclas."
+  },
+  {
+   "id": "36",
+   "tema": 23,
+   "enunciado": "¿Qué atributo WAI-ARIA hace que un lector de pantalla anuncie los cambios de una región de la página sin mover el foco?",
+   "opciones": [
+    "aria-hidden",
+    "aria-expanded",
+    "aria-describedby",
+    "aria-live"
+   ],
+   "correcta": 3,
+   "explicacion": "**aria-live** marca una región viva cuyos cambios se anuncian **sin mover el foco** (role=\"status\", del criterio 4.1.3, equivale a una región viva educada). aria-hidden oculta el elemento a los lectores, aria-expanded indica si algo está desplegado y aria-describedby asocia una descripción."
+  },
+  {
+   "id": "37",
+   "tema": 23,
+   "enunciado": "En la norma EN 301 549, ¿qué cláusula recoge los requisitos del software, incluidas las aplicaciones móviles?",
+   "opciones": [
+    "Cláusula 9",
+    "Cláusula 10",
+    "Cláusula 11",
+    "Cláusula 12"
+   ],
+   "correcta": 2,
+   "explicacion": "La **cláusula 11** es la de **software, incluidas las apps móviles**. La 9 es la web (incorpora las WCAG), la 10 los documentos no web y la 12 la documentación y los servicios de apoyo. Truco: 9 web, 10 documentos, 11 software, en orden."
+  },
+  {
+   "id": "38",
+   "tema": 23,
+   "enunciado": "Según el art. 3 del RD 1112/2018, ¿cuál de estos contenidos NO está excluido de su ámbito de aplicación?",
+   "opciones": [
+    "El contenido multimedia en directo",
+    "Los mapas en línea, si la información esencial se ofrece de forma accesible",
+    "Un formulario PDF publicado en 2024 y necesario para un trámite activo",
+    "Los contenidos de terceros ni financiados ni controlados por la entidad"
+   ],
+   "correcta": 2,
+   "explicacion": "La exclusión de ficheros ofimáticos solo alcanza a los **publicados antes del 20-9-2018**, y ni siquiera a esos si son **necesarios para trámites activos**; un PDF de 2024 para un trámite activo **debe ser accesible**. El multimedia en directo, los mapas en línea (con la información esencial accesible) y los contenidos de terceros no controlados sí están excluidos."
+  },
+  {
+   "id": "39",
+   "tema": 23,
+   "enunciado": "Según el art. 7 del RD 1112/2018, ¿cuál de estas razones puede justificar acogerse a la excepción por carga desproporcionada?",
+   "opciones": [
+    "La falta de prioridad del proyecto",
+    "La falta de tiempo para adaptar el sitio",
+    "La falta de conocimientos técnicos del personal",
+    "Una carga financiera u organizativa excesiva, evaluada por escrito"
+   ],
+   "correcta": 3,
+   "explicacion": "Solo cabe por una **carga financiera u organizativa excesiva**, con una evaluación inicial escrita que se revisa al menos una vez al año y se indica en la declaración. El RD dice expresamente que la **falta de prioridad, de tiempo o de conocimientos no la justifica**."
+  },
+  {
+   "id": "40",
+   "tema": 23,
+   "enunciado": "Una persona presenta una queja por la falta de accesibilidad de una web ministerial (art. 12 del RD 1112/2018). ¿En qué plazo debe responderse?",
+   "opciones": [
+    "10 días hábiles",
+    "20 días hábiles",
+    "1 mes",
+    "2 meses"
+   ],
+   "correcta": 1,
+   "explicacion": "Las quejas y solicitudes de información accesible se responden en **20 días hábiles**; sin respuesta, se entienden no aceptadas. 2 meses es el plazo de la **reclamación** del art. 13, y 10 días hábiles es el plazo del requerimiento de aclaración."
+  },
+  {
+   "id": "41",
+   "tema": 23,
+   "enunciado": "Según el RD 1112/2018, ¿desde qué fecha debían cumplir los requisitos de accesibilidad los sitios web del sector público que ya existían antes de su entrada en vigor?",
+   "opciones": [
+    "20-9-2019",
+    "20-9-2020",
+    "23-6-2021",
+    "28-6-2025"
+   ],
+   "correcta": 1,
+   "explicacion": "Los sitios **ya existentes** tenían **dos años** desde la entrada en vigor (20-9-2018), así que el plazo era el **20-9-2020** (la Directiva fija el 23-9-2020). El 20-9-2019 era para los sitios nuevos, el 23-6-2021 para las apps y el 28-6-2025 es la fecha de la Ley 11/2023."
+  },
+  {
+   "id": "42",
+   "tema": 23,
+   "enunciado": "¿Qué órgano ejerce las funciones de seguimiento del RD 1112/2018 y publica el Observatorio de Accesibilidad Web en el Portal de Administración Electrónica?",
+   "opciones": [
+    "La Secretaría General de Administración Digital (SGAD)",
+    "El Centro Criptológico Nacional (CCN)",
+    "La Agencia Española de Protección de Datos",
+    "El Defensor del Pueblo"
+   ],
+   "correcta": 0,
+   "explicacion": "El seguimiento corresponde al ministerio competente en función pública y administración digital, y lo ejerce la **SGAD**, que publica el **Observatorio de Accesibilidad Web** en el PAe. El CCN se ocupa de la ciberseguridad (guías CCN-STIC) y la AEPD de la protección de datos."
+  },
+  {
+   "id": "43",
+   "tema": 23,
+   "enunciado": "¿Cuál de estos servicios está incluido en el ámbito de los requisitos de accesibilidad de la Ley 11/2023?",
+   "opciones": [
+    "El portal web de un ministerio",
+    "Los servicios bancarios a consumidores",
+    "La sede electrónica de un ayuntamiento",
+    "La app de una consejería autonómica"
+   ],
+   "correcta": 1,
+   "explicacion": "La Ley 11/2023 incluye los **servicios bancarios a consumidores**, junto con el comercio electrónico, las comunicaciones electrónicas, el transporte de viajeros, los libros electrónicos o el 112. Los portales, sedes y apps de las administraciones se rigen por el **RD 1112/2018**."
+  },
+  {
+   "id": "44",
+   "tema": 23,
+   "enunciado": "Una tienda en línea tiene 8 trabajadores y un volumen de negocios anual de 1,5 millones de euros. Respecto a los requisitos de accesibilidad de servicios de la Ley 11/2023:",
+   "opciones": [
+    "Está exenta, porque es una microempresa que presta servicios",
+    "Debe cumplirlos desde el 28-6-2025",
+    "Debe cumplirlos desde el 28-6-2030",
+    "Solo debe cumplir el nivel A de las WCAG"
+   ],
+   "correcta": 0,
+   "explicacion": "Es una **microempresa**: **menos de 10 personas y hasta 2 millones de euros** de volumen de negocios o balance. Las microempresas que **prestan servicios** están **exentas**. El 28-6-2025 es la fecha general de aplicación y 2030 el fin del periodo transitorio para productos que ya se usaban."
+  },
+  {
+   "id": "45",
+   "tema": 23,
+   "enunciado": "Un ransomware cifra los ficheros de un puesto de usuario y pide un rescate. ¿Qué dimensiones de la seguridad ataca principalmente?",
+   "opciones": [
+    "Confidencialidad y trazabilidad",
+    "Integridad y disponibilidad",
+    "Solo la autenticidad",
+    "Solo la confidencialidad"
+   ],
+   "correcta": 1,
+   "explicacion": "El ransomware **altera** los datos (integridad) y los deja **inaccesibles** (disponibilidad). Los troyanos, keyloggers y spyware son los que atacan sobre todo la **confidencialidad**, y la suplantación ataca la autenticidad."
+  },
+  {
+   "id": "46",
+   "tema": 23,
+   "enunciado": "¿Qué medida del ENS (RD 311/2022) trata la protección de los equipos portátiles, que incluye su inventario y el cifrado del disco?",
+   "opciones": [
+    "mp.eq.1",
+    "mp.eq.2",
+    "mp.info.6",
+    "mp.eq.3"
+   ],
+   "correcta": 3,
+   "explicacion": "La **protección de portátiles** es la medida **mp.eq.3** (inventario, **cifrado de disco** con BitLocker, FileVault o LUKS, y protección física). mp.eq.1 es el puesto despejado, mp.eq.2 el bloqueo del puesto y mp.info.6 las copias de seguridad. Truco: eq 1, 2, 3 = despejado, bloqueo, portátiles."
+  },
+  {
+   "id": "47",
+   "tema": 23,
+   "enunciado": "Se hace una copia completa el domingo y copias incrementales de lunes a jueves. El viernes por la mañana falla el disco. ¿Qué hay que restaurar para recuperar los datos del jueves?",
+   "opciones": [
+    "La completa del domingo y la incremental del jueves",
+    "La completa del domingo y las cuatro incrementales, de lunes a jueves",
+    "Solo la incremental del jueves",
+    "La completa del domingo y la incremental del lunes"
+   ],
+   "correcta": 1,
+   "explicacion": "Cada **incremental** guarda solo los cambios desde la copia anterior, así que hay que aplicar la **completa y todas las incrementales en orden**. Restaurar la completa y la última copia (opción a) solo funcionaría si las copias fueran **diferenciales**, porque cada diferencial acumula todo desde la completa."
+  },
+  {
+   "id": "48",
+   "tema": 23,
+   "enunciado": "Antes de reutilizar o desechar un disco que contenía información sensible, ¿qué medida garantiza la confidencialidad?",
+   "opciones": [
+    "Un formateo rápido",
+    "Borrar los ficheros y vaciar la papelera",
+    "El borrado seguro por sobrescritura, la desmagnetización o la destrucción física",
+    "La desfragmentación del disco"
+   ],
+   "correcta": 2,
+   "explicacion": "Para impedir la recuperación hace falta **borrado seguro**: **sobrescritura**, desmagnetización o destrucción física. Un formateo rápido o vaciar la papelera solo marcan el espacio como libre, y los datos se pueden recuperar con herramientas forenses. La desfragmentación no borra nada."
+  },
+  {
+   "id": "49",
+   "tema": 23,
+   "enunciado": "¿Qué principio de diseño seguro exige comprobar la autorización en cada acceso a un recurso, sin fiarse de comprobaciones anteriores?",
+   "opciones": [
+    "Defensa en profundidad",
+    "Mediación completa",
+    "Economía del mecanismo",
+    "Diseño abierto"
+   ],
+   "correcta": 1,
+   "explicacion": "La **mediación completa** obliga a verificar la autorización en **cada** acceso. La defensa en profundidad pone varias capas independientes, la economía del mecanismo busca diseños simples y el diseño abierto rechaza la «seguridad por oscuridad». Todos proceden de Saltzer y Schroeder (1975), salvo la defensa en profundidad."
+  },
+  {
+   "id": "50",
+   "tema": 23,
+   "enunciado": "En el modelo de amenazas STRIDE, la amenaza «Tampering» vulnera la propiedad de:",
+   "opciones": [
+    "Confidencialidad",
+    "Disponibilidad",
+    "Integridad",
+    "Autenticidad"
+   ],
+   "correcta": 2,
+   "explicacion": "**Tampering (manipulación) ataca la integridad**. En STRIDE, Spoofing ataca la autenticidad, Repudiation el no repudio, Information disclosure la confidencialidad, Denial of service la disponibilidad y Elevation of privilege la autorización."
+  },
+  {
+   "id": "51",
+   "tema": 23,
+   "enunciado": "¿Qué artículo del RGPD exige la protección de datos desde el diseño y por defecto?",
+   "opciones": [
+    "Artículo 5",
+    "Artículo 25",
+    "Artículo 32",
+    "Artículo 35"
+   ],
+   "correcta": 1,
+   "explicacion": "El **art. 25 del RGPD** regula la **protección de datos desde el diseño y por defecto**. El art. 5 recoge los principios del tratamiento, el 32 la seguridad del tratamiento y el 35 la evaluación de impacto."
+  },
+  {
+   "id": "52",
+   "tema": 23,
+   "enunciado": "¿Cuál es la forma adecuada de almacenar las contraseñas de los usuarios en una aplicación?",
+   "opciones": [
+    "Cifradas con AES, para poder recuperarlas",
+    "Con un hash MD5",
+    "Con un hash SHA-1 sin sal",
+    "Con un hash con sal y un algoritmo lento, como bcrypt o Argon2"
+   ],
+   "correcta": 3,
+   "explicacion": "Las contraseñas se guardan con **hash con sal y un algoritmo lento** (**bcrypt, scrypt, Argon2** o PBKDF2), que encarece los ataques de fuerza bruta. Nunca en claro ni con **cifrado reversible** como AES, y **MD5 y SHA-1 no son aceptables** por rápidos y débiles."
+  },
+  {
+   "id": "53",
+   "tema": 23,
+   "enunciado": "¿Qué diferencia hay entre CWE y CVE?",
+   "opciones": [
+    "CWE cataloga tipos de debilidades; CVE identifica vulnerabilidades concretas",
+    "CWE identifica vulnerabilidades concretas; CVE cataloga tipos de debilidades",
+    "CWE puntúa la gravedad de 0 a 10; CVE es la lista OWASP Top 10",
+    "Son dos nombres para el mismo catálogo de MITRE"
+   ],
+   "correcta": 0,
+   "explicacion": "**CWE** (MITRE) es el catálogo de **tipos de debilidades** (por ejemplo, la inyección SQL en general), y **CVE** es el identificador de una **vulnerabilidad concreta** en un producto. La puntuación de gravedad de 0 a 10 es **CVSS**. Truco: W de *Weakness*, V de *Vulnerability*."
+  },
+  {
+   "id": "54",
+   "tema": 23,
+   "enunciado": "Una aplicación construye esta consulta:\n\"SELECT * FROM usuarios WHERE login='\" + login + \"' AND clave='\" + clave + \"'\"\nUn atacante escribe en el campo login: ' OR '1'='1' --\n¿Qué ocurre?",
+   "opciones": [
+    "La consulta da siempre error de sintaxis y no hay riesgo",
+    "Solo se ve afectado el campo clave",
+    "La condición siempre es verdadera y la clave queda comentada, así que entra sin conocerla",
+    "La base de datos cifra la entrada y la anula"
+   ],
+   "correcta": 2,
+   "explicacion": "La consulta queda WHERE login='' **OR '1'='1'** --..., y como '1'='1' siempre es cierto y **-- comenta el resto** (la comprobación de la clave), se devuelven usuarios sin conocer la contraseña. Es una **inyección SQL** clásica, que se evita con **consultas parametrizadas**."
+  },
+  {
+   "id": "55",
+   "tema": 23,
+   "enunciado": "¿Cuál de estas medidas protege específicamente frente a los ataques CSRF?",
+   "opciones": [
+    "Un token anti-CSRF único e impredecible en cada formulario",
+    "El atributo HttpOnly en la cookie de sesión",
+    "Guardar las contraseñas con bcrypt",
+    "El cifrado del disco del servidor"
+   ],
+   "correcta": 0,
+   "explicacion": "El **token anti-CSRF** impide que una web maliciosa fabrique una petición válida, porque no conoce el token; también ayudan las cookies **SameSite** y comprobar Origin/Referer. HttpOnly protege la cookie frente a XSS, no frente a CSRF, porque en CSRF el navegador envía la cookie igualmente."
+  },
+  {
+   "id": "56",
+   "tema": 23,
+   "enunciado": "Un usuario autenticado cambia en la URL ?id=124 por ?id=125 y puede ver el expediente de otra persona. ¿Qué vulnerabilidad es?",
+   "opciones": [
+    "XXE",
+    "Path traversal",
+    "IDOR (referencia directa insegura a objetos)",
+    "Clickjacking"
+   ],
+   "correcta": 2,
+   "explicacion": "Es un **IDOR**: la aplicación no comprueba la **autorización sobre cada objeto**, que es la defensa. Pertenece a la Pérdida de control de acceso (A01:2025). Path traversal usa rutas como ../../etc/passwd, XXE abusa de entidades externas XML y el clickjacking esconde la página en un iframe invisible."
+  },
+  {
+   "id": "57",
+   "tema": 23,
+   "enunciado": "¿Cómo se previene un ataque XXE?",
+   "opciones": [
+    "Desactivando el procesamiento de DTD y entidades externas en el analizador XML",
+    "Enviando la cabecera X-Frame-Options",
+    "Regenerando el identificador de sesión tras el inicio de sesión",
+    "Usando un token anti-CSRF en los formularios"
+   ],
+   "correcta": 0,
+   "explicacion": "**XXE** abusa de las **entidades externas** de XML, así que la defensa es **desactivar las DTD y las entidades externas** en el analizador. X-Frame-Options frena el clickjacking, regenerar el ID de sesión evita la fijación de sesión y el token anti-CSRF protege frente a CSRF."
+  },
+  {
+   "id": "58",
+   "tema": 23,
+   "enunciado": "En el OWASP Top 10:2025, la categoría Inyección, que incluye la inyección SQL y el XSS, ocupa la posición:",
+   "opciones": [
+    "A01",
+    "A03",
+    "A05",
+    "A07"
+   ],
+   "correcta": 2,
+   "explicacion": "En 2025 la **Inyección es A05** (en 2021 era A03) e **incluye el XSS**. A01 es la Pérdida de control de acceso, A03 los Fallos en la cadena de suministro de software (nueva) y A07 los Fallos de autenticación. El distractor típico es A03, su puesto en 2021."
+  },
+  {
+   "id": "59",
+   "tema": 23,
+   "enunciado": "¿Qué técnica detecta en una aplicación las dependencias de terceros con vulnerabilidades conocidas (CVE) y los problemas de licencias?",
+   "opciones": [
+    "SAST",
+    "DAST",
+    "RASP",
+    "SCA"
+   ],
+   "correcta": 3,
+   "explicacion": "El **SCA** (*Software Composition Analysis*) revisa las **dependencias** frente a CVE conocidos y licencias, por ejemplo con OWASP Dependency-Check. SAST analiza el código propio sin ejecutarlo, DAST ataca la aplicación en ejecución y RASP la protege en producción."
+  },
+  {
+   "id": "60",
+   "tema": 23,
+   "enunciado": "Señale la afirmación INCORRECTA sobre un WAF (cortafuegos de aplicaciones web):",
+   "opciones": [
+    "Filtra peticiones HTTP maliciosas antes de que lleguen a la aplicación",
+    "Es una capa adicional dentro de la defensa en profundidad",
+    "Puede bloquear patrones típicos de inyección SQL o XSS",
+    "Hace innecesario corregir el código vulnerable de la aplicación"
+   ],
+   "correcta": 3,
+   "explicacion": "Un **WAF no sustituye al código seguro**: es solo una **capa adicional** que filtra peticiones maliciosas y puede saltarse con variantes del ataque. Por eso las vulnerabilidades hay que corregirlas en el propio código, con consultas parametrizadas y codificación de la salida."
+  }
+ ]
 }

@@ -1,791 +1,791 @@
 {
-  "titulo": "Tema 29 · test",
-  "fuente": "propio",
-  "tema": 29,
-  "convocatoria": null,
-  "minutos": 45,
-  "origen": "Doc «Tema 29. Comunicaciones y redes»: test del doc (01-20) y preguntas nuevas sobre su contenido (21-60)",
-  "actualizado": "2026-11-12",
-  "preguntas": [
-    {
-      "id": "01",
-      "tema": 29,
-      "enunciado": "El modo de comunicación en el que se transmite en ambos sentidos, pero no simultáneamente, es:",
-      "opciones": [
-        "Símplex",
-        "Semidúplex",
-        "Dúplex",
-        "Multiplexado"
-      ],
-      "correcta": 1,
-      "explicacion": "En **semidúplex** (*half-duplex*) la información va en ambos sentidos, pero por turnos, como en un walkie-talkie o en Ethernet con hub. El símplex solo transmite en un sentido (radiodifusión) y el dúplex en ambos a la vez (teléfono). La multiplexación no es un modo de sentido, sino una forma de compartir el medio."
-    },
-    {
-      "id": "02",
-      "tema": 29,
-      "enunciado": "El diámetro típico del núcleo de una fibra monomodo es:",
-      "opciones": [
-        "62,5 µm",
-        "50 µm",
-        "9 µm",
-        "125 µm"
-      ],
-      "correcta": 2,
-      "explicacion": "La fibra monomodo es **9/125 µm**: núcleo de unos 9 µm y revestimiento de 125 µm. Los núcleos de 50 y 62,5 µm son de fibra multimodo, y 125 µm es el diámetro del revestimiento (*cladding*), común a ambos tipos. Truco: monomodo, núcleo «mono» de pequeño."
-    },
-    {
-      "id": "03",
-      "tema": 29,
-      "enunciado": "¿Qué categoría de par trenzado permite 10GBASE-T en canales de 100 m?",
-      "opciones": [
-        "Cat 5e",
-        "Cat 6",
-        "Cat 6A",
-        "Cat 3"
-      ],
-      "correcta": 2,
-      "explicacion": "La **Cat 6A** (500 MHz) soporta 10GBASE-T en el canal completo de 100 m y es la recomendada hoy para cableado horizontal nuevo. La Cat 6 (250 MHz) solo llega a 10 Gbit/s en distancias cortas, la Cat 5e se queda en 1000BASE-T y la Cat 3 es telefonía y Ethernet de 10 Mbit/s."
-    },
-    {
-      "id": "04",
-      "tema": 29,
-      "enunciado": "¿Qué equipo separa dominios de difusión?",
-      "opciones": [
-        "Hub",
-        "Switch de nivel 2",
-        "Repetidor",
-        "Router"
-      ],
-      "correcta": 3,
-      "explicacion": "El **router** (capa 3) no reenvía los broadcast, así que cada interfaz es un dominio de difusión distinto. El hub y el repetidor (capa 1) no separan nada, y el switch de nivel 2 separa dominios de colisión (uno por puerto), pero no de difusión salvo con VLAN. Regla: hub nada, switch colisiones, router difusiones."
-    },
-    {
-      "id": "05",
-      "tema": 29,
-      "enunciado": "La técnica que reserva un camino dedicado durante toda la comunicación es la conmutación de:",
-      "opciones": [
-        "Circuitos",
-        "Paquetes",
-        "Mensajes",
-        "Datagramas"
-      ],
-      "correcta": 0,
-      "explicacion": "La **conmutación de circuitos** establece un camino físico dedicado extremo a extremo durante toda la llamada (telefonía clásica, RTC), con fases de establecimiento, transferencia y liberación. En la de paquetes (y su variante de datagramas) los enlaces se comparten, y en la de mensajes cada nodo almacena el mensaje completo y lo reenvía, sin camino reservado."
-    },
-    {
-      "id": "06",
-      "tema": 29,
-      "enunciado": "El tamaño de una celda ATM es de:",
-      "opciones": [
-        "64 bytes",
-        "53 bytes",
-        "48 bytes",
-        "1500 bytes"
-      ],
-      "correcta": 1,
-      "explicacion": "La celda ATM mide **53 bytes**: 5 de cabecera y 48 de carga útil. 48 bytes es solo la carga (distractor típico), 64 bytes es la trama Ethernet mínima y 1500 bytes la MTU de Ethernet."
-    },
-    {
-      "id": "07",
-      "tema": 29,
-      "enunciado": "La velocidad nominal de bajada de GPON (ITU-T G.984) es:",
-      "opciones": [
-        "1,244 Gbit/s",
-        "10 Gbit/s",
-        "2,488 Gbit/s",
-        "155,52 Mbit/s"
-      ],
-      "correcta": 2,
-      "explicacion": "GPON ofrece **2,488 Gbit/s de bajada** y 1,244 Gbit/s de subida, compartidos entre las ONT de un mismo splitter. 1,244 Gbit/s es la subida, 10 Gbit/s corresponde a XG-PON/XGS-PON y 155,52 Mbit/s es el STM-1 de SDH. Truco: la bajada es el doble de la subida."
-    },
-    {
-      "id": "08",
-      "tema": 29,
-      "enunciado": "La denominación Wi-Fi 6 corresponde al estándar:",
-      "opciones": [
-        "IEEE 802.11ac",
-        "IEEE 802.11ax",
-        "IEEE 802.11n",
-        "IEEE 802.11be"
-      ],
-      "correcta": 1,
-      "explicacion": "**Wi-Fi 6 es 802.11ax** (y Wi-Fi 6E es la misma norma ampliada a 6 GHz). 802.11n es Wi-Fi 4, 802.11ac es Wi-Fi 5 y 802.11be es Wi-Fi 7. Truco: n, ac, ax, be en orden alfabético corresponden a 4, 5, 6 y 7."
-    },
-    {
-      "id": "09",
-      "tema": 29,
-      "enunciado": "El ancho de canal máximo introducido por Wi-Fi 7 (802.11be) es de:",
-      "opciones": [
-        "160 MHz",
-        "80 MHz",
-        "40 MHz",
-        "320 MHz"
-      ],
-      "correcta": 3,
-      "explicacion": "Wi-Fi 7 introduce canales de **320 MHz**, que solo caben en la banda de 6 GHz. 160 MHz es el máximo de Wi-Fi 5 y Wi-Fi 6, y 40 MHz el de Wi-Fi 4 (802.11n). Wi-Fi 7 también añade 4096-QAM y MLO."
-    },
-    {
-      "id": "10",
-      "tema": 29,
-      "enunciado": "El método de acceso al medio que utiliza Wi-Fi es:",
-      "opciones": [
-        "CSMA/CA",
-        "CSMA/CD",
-        "Paso de testigo",
-        "ALOHA puro"
-      ],
-      "correcta": 0,
-      "explicacion": "Wi-Fi usa **CSMA/CA** (evitación de colisiones, con ACK y RTS/CTS opcional) porque en radio una estación no puede detectar colisiones mientras transmite. CSMA/CD (detección) es de la Ethernet clásica semidúplex, el paso de testigo de Token Ring y FDDI, y ALOHA puro es un protocolo histórico de radio sin escucha previa."
-    },
-    {
-      "id": "11",
-      "tema": 29,
-      "enunciado": "Según IMT-2020, la velocidad pico de bajada exigida a 5G es:",
-      "opciones": [
-        "1 Gbit/s",
-        "10 Gbit/s",
-        "20 Gbit/s",
-        "100 Gbit/s"
-      ],
-      "correcta": 2,
-      "explicacion": "IMT-2020 exige a 5G una velocidad pico de **20 Gbit/s de bajada** y 10 Gbit/s de subida. Los 10 Gbit/s son, por tanto, la cifra de subida, el distractor que más confunde. La velocidad experimentada por el usuario es mucho menor: 100 Mbit/s de bajada."
-    },
-    {
-      "id": "12",
-      "tema": 29,
-      "enunciado": "El escenario de uso de 5G orientado al Internet de las cosas masivo es:",
-      "opciones": [
-        "mMTC",
-        "eMBB",
-        "URLLC",
-        "MEC"
-      ],
-      "correcta": 0,
-      "explicacion": "**mMTC** (*massive Machine-Type Communications*) es el escenario del IoT masivo, con hasta 10⁶ dispositivos/km². eMBB es la banda ancha móvil mejorada y URLLC las comunicaciones ultrafiables de baja latencia. MEC no es un escenario, sino la computación en el borde de la red."
-    },
-    {
-      "id": "13",
-      "tema": 29,
-      "enunciado": "GSM utiliza como técnica de acceso radio:",
-      "opciones": [
-        "WCDMA",
-        "TDMA combinada con FDMA",
-        "OFDMA",
-        "SC-FDMA"
-      ],
-      "correcta": 1,
-      "explicacion": "GSM combina **FDMA** (portadoras de 200 kHz) con **TDMA** (8 intervalos de tiempo por portadora). WCDMA es la de UMTS (3G); OFDMA se usa en la bajada de LTE y en 5G, y SC-FDMA en la subida de LTE."
-    },
-    {
-      "id": "14",
-      "tema": 29,
-      "enunciado": "¿Cuál de los siguientes es un ETCD (DCE)?",
-      "opciones": [
-        "Módem",
-        "Impresora",
-        "Servidor",
-        "Terminal de usuario"
-      ],
-      "correcta": 0,
-      "explicacion": "El **módem** es un ETCD (Equipo Terminal del Circuito de Datos): adapta la señal del ETD al medio de transmisión. La impresora, el servidor y el terminal de usuario son ETD, porque generan o consumen los datos."
-    },
-    {
-      "id": "15",
-      "tema": 29,
-      "enunciado": "El método de conmutación de un switch que recibe la trama completa y comprueba el CRC antes de reenviarla es:",
-      "opciones": [
-        "Cut-through",
-        "Fragment-free",
-        "Store-and-forward",
-        "Flooding"
-      ],
-      "correcta": 2,
-      "explicacion": "En **store-and-forward** (almacenamiento y reenvío) el switch recibe la trama completa y comprueba el CRC antes de reenviarla; es el método más usado. Cut-through reenvía en cuanto lee la MAC destino y fragment-free espera a los 64 primeros bytes. El flooding no es un método de conmutación, sino la inundación de una trama con destino desconocido."
-    },
-    {
-      "id": "16",
-      "tema": 29,
-      "enunciado": "Según el teorema de Shannon, la capacidad máxima de un canal con ruido depende de:",
-      "opciones": [
-        "Solo del número de niveles de la señal",
-        "La longitud del cable",
-        "El tipo de conector",
-        "El ancho de banda y la relación señal/ruido"
-      ],
-      "correcta": 3,
-      "explicacion": "Shannon establece **C = B log₂(1 + S/N)**: la capacidad depende del ancho de banda y de la relación señal/ruido. El número de niveles aparece en la fórmula de Nyquist (C = 2B log₂ N), válida para un canal sin ruido. La longitud del cable o el conector influyen solo de forma indirecta."
-    },
-    {
-      "id": "17",
-      "tema": 29,
-      "enunciado": "Una picored Bluetooth está formada por:",
-      "opciones": [
-        "1 maestro y hasta 7 esclavos activos",
-        "1 maestro y hasta 255 esclavos activos",
-        "2 maestros y 8 esclavos",
-        "Un número ilimitado de dispositivos activos"
-      ],
-      "correcta": 0,
-      "explicacion": "Una picored (*piconet*) tiene **1 maestro y hasta 7 esclavos activos**. Varias picoredes enlazadas forman una red dispersa (*scatternet*). Truco: 1 + 7 = 8 dispositivos activos."
-    },
-    {
-      "id": "18",
-      "tema": 29,
-      "enunciado": "MPLS encamina el tráfico basándose en:",
-      "opciones": [
-        "Celdas de tamaño fijo",
-        "Etiquetas",
-        "Identificadores DLCI",
-        "Testigos"
-      ],
-      "correcta": 1,
-      "explicacion": "MPLS conmuta por **etiquetas** (*Multiprotocol Label Switching*) que pone y quita el LER de frontera y que los LSR del núcleo intercambian. Las celdas de tamaño fijo son de ATM, los DLCI de Frame Relay y los testigos de Token Ring."
-    },
-    {
-      "id": "19",
-      "tema": 29,
-      "enunciado": "¿Qué mecanismo de seguridad Wi-Fi es el recomendado actualmente?",
-      "opciones": [
-        "WEP",
-        "WPA con TKIP",
-        "WPS con PIN",
-        "WPA3"
-      ],
-      "correcta": 3,
-      "explicacion": "Lo recomendado es **WPA3**, que sustituye la PSK por **SAE** (resistente a ataques de diccionario fuera de línea) y hace obligatorio PMF. WEP está roto, WPA con TKIP es obsoleto y WPS con PIN es inseguro y conviene desactivarlo."
-    },
-    {
-      "id": "20",
-      "tema": 29,
-      "enunciado": "ADSL es una tecnología de acceso:",
-      "opciones": [
-        "Sobre cable coaxial con DOCSIS",
-        "Simétrica sobre fibra",
-        "Por satélite",
-        "Asimétrica sobre par de cobre"
-      ],
-      "correcta": 3,
-      "explicacion": "ADSL (*Asymmetric DSL*) es un acceso **asimétrico sobre el par de cobre telefónico**: más velocidad de bajada que de subida, con voz y datos separados por splitter. DOCSIS sobre coaxial es el acceso por cable (HFC) y la fibra corresponde a FTTH."
-    },
-    {
-      "id": "21",
-      "tema": 29,
-      "enunciado": "Un módem transmite a 1200 baudios con una modulación de 16 símbolos distintos. ¿Cuál es su velocidad de transmisión?",
-      "opciones": [
-        "1200 bit/s",
-        "4800 bit/s",
-        "19 200 bit/s",
-        "2400 bit/s"
-      ],
-      "correcta": 1,
-      "explicacion": "Se aplica **Vt = Vm × log₂ N**: 1200 × log₂ 16 = 1200 × 4 = **4800 bit/s**. 1200 bit/s confunde baudios con bit/s, 19 200 multiplica por 16 en vez de por log₂ 16, y 2400 usaría solo 2 bits por símbolo. Recuerda: los baudios cuentan símbolos; cada símbolo lleva log₂ N bits."
-    },
-    {
-      "id": "22",
-      "tema": 29,
-      "enunciado": "Según el teorema de Nyquist, ¿cuál es la capacidad máxima de un canal sin ruido de 3000 Hz de ancho de banda con una señal de 4 niveles?",
-      "opciones": [
-        "6000 bit/s",
-        "3000 bit/s",
-        "24 000 bit/s",
-        "12 000 bit/s"
-      ],
-      "correcta": 3,
-      "explicacion": "Nyquist: **C = 2B log₂ N** = 2 × 3000 × log₂ 4 = 2 × 3000 × 2 = **12 000 bit/s**. 6000 bit/s olvida los 2 bits por nivel, 3000 bit/s olvida además el factor 2, y 24 000 bit/s multiplica por N en vez de por log₂ N."
-    },
-    {
-      "id": "23",
-      "tema": 29,
-      "enunciado": "Un canal tiene un ancho de banda de 1 MHz y una relación señal/ruido de 30 dB. Según Shannon, su capacidad máxima es aproximadamente:",
-      "opciones": [
-        "10 Mbit/s",
-        "30 Mbit/s",
-        "2 Mbit/s",
-        "60 Mbit/s"
-      ],
-      "correcta": 0,
-      "explicacion": "Primero se pasa la S/N a escala lineal: **30 dB = 1000**. Después, C = B log₂(1 + S/N) = 10⁶ × log₂ 1001 ≈ 10⁶ × 9,97 ≈ **10 Mbit/s**. 30 Mbit/s resulta de usar los decibelios directamente en vez del valor lineal, y 60 Mbit/s de aplicar además el factor 2 de Nyquist."
-    },
-    {
-      "id": "24",
-      "tema": 29,
-      "enunciado": "Según el teorema del muestreo, para digitalizar una señal cuya frecuencia máxima es de 4 kHz, la frecuencia mínima de muestreo es:",
-      "opciones": [
-        "4 kHz",
-        "2 kHz",
-        "8 kHz",
-        "64 kHz"
-      ],
-      "correcta": 2,
-      "explicacion": "Hay que muestrear **al menos al doble de la frecuencia máxima**: 2 × 4 kHz = **8 kHz** (8000 muestras/s, las de la telefonía). Con 8 bits por muestra salen los 64 kbit/s de un canal PCM, por eso 64 es un distractor que mezcla muestras con bits."
-    },
-    {
-      "id": "25",
-      "tema": 29,
-      "enunciado": "¿Cuántos bits transporta cada símbolo en una modulación 256-QAM?",
-      "opciones": [
-        "4",
-        "6",
-        "8",
-        "16"
-      ],
-      "correcta": 2,
-      "explicacion": "Los bits por símbolo son log₂ N: log₂ 256 = **8 bits**. Por la misma regla, 1024-QAM lleva 10 bits y 4096-QAM 12 bits. 16 confunde con el número de símbolos de 16-QAM (que lleva 4 bits)."
-    },
-    {
-      "id": "26",
-      "tema": 29,
-      "enunciado": "La técnica de multiplexación que transmite varias señales por una misma fibra óptica usando distintas longitudes de onda se denomina:",
-      "opciones": [
-        "WDM",
-        "TDM",
-        "FDM",
-        "CDM"
-      ],
-      "correcta": 0,
-      "explicacion": "**WDM** (*Wavelength Division Multiplexing*) multiplexa por longitud de onda en fibra; su variante densa es DWDM. TDM reparte el medio por intervalos de tiempo, FDM por frecuencias (típica de medios eléctricos y radio) y CDM por códigos."
-    },
-    {
-      "id": "27",
-      "tema": 29,
-      "enunciado": "En un canal Ethernet sobre par trenzado de 100 m, la norma reparte la longitud máxima en:",
-      "opciones": [
-        "80 m de cable horizontal y 20 m de latiguillos",
-        "100 m de cable horizontal sin latiguillos",
-        "95 m de cable horizontal y 5 m de latiguillos",
-        "90 m de cable horizontal y 10 m de latiguillos"
-      ],
-      "correcta": 3,
-      "explicacion": "El canal de **100 m** se compone de **90 m de cable horizontal** (enlace permanente) y **10 m de latiguillos** en ambos extremos. Las otras particiones no son las de TIA-568 ni las de ISO/IEC 11801."
-    },
-    {
-      "id": "28",
-      "tema": 29,
-      "enunciado": "La categoría 8 de par trenzado está pensada para soportar:",
-      "opciones": [
-        "10GBASE-T a 100 m en cableado horizontal",
-        "40GBASE-T en canales de 30 m, típicamente en el CPD",
-        "1000BASE-T a 100 m con 100 MHz",
-        "100GBASE-T a 100 m en el troncal del edificio"
-      ],
-      "correcta": 1,
-      "explicacion": "La **Cat 8** (2000 MHz) soporta **40GBASE-T (IEEE 802.3bq) en canales de 30 m** con 2 conectores, para enlaces entre servidores y switches en el CPD. 10GBASE-T a 100 m es lo propio de Cat 6A y 1000BASE-T a 100 MHz de Cat 5e. 100GBASE-T no existe sobre par trenzado."
-    },
-    {
-      "id": "29",
-      "tema": 29,
-      "enunciado": "¿Qué impedancia característica tiene el cable coaxial que se usa en televisión y en las redes de cable HFC?",
-      "opciones": [
-        "75 Ω",
-        "50 Ω",
-        "100 Ω",
-        "120 Ω"
-      ],
-      "correcta": 0,
-      "explicacion": "El coaxial de **75 Ω** se usa en TV y en redes HFC (DOCSIS), con conector F. El de 50 Ω era el de la Ethernet antigua (10BASE5 y 10BASE2 con conector BNC). 100 Ω es la impedancia típica del par trenzado, no del coaxial."
-    },
-    {
-      "id": "30",
-      "tema": 29,
-      "enunciado": "¿Qué tipo de fibra multimodo está pensado para la multiplexación por longitud de onda corta (SWDM)?",
-      "opciones": [
-        "OS2",
-        "OM1",
-        "OM3",
-        "OM5"
-      ],
-      "correcta": 3,
-      "explicacion": "La **OM5** está optimizada para **SWDM** y suele llevar cubierta verde lima. OM3 y OM4 son multimodo optimizadas para láser (cubierta aguamarina), OM1 es la antigua de 62,5 µm (naranja) y OS2 es monomodo, no multimodo."
-    },
-    {
-      "id": "31",
-      "tema": 29,
-      "enunciado": "Los satélites geoestacionarios (GEO) orbitan a una altitud aproximada de:",
-      "opciones": [
-        "2000 km",
-        "35 786 km",
-        "20 200 km",
-        "384 400 km"
-      ],
-      "correcta": 1,
-      "explicacion": "La órbita **GEO** está a unos **35 786 km** sobre el ecuador, lo que da un retardo de ida y vuelta de unos 0,5 s. Unos 2000 km es el límite superior aproximado de las órbitas LEO, unos 20 200 km la altitud de la órbita MEO del GPS y 384 400 km la distancia a la Luna."
-    },
-    {
-      "id": "32",
-      "tema": 29,
-      "enunciado": "Una línea serie asíncrona envía cada carácter con 1 bit de arranque, 8 bits de datos y 1 bit de parada, sin paridad. ¿Qué porcentaje de los bits transmitidos son útiles?",
-      "opciones": [
-        "70 %",
-        "90 %",
-        "80 %",
-        "100 %"
-      ],
-      "correcta": 2,
-      "explicacion": "Cada carácter ocupa 1 + 8 + 1 = 10 bits, de los que 8 son datos: 8/10 = **80 %**. Esta sobrecarga por carácter es la razón de que la transmisión **asíncrona** sea poco eficiente frente a la síncrona, que envía bloques con cabeceras de sincronismo. 90 % olvidaría uno de los bits de control."
-    },
-    {
-      "id": "33",
-      "tema": 29,
-      "enunciado": "¿Qué código de línea utiliza Ethernet a 10 Mbit/s para transmitir en banda base?",
-      "opciones": [
-        "Manchester",
-        "8B/10B",
-        "64B/66B",
-        "PAM-5"
-      ],
-      "correcta": 0,
-      "explicacion": "Ethernet de 10 Mbit/s usa el código **Manchester** (cada bit lleva una transición en mitad del intervalo, lo que facilita la sincronización). 8B/10B y 64B/66B son codificaciones de bloque de enlaces más rápidos, y PAM-5 es la modulación por amplitud de 1000BASE-T."
-    },
-    {
-      "id": "34",
-      "tema": 29,
-      "enunciado": "Señale la afirmación INCORRECTA sobre la transmisión serie y la transmisión paralelo:",
-      "opciones": [
-        "En la transmisión serie los bits viajan uno tras otro por una sola línea",
-        "USB, SATA y PCIe son interfaces de transmisión serie",
-        "La transmisión paralelo sufre desfase (skew) y diafonía entre líneas",
-        "La transmisión paralelo es la preferida a larga distancia porque envía varios bits a la vez"
-      ],
-      "correcta": 3,
-      "explicacion": "Es incorrecta la d: la transmisión **paralelo** sufre **desfase (*skew*) y diafonía**, por lo que se limita a **distancias cortas** (antiguo puerto de impresora, buses internos). A distancia se usa la transmisión **serie**, como en USB, SATA, PCIe o Ethernet. Las demás afirmaciones son ciertas."
-    },
-    {
-      "id": "35",
-      "tema": 29,
-      "enunciado": "¿Cuál de las siguientes es una técnica de control de errores por retransmisión (ARQ)?",
-      "opciones": [
-        "Código de Hamming",
-        "Retroceso N",
-        "Reed-Solomon",
-        "LDPC"
-      ],
-      "correcta": 1,
-      "explicacion": "**Retroceso N** (*go-back-N*) es una técnica **ARQ**, como la parada y espera y la repetición selectiva: el receptor pide repetir lo erróneo. Hamming, Reed-Solomon y LDPC son códigos **FEC**: el receptor corrige los errores sin retransmisión."
-    },
-    {
-      "id": "36",
-      "tema": 29,
-      "enunciado": "Una red consigue la comunicación dúplex alternando muy rápidamente la transmisión de subida y la de bajada en la misma frecuencia. Esta técnica es:",
-      "opciones": [
-        "FDD",
-        "CSMA/CD",
-        "TDD",
-        "WDM"
-      ],
-      "correcta": 2,
-      "explicacion": "**TDD** (*Time Division Duplex*) obtiene el dúplex dividiendo el tiempo: subida y bajada se alternan en la misma frecuencia. **FDD** usa frecuencias distintas para cada sentido. CSMA/CD es un método de acceso al medio y WDM una multiplexación por longitud de onda."
-    },
-    {
-      "id": "37",
-      "tema": 29,
-      "enunciado": "Un switch configurado en modo fragment-free empieza a reenviar una trama cuando ha recibido:",
-      "opciones": [
-        "Los 64 primeros bytes",
-        "Los 6 primeros bytes",
-        "La trama completa",
-        "Los 14 bytes de la cabecera"
-      ],
-      "correcta": 0,
-      "explicacion": "**Fragment-free** espera a los **64 primeros bytes**, el tamaño mínimo de trama, para descartar los fragmentos de colisión. Cut-through reenvía al leer la MAC destino (6 primeros bytes) y store-and-forward espera a la trama completa para comprobar el CRC. 14 bytes es la cabecera Ethernet, que no marca ningún modo."
-    },
-    {
-      "id": "38",
-      "tema": 29,
-      "enunciado": "Un switch recibe por el puerto 3 una trama unicast cuya MAC destino no figura en su tabla CAM. ¿Qué hace?",
-      "opciones": [
-        "La descarta y envía un mensaje de error al origen",
-        "La devuelve por el puerto 3",
-        "La reenvía solo al puerto del router por defecto",
-        "La inunda por todos los puertos menos el 3"
-      ],
-      "correcta": 3,
-      "explicacion": "Si el switch no conoce la MAC destino, **inunda** (*flooding*) la trama por todos los puertos excepto el de entrada; lo mismo hace con los broadcast. Además aprende la MAC origen y la asocia al puerto 3. Un switch de nivel 2 no descarta por destino desconocido ni conoce routers por defecto."
-    },
-    {
-      "id": "39",
-      "tema": 29,
-      "enunciado": "Un router con dos interfaces Ethernet conecta dos switches, uno en cada interfaz. Cada switch tiene además 4 ordenadores conectados. Sin VLAN, ¿cuántos dominios de colisión y de difusión hay?",
-      "opciones": [
-        "8 de colisión y 2 de difusión",
-        "10 de colisión y 2 de difusión",
-        "10 de colisión y 1 de difusión",
-        "2 de colisión y 10 de difusión"
-      ],
-      "correcta": 1,
-      "explicacion": "El switch crea un dominio de colisión por puerto: cada switch tiene 4 puertos con ordenadores y 1 hacia el router, 5 por switch, **10 en total**. El router separa difusiones: una por interfaz, **2 dominios de difusión**. 8 olvida los enlaces switch-router, y 1 de difusión ignora que el router no reenvía broadcast."
-    },
-    {
-      "id": "40",
-      "tema": 29,
-      "enunciado": "En el protocolo de encaminamiento RIP, la métrica y su valor máximo válido son:",
-      "opciones": [
-        "El ancho de banda, hasta 100 Mbit/s",
-        "El coste, hasta 65 535",
-        "Los saltos, hasta 15",
-        "El retardo, hasta 255 ms"
-      ],
-      "correcta": 2,
-      "explicacion": "**RIP** es de vector distancia y usa como métrica el **número de saltos, con un máximo de 15** (16 significa inalcanzable), lo que limita el tamaño de la red. El coste basado en el ancho de banda es la métrica de OSPF, protocolo de estado de enlace."
-    },
-    {
-      "id": "41",
-      "tema": 29,
-      "enunciado": "Señale la afirmación INCORRECTA sobre el router:",
-      "opciones": [
-        "Elige el siguiente salto por la coincidencia de prefijo más largo",
-        "Decrementa el TTL de los paquetes IPv4 que reenvía",
-        "Recalcula la suma de comprobación de la cabecera IPv4",
-        "Reenvía por defecto los broadcast que recibe a todas sus interfaces"
-      ],
-      "correcta": 3,
-      "explicacion": "Es incorrecta la d: el router **no reenvía los broadcast**, y por eso separa dominios de difusión. Las demás son ciertas: consulta su tabla con la **coincidencia de prefijo más largo**, decrementa el TTL y, como cambia la cabecera IPv4, recalcula su suma de comprobación."
-    },
-    {
-      "id": "42",
-      "tema": 29,
-      "enunciado": "Las normas ITU-T V.90 y V.92 corresponden a módems de banda vocal con una velocidad de bajada de:",
-      "opciones": [
-        "56 kbit/s",
-        "33,6 kbit/s",
-        "64 kbit/s",
-        "144 kbit/s"
-      ],
-      "correcta": 0,
-      "explicacion": "**V.90 y V.92** alcanzan **56 kbit/s de bajada**. 33,6 kbit/s es la norma anterior, V.34; 64 kbit/s es un canal telefónico digital (PCM) y 144 kbit/s el acceso básico RDSI 2B+D."
-    },
-    {
-      "id": "43",
-      "tema": 29,
-      "enunciado": "La conmutación en la que cada nodo almacena el mensaje completo antes de reenviarlo, propia de la telegrafía y el télex, es la conmutación de:",
-      "opciones": [
-        "Circuitos",
-        "Paquetes",
-        "Mensajes",
-        "Etiquetas"
-      ],
-      "correcta": 2,
-      "explicacion": "En la **conmutación de mensajes** cada nodo almacena el **mensaje completo** y lo reenvía (*store-and-forward*), con retardos grandes y variables; es histórica (telegrafía, télex). La de paquetes divide el mensaje en trozos con cabecera y la de circuitos reserva un camino dedicado. La conmutación por etiquetas es la de MPLS."
-    },
-    {
-      "id": "44",
-      "tema": 29,
-      "enunciado": "¿Cuál de las siguientes tecnologías encamina cada paquete de forma independiente, como datagrama, sin establecer antes un circuito virtual?",
-      "opciones": [
-        "X.25",
-        "IP",
-        "Frame Relay",
-        "ATM"
-      ],
-      "correcta": 1,
-      "explicacion": "**IP** usa **datagramas**: cada paquete se encamina por separado y puede llegar desordenado. X.25, Frame Relay y ATM (también MPLS) trabajan con **circuitos virtuales**: se fija antes una ruta lógica y todos los paquetes la siguen en orden."
-    },
-    {
-      "id": "45",
-      "tema": 29,
-      "enunciado": "El acceso básico RDSI (2B+D) ofrece una velocidad total de:",
-      "opciones": [
-        "128 kbit/s",
-        "64 kbit/s",
-        "2,048 Mbit/s",
-        "144 kbit/s"
-      ],
-      "correcta": 3,
-      "explicacion": "El acceso básico **2B+D** suma 2 canales B de 64 kbit/s y un canal D de 16 kbit/s: **144 kbit/s**. 128 kbit/s cuenta solo los canales B, y 2,048 Mbit/s es el acceso primario europeo 30B+D (un E1)."
-    },
-    {
-      "id": "46",
-      "tema": 29,
-      "enunciado": "En la jerarquía SDH, el nivel STM-1 tiene una velocidad de:",
-      "opciones": [
-        "155,52 Mbit/s",
-        "2,048 Mbit/s",
-        "622,08 Mbit/s",
-        "51,84 Mbit/s"
-      ],
-      "correcta": 0,
-      "explicacion": "El **STM-1** de SDH va a **155,52 Mbit/s**; los niveles superiores son STM-4, STM-16 y STM-64. 2,048 Mbit/s es el E1 de PDH, 622,08 Mbit/s es el STM-4 (4 × 155,52) y 51,84 Mbit/s es el STS-1 de SONET."
-    },
-    {
-      "id": "47",
-      "tema": 29,
-      "enunciado": "En una red MPLS, ¿cómo se llama el router de frontera que añade la etiqueta al entrar el paquete y la quita al salir?",
-      "opciones": [
-        "LSR",
-        "LSP",
-        "LER",
-        "FEC"
-      ],
-      "correcta": 2,
-      "explicacion": "El **LER** (*Label Edge Router*) está en la frontera y pone o quita la etiqueta. El **LSR** es el router del núcleo que conmuta por etiquetas, el **LSP** es el camino que siguen los paquetes y la **FEC** es la clase de tráfico que recibe el mismo tratamiento. Truco: la E de LER es de *Edge*, el borde."
-    },
-    {
-      "id": "48",
-      "tema": 29,
-      "enunciado": "En GPON, las longitudes de onda usadas para los datos son:",
-      "opciones": [
-        "1310 nm de bajada y 1490 nm de subida",
-        "1490 nm de bajada y 1310 nm de subida",
-        "850 nm de bajada y 1310 nm de subida",
-        "1550 nm de bajada y 1490 nm de subida"
-      ],
-      "correcta": 1,
-      "explicacion": "GPON usa **1490 nm de bajada y 1310 nm de subida**; los 1550 nm se reservan para vídeo RF. La primera opción invierte los sentidos, que es el error típico, y 850 nm es la ventana de la fibra multimodo, no de las redes PON."
-    },
-    {
-      "id": "49",
-      "tema": 29,
-      "enunciado": "¿Qué tecnología PON ofrece 10 Gbit/s simétricos?",
-      "opciones": [
-        "XGS-PON (ITU-T G.9807.1)",
-        "XG-PON (ITU-T G.987)",
-        "GPON (ITU-T G.984)",
-        "ADSL2+"
-      ],
-      "correcta": 0,
-      "explicacion": "**XGS-PON** (G.9807.1) da **10 Gbit/s simétricos**. XG-PON (G.987) es asimétrico (10/2,5 Gbit/s), GPON ofrece 2,488/1,244 Gbit/s y ADSL2+ es cobre, con unos 24 Mbit/s de bajada. Truco: la S de XGS es de simétrico."
-    },
-    {
-      "id": "50",
-      "tema": 29,
-      "enunciado": "La Red SARA es:",
-      "opciones": [
-        "La red de radio troncal digital del Ministerio del Interior para emergencias",
-        "La red europea que interconecta las Administraciones de los Estados miembros",
-        "La red pública de acceso por fibra de la AGE para los ciudadanos",
-        "La red privada que interconecta las Administraciones públicas españolas"
-      ],
-      "correcta": 3,
-      "explicacion": "La **Red SARA** es la red privada que interconecta las **Administraciones públicas españolas** (AGE, comunidades autónomas y entidades locales) y enlaza con la red europea **TESTA**. La red europea es TESTA, no SARA, y la radio troncal digital de emergencias del Ministerio del Interior es SIRDEE (TETRA)."
-    },
-    {
-      "id": "51",
-      "tema": 29,
-      "enunciado": "El identificador único del terminal móvil, distinto del identificador del abonado guardado en la SIM, es el:",
-      "opciones": [
-        "IMSI",
-        "MSISDN",
-        "IMEI",
-        "ICCID"
-      ],
-      "correcta": 2,
-      "explicacion": "El **IMEI** identifica el **terminal** (el aparato). El **IMSI** identifica al abonado y va en la SIM/USIM, el MSISDN es el número de teléfono y el ICCID es el número de serie de la propia tarjeta SIM."
-    },
-    {
-      "id": "52",
-      "tema": 29,
-      "enunciado": "En LTE (4G), las técnicas de acceso radio usadas en bajada y en subida son, respectivamente:",
-      "opciones": [
-        "WCDMA y TDMA",
-        "OFDMA y SC-FDMA",
-        "SC-FDMA y OFDMA",
-        "TDMA y FDMA"
-      ],
-      "correcta": 1,
-      "explicacion": "LTE usa **OFDMA en bajada** y **SC-FDMA en subida**; SC-FDMA tiene menor relación entre potencia de pico y media, lo que ahorra batería al terminal. La tercera opción invierte los sentidos, WCDMA es de UMTS (3G) y TDMA con FDMA es de GSM. 5G ya usa OFDMA en ambos sentidos."
-    },
-    {
-      "id": "53",
-      "tema": 29,
-      "enunciado": "Según IMT-2020, la latencia del plano de usuario exigida a 5G para el escenario URLLC es de:",
-      "opciones": [
-        "4 ms",
-        "10 ms",
-        "100 ms",
-        "1 ms"
-      ],
-      "correcta": 3,
-      "explicacion": "IMT-2020 fija **1 ms para URLLC** y 4 ms para eMBB, por lo que 4 ms es el distractor que más confunde. 10 ms y 100 ms son latencias propias de generaciones anteriores. Truco: URLLC, ultra baja latencia, el número más pequeño."
-    },
-    {
-      "id": "54",
-      "tema": 29,
-      "enunciado": "¿Qué modo de despliegue 5G es necesario para ofrecer network slicing y URLLC?",
-      "opciones": [
-        "SA (Standalone), con radio y núcleo 5G nativos",
-        "NSA (Non-Standalone), con anclaje en la red 4G",
-        "Cualquier despliegue 5G con MIMO masivo",
-        "Solo los despliegues en la banda de 700 MHz"
-      ],
-      "correcta": 0,
-      "explicacion": "El **network slicing** y URLLC exigen el modo **SA (Standalone)**, con radio y núcleo **5GC** nativos. El modo NSA apoya la radio 5G en el núcleo y el anclaje de 4G (EPC), que no permite esas funciones. Ni el MIMO masivo ni la banda de frecuencias determinan si hay slicing."
-    },
-    {
-      "id": "55",
-      "tema": 29,
-      "enunciado": "En España, la banda de ondas milimétricas (FR2) atribuida a 5G es la de:",
-      "opciones": [
-        "700 MHz",
-        "3,5 GHz",
-        "26 GHz",
-        "2,4 GHz"
-      ],
-      "correcta": 2,
-      "explicacion": "La banda de **26 GHz** es **FR2** (ondas milimétricas): gran capacidad y poco alcance. La de 3,5 GHz es la banda principal de 5G en España y la de 700 MHz da cobertura, pero ambas están en FR1, por debajo de unos 7 GHz. 2,4 GHz es una banda ISM (Wi-Fi, Bluetooth)."
-    },
-    {
-      "id": "56",
-      "tema": 29,
-      "enunciado": "En la banda de 2,4 GHz, ¿qué canales Wi-Fi de 20 MHz no se solapan entre sí?",
-      "opciones": [
-        "1, 7 y 13",
-        "1, 6 y 11",
-        "1, 5, 9 y 13",
-        "2, 7 y 12"
-      ],
-      "correcta": 1,
-      "explicacion": "En 2,4 GHz solo hay **3 canales no solapados: 1, 6 y 11**. En Europa existen 13 canales de 20 MHz, pero los canales están separados solo 5 MHz entre sí y se pisan; las demás combinaciones dejan canales que se solapan con los de 20 MHz."
-    },
-    {
-      "id": "57",
-      "tema": 29,
-      "enunciado": "Señale la afirmación INCORRECTA sobre los estándares Wi-Fi:",
-      "opciones": [
-        "802.11ac (Wi-Fi 5) opera en las bandas de 2,4 y 5 GHz",
-        "802.11b alcanza 11 Mbit/s en 2,4 GHz con DSSS",
-        "802.11a alcanza 54 Mbit/s en 5 GHz con OFDM",
-        "802.11n (Wi-Fi 4) introdujo MIMO con hasta 4 flujos"
-      ],
-      "correcta": 0,
-      "explicacion": "Es incorrecta la a: **802.11ac opera solo en 5 GHz**. En 2,4 y 5 GHz trabajan 802.11n y 802.11ax. Las demás son ciertas: 802.11b da 11 Mbit/s con DSSS, 802.11a 54 Mbit/s en 5 GHz con OFDM y 802.11n introdujo MIMO con hasta 4 flujos."
-    },
-    {
-      "id": "58",
-      "tema": 29,
-      "enunciado": "En una organización, la modalidad de seguridad Wi-Fi adecuada, con credenciales individuales por usuario, es la Enterprise, que se basa en:",
-      "opciones": [
-        "Una clave precompartida (PSK) común",
-        "El filtrado de direcciones MAC",
-        "La ocultación del SSID",
-        "802.1X con un servidor RADIUS"
-      ],
-      "correcta": 3,
-      "explicacion": "El modo **Enterprise** usa **802.1X con un servidor RADIUS** y credenciales propias de cada usuario. La PSK compartida es el modo Personal, y ni el filtrado por MAC ni la ocultación del SSID son medidas de seguridad eficaces."
-    },
-    {
-      "id": "59",
-      "tema": 29,
-      "enunciado": "Un dispositivo Bluetooth de clase 2 tiene una potencia máxima y un alcance aproximado de:",
-      "opciones": [
-        "100 mW y unos 100 m",
-        "1 mW y unos 1 m",
-        "2,5 mW y unos 10 m",
-        "10 mW y unos 50 m"
-      ],
-      "correcta": 2,
-      "explicacion": "La **clase 2** es de **2,5 mW y unos 10 m**, la más habitual en móviles y auriculares. La clase 1 llega a 100 mW y unos 100 m, y la clase 3 a 1 mW y alrededor de 1 m. La cuarta opción no corresponde a ninguna clase clásica."
-    },
-    {
-      "id": "60",
-      "tema": 29,
-      "enunciado": "La tecnología NFC, usada en pago móvil y en el DNIe, trabaja a una frecuencia de:",
-      "opciones": [
-        "2,4 GHz",
-        "13,56 MHz",
-        "868 MHz",
-        "5 GHz"
-      ],
-      "correcta": 1,
-      "explicacion": "**NFC** trabaja a **13,56 MHz** y su alcance es de pocos centímetros (ISO/IEC 14443 y 18092). 2,4 GHz es la banda de Wi-Fi, Bluetooth y Zigbee, 5 GHz la de Wi-Fi, y 868 MHz es la banda sub-GHz típica de LPWAN en Europa (LoRaWAN, Sigfox)."
-    }
-  ]
+ "titulo": "Tema 29 · test",
+ "fuente": "propio",
+ "tema": 29,
+ "convocatoria": null,
+ "minutos": 45,
+ "origen": "Doc «Tema 28. Seguridad de los sistemas de información»: test del doc (01-20) y preguntas nuevas sobre su contenido (21-60)",
+ "actualizado": "2026-11-12",
+ "preguntas": [
+  {
+   "id": "01",
+   "tema": 29,
+   "enunciado": "¿Cuál de las siguientes NO es una dimensión de seguridad del ENS?",
+   "opciones": [
+    "Trazabilidad",
+    "Autenticidad",
+    "Legalidad",
+    "Disponibilidad"
+   ],
+   "correcta": 2,
+   "explicacion": "El ENS (anexo I) fija **cinco dimensiones**: **confidencialidad, integridad, trazabilidad, autenticidad y disponibilidad** (C, I, T, A, D). La **legalidad no es una dimensión**. Truco: a la tríada CIA el ENS le añade T y A."
+  },
+  {
+   "id": "02",
+   "tema": 29,
+   "enunciado": "El Esquema Nacional de Seguridad vigente está regulado por el:",
+   "opciones": [
+    "Real Decreto 3/2010",
+    "Real Decreto 311/2022",
+    "Real Decreto 203/2021",
+    "Real Decreto-ley 12/2018"
+   ],
+   "correcta": 1,
+   "explicacion": "El ENS vigente es el **Real Decreto 311/2022, de 3 de mayo**, que **derogó el RD 3/2010** (el ENS anterior). El RD 203/2021 es el Reglamento de actuación y funcionamiento del sector público por medios electrónicos, y el RDL 12/2018 transpuso la Directiva NIS."
+  },
+  {
+   "id": "03",
+   "tema": 29,
+   "enunciado": "Para enviar un mensaje confidencial con criptografía asimétrica se cifra con:",
+   "opciones": [
+    "La clave privada del emisor",
+    "La clave pública del emisor",
+    "La clave pública del receptor",
+    "La clave privada del receptor"
+   ],
+   "correcta": 2,
+   "explicacion": "Se cifra con la **clave pública del receptor**, porque solo él, con su clave privada, puede descifrar. Cifrar con la clave privada del emisor es lo que se hace al **firmar** (autenticidad), no para dar confidencialidad, y la clave privada del receptor nunca la tiene el emisor."
+  },
+  {
+   "id": "04",
+   "tema": 29,
+   "enunciado": "¿Qué función hash se considera rota y no debe usarse en firma?",
+   "opciones": [
+    "SHA-256",
+    "SHA3-512",
+    "SHA-512",
+    "SHA-1"
+   ],
+   "correcta": 3,
+   "explicacion": "**SHA-1** está rota: en 2017 se publicó una colisión práctica (SHAttered). SHA-256 y SHA-512 (familia **SHA-2**) y SHA3-512 (**SHA-3**) se consideran seguras. MD5 también está rota."
+  },
+  {
+   "id": "05",
+   "tema": 29,
+   "enunciado": "El tamaño de bloque de AES es de:",
+   "opciones": [
+    "128 bits",
+    "64 bits",
+    "256 bits",
+    "56 bits"
+   ],
+   "correcta": 0,
+   "explicacion": "AES cifra en **bloques de 128 bits**; lo que varía es la **clave**: 128, 192 o 256 bits. Los bloques de 64 bits son de DES y 3DES, y 56 bits es la clave efectiva de DES. No confundir bloque con clave."
+  },
+  {
+   "id": "06",
+   "tema": 29,
+   "enunciado": "El malware que se propaga por la red por sí mismo, sin intervención del usuario, es un:",
+   "opciones": [
+    "Troyano",
+    "Gusano",
+    "Bomba lógica",
+    "Adware"
+   ],
+   "correcta": 1,
+   "explicacion": "El **gusano** se **autopropaga** por la red sin intervención del usuario. El virus necesita que se ejecute el archivo infectado, el troyano aparenta ser legítimo para abrir una puerta, la bomba lógica se activa ante una condición o fecha y el adware muestra publicidad."
+  },
+  {
+   "id": "07",
+   "tema": 29,
+   "enunciado": "¿Qué protocolo de IPsec proporciona cifrado de la carga útil?",
+   "opciones": [
+    "AH",
+    "IKE",
+    "ESP",
+    "ISAKMP"
+   ],
+   "correcta": 2,
+   "explicacion": "**ESP** (protocolo IP 50) da **cifrado** además de integridad y autenticación. **AH** (protocolo 51) solo autentica e integra, **sin cifrar**. IKE (sobre ISAKMP) negocia las asociaciones de seguridad, pero no protege los datos."
+  },
+  {
+   "id": "08",
+   "tema": 29,
+   "enunciado": "Según eIDAS, la firma electrónica cualificada exige:",
+   "opciones": [
+    "Solo un certificado electrónico",
+    "Certificado cualificado y dispositivo cualificado de creación de firma",
+    "Un sello de tiempo",
+    "El DNIe"
+   ],
+   "correcta": 1,
+   "explicacion": "La firma **cualificada** es una firma avanzada con **certificado cualificado** y **dispositivo cualificado de creación de firma (QSCD)**; equivale a la manuscrita en toda la UE. El DNIe es un medio posible, no un requisito, y el sello de tiempo es otro servicio de confianza."
+  },
+  {
+   "id": "09",
+   "tema": 29,
+   "enunciado": "El protocolo OCSP sirve para:",
+   "opciones": [
+    "Consultar en línea el estado de revocación de un certificado",
+    "Publicar listas periódicas de certificados revocados",
+    "Sellar en el tiempo un documento",
+    "Solicitar un certificado a la CA"
+   ],
+   "correcta": 0,
+   "explicacion": "**OCSP** permite **consultar en tiempo real** el estado de un certificado. Las listas periódicas de revocados son las **CRL**, el sellado de tiempo lo hace una TSA (RFC 3161) y la solicitud de certificado es un CSR (PKCS#10)."
+  },
+  {
+   "id": "10",
+   "tema": 29,
+   "enunciado": "El valor ideal del indicador PUE de un CPD es:",
+   "opciones": [
+    "0",
+    "2",
+    "100",
+    "1"
+   ],
+   "correcta": 3,
+   "explicacion": "**PUE = energía total del CPD / energía de los equipos TI**, así que el ideal es **1**: toda la energía va a TI. No puede ser menor que 1, y un PUE de 2 significa que por cada kWh de TI se gasta otro en clima, pérdidas e iluminación."
+  },
+  {
+   "id": "11",
+   "tema": 29,
+   "enunciado": "Un CPD Tier III se caracteriza por ser:",
+   "opciones": [
+    "Tolerante a fallos",
+    "Básico, sin redundancia",
+    "De mantenimiento concurrente",
+    "De componentes redundantes con una sola ruta"
+   ],
+   "correcta": 2,
+   "explicacion": "**Tier III = mantenimiento concurrente** (99,982 %): con rutas redundantes, cualquier componente se puede mantener sin parar. Tolerante a fallos es el Tier IV, básico es el Tier I y componentes redundantes con una sola ruta es el Tier II."
+  },
+  {
+   "id": "12",
+   "tema": 29,
+   "enunciado": "El SAI que alimenta la carga siempre desde el inversor, sin tiempo de conmutación, es el:",
+   "opciones": [
+    "Off-line",
+    "Interactivo",
+    "Standby",
+    "On-line de doble conversión"
+   ],
+   "correcta": 3,
+   "explicacion": "El **SAI on-line de doble conversión** alimenta **siempre desde el inversor** (AC→DC→AC), con **conmutación cero**; es el propio de los CPD. El off-line (o standby, que es lo mismo) conmuta a batería al fallar la red, y el interactivo añade regulación de tensión."
+  },
+  {
+   "id": "13",
+   "tema": 29,
+   "enunciado": "¿Qué agente de extinción está prohibido por dañar la capa de ozono?",
+   "opciones": [
+    "Halón",
+    "IG-541",
+    "Agua nebulizada",
+    "HFC-227ea"
+   ],
+   "correcta": 0,
+   "explicacion": "El **halón** está **prohibido** por dañar la capa de ozono. En los CPD se usan gases inertes como el **IG-541** (reducen el oxígeno), agentes limpios como el **HFC-227ea** (FM-200) y agua nebulizada."
+  },
+  {
+   "id": "14",
+   "tema": 29,
+   "enunciado": "El CERT que articula la respuesta a incidentes en el sector público según el ENS es:",
+   "opciones": [
+    "INCIBE-CERT",
+    "ESPDEF-CERT",
+    "CCN-CERT",
+    "CERT-EU"
+   ],
+   "correcta": 2,
+   "explicacion": "Según el **art. 33 del RD 311/2022**, la respuesta la articula el **CCN-CERT**. INCIBE-CERT atiende a ciudadanos y entidades privadas, ESPDEF-CERT a Defensa y CERT-EU a las instituciones de la UE."
+  },
+  {
+   "id": "15",
+   "tema": 29,
+   "enunciado": "LUCIA es:",
+   "opciones": [
+    "Un SIEM del INCIBE",
+    "Una herramienta de gestión de ciberincidentes del CCN-CERT",
+    "Una herramienta de análisis de riesgos",
+    "Un antivirus corporativo"
+   ],
+   "correcta": 1,
+   "explicacion": "**LUCIA** (Listado Unificado de Coordinación de Incidentes y Amenazas) es la herramienta del **CCN-CERT** para **gestionar ciberincidentes** en el ámbito del ENS, basada en Request Tracker. La correlación de eventos es GLORIA y el análisis de riesgos, PILAR."
+  },
+  {
+   "id": "16",
+   "tema": 29,
+   "enunciado": "Los sistemas sujetos al ENS deben someterse a auditoría ordinaria:",
+   "opciones": [
+    "Cada año",
+    "Cada tres años",
+    "Al menos cada dos años",
+    "Cada cinco años"
+   ],
+   "correcta": 2,
+   "explicacion": "El **art. 31 del RD 311/2022** exige auditoría ordinaria **al menos cada dos años**, y una extraordinaria cuando haya cambios sustanciales en el sistema."
+  },
+  {
+   "id": "17",
+   "tema": 29,
+   "enunciado": "Según ITIL, el objetivo principal de la gestión de incidencias es:",
+   "opciones": [
+    "Restablecer el servicio lo antes posible",
+    "Hallar la causa raíz",
+    "Aprobar los cambios",
+    "Mantener el catálogo de servicios"
+   ],
+   "correcta": 0,
+   "explicacion": "La gestión de incidencias busca **restablecer el servicio cuanto antes**, aunque sea con una solución temporal. **Hallar la causa raíz** es la gestión de **problemas**, y aprobar cambios corresponde a la gestión de cambios (CAB)."
+  },
+  {
+   "id": "18",
+   "tema": 29,
+   "enunciado": "El puerto por defecto del Escritorio remoto de Windows (RDP) es:",
+   "opciones": [
+    "5900",
+    "22",
+    "443",
+    "3389"
+   ],
+   "correcta": 3,
+   "explicacion": "RDP usa el **TCP 3389** (también UDP 3389). El 5900 es VNC, el 22 es SSH y el 443 es HTTPS, que es el que usa una pasarela RD Gateway para encapsular RDP."
+  },
+  {
+   "id": "19",
+   "tema": 29,
+   "enunciado": "Una brecha de datos personales debe notificarse a la AEPD en un plazo de:",
+   "opciones": [
+    "72 horas",
+    "24 horas",
+    "48 horas",
+    "7 días"
+   ],
+   "correcta": 0,
+   "explicacion": "El **art. 33 del RGPD** obliga a notificar a la autoridad de control (la **AEPD**) sin dilación indebida y, de ser posible, **en 72 horas** desde que se tiene constancia. Si hay alto riesgo, además se comunica a los afectados (art. 34)."
+  },
+  {
+   "id": "20",
+   "tema": 29,
+   "enunciado": "En TLS 1.3 el acuerdo de claves se realiza siempre mediante:",
+   "opciones": [
+    "RSA estático",
+    "(EC)DHE",
+    "DES",
+    "MD5"
+   ],
+   "correcta": 1,
+   "explicacion": "TLS 1.3 **eliminó el intercambio RSA estático** y usa siempre **(EC)DHE**, que da **secreto perfecto hacia adelante**: aunque se robe después la clave privada del servidor, no se pueden descifrar sesiones pasadas. DES es un cifrado simétrico y MD5 una función hash, ambos rotos."
+  },
+  {
+   "id": "21",
+   "tema": 29,
+   "enunciado": "¿Qué dimensión de seguridad del ENS garantiza que se pueda saber quién hizo qué y cuándo?",
+   "opciones": [
+    "Integridad",
+    "Autenticidad",
+    "Trazabilidad",
+    "Confidencialidad"
+   ],
+   "correcta": 2,
+   "explicacion": "La **trazabilidad [T]** permite saber **quién hizo qué y cuándo**, con registros (*logs*) y sellado de tiempo. La autenticidad garantiza que la entidad es quien dice ser, la integridad que no hay alteraciones no autorizadas y la confidencialidad que solo acceden los autorizados."
+  },
+  {
+   "id": "22",
+   "tema": 29,
+   "enunciado": "En el análisis de riesgos, la debilidad de un activo que una amenaza puede explotar se denomina:",
+   "opciones": [
+    "Amenaza",
+    "Vulnerabilidad",
+    "Impacto",
+    "Riesgo residual"
+   ],
+   "correcta": 1,
+   "explicacion": "La **vulnerabilidad** es la **debilidad** del activo; la **amenaza** es la causa potencial que la explota y el **impacto** el daño que produce. El riesgo residual es el que queda tras aplicar salvaguardas, y lo acepta la dirección."
+  },
+  {
+   "id": "23",
+   "tema": 29,
+   "enunciado": "Una organización contrata un seguro que cubre los daños de un posible ciberataque. ¿Qué opción de tratamiento del riesgo aplica?",
+   "opciones": [
+    "Mitigar",
+    "Evitar",
+    "Aceptar",
+    "Transferir"
+   ],
+   "correcta": 3,
+   "explicacion": "Contratar un seguro o externalizar es **transferir** el riesgo a un tercero. **Mitigar** es reducir la probabilidad o el impacto con salvaguardas, **evitar** es eliminar la actividad que lo genera y **aceptar** es asumirlo sin más."
+  },
+  {
+   "id": "24",
+   "tema": 29,
+   "enunciado": "¿Qué herramienta del CCN da soporte al análisis de riesgos según la metodología MAGERIT?",
+   "opciones": [
+    "PILAR",
+    "CLARA",
+    "LUCIA",
+    "GLORIA"
+   ],
+   "correcta": 0,
+   "explicacion": "**PILAR** es la herramienta del CCN para el **análisis de riesgos** con **MAGERIT** (v3). CLARA comprueba el cumplimiento del ENS en Windows, LUCIA gestiona ciberincidentes y GLORIA correlaciona eventos de seguridad."
+  },
+  {
+   "id": "25",
+   "tema": 29,
+   "enunciado": "Un sistema tiene, según el ENS, impacto bajo en confidencialidad, autenticidad y trazabilidad, medio en integridad y alto en disponibilidad. ¿Qué categoría le corresponde?",
+   "opciones": [
+    "BÁSICA, porque la mayoría de sus dimensiones tienen impacto bajo",
+    "MEDIA, por ser el valor intermedio del conjunto",
+    "ALTA, porque se toma el nivel más alto en cualquiera de las dimensiones",
+    "No se puede categorizar hasta valorar el riesgo residual"
+   ],
+   "correcta": 2,
+   "explicacion": "La categoría del sistema la marca **el nivel más alto de impacto en cualquiera de las dimensiones**: aquí la disponibilidad es **alta**, así que el sistema es de categoría **ALTA**. No se hace media ni se cuenta la mayoría. Truco: manda la dimensión peor."
+  },
+  {
+   "id": "26",
+   "tema": 29,
+   "enunciado": "En el anexo II del ENS, las medidas de seguridad se agrupan en:",
+   "opciones": [
+    "Marco organizativo [org], marco operacional [op] y medidas de protección [mp]",
+    "Medidas físicas, lógicas y organizativas",
+    "Medidas de prevención, detección y respuesta",
+    "Medidas básicas, medias y altas"
+   ],
+   "correcta": 0,
+   "explicacion": "Las medidas del anexo II se agrupan en **[org] marco organizativo**, **[op] marco operacional** y **[mp] medidas de protección**. Básica, media y alta son las **categorías** de los sistemas, y prevención, detección y respuesta forman parte de uno de los principios básicos."
+  },
+  {
+   "id": "27",
+   "tema": 29,
+   "enunciado": "Según su versión de 2022, ¿cuántos controles recoge la norma ISO/IEC 27002 y en cuántos temas se organizan?",
+   "opciones": [
+    "114 controles en 14 dominios",
+    "93 controles en 4 temas",
+    "133 controles en 11 dominios",
+    "100 controles en 5 temas"
+   ],
+   "correcta": 1,
+   "explicacion": "La **ISO/IEC 27002:2022** tiene **93 controles en 4 temas** (organizativos, de personas, físicos y tecnológicos). Los **114 controles en 14 dominios** son de la versión de 2013 y los 133 en 11 dominios, de la de 2005."
+  },
+  {
+   "id": "28",
+   "tema": 29,
+   "enunciado": "Si clasificamos los ataques por su efecto sobre el flujo de información, la fabricación (crear información falsa como si viniera de un emisor legítimo) afecta principalmente a la:",
+   "opciones": [
+    "Disponibilidad",
+    "Confidencialidad",
+    "Integridad",
+    "Autenticidad"
+   ],
+   "correcta": 3,
+   "explicacion": "La **fabricación** ataca la **autenticidad**. Las otras tres categorías son la **interrupción** (disponibilidad), la **interceptación** (confidencialidad) y la **modificación** (integridad). Truco: fabricar es falsificar el origen."
+  },
+  {
+   "id": "29",
+   "tema": 29,
+   "enunciado": "¿Qué tipo de malware oculta su presencia, y la de otro malware, operando con privilegios máximos en el sistema?",
+   "opciones": [
+    "Bomba lógica",
+    "Rootkit",
+    "Adware",
+    "Gusano"
+   ],
+   "correcta": 1,
+   "explicacion": "El **rootkit** **se oculta** a sí mismo y a otro malware con privilegios máximos, lo que hace muy difícil detectarlo desde el propio sistema. La bomba lógica se activa ante una condición, el adware muestra publicidad y el gusano se autopropaga."
+  },
+  {
+   "id": "30",
+   "tema": 29,
+   "enunciado": "El ataque que inyecta scripts maliciosos en páginas web que después verán otros usuarios es:",
+   "opciones": [
+    "XSS (*Cross-Site Scripting*)",
+    "Inyección SQL",
+    "MITM (intermediario)",
+    "*DNS spoofing*"
+   ],
+   "correcta": 0,
+   "explicacion": "El **XSS** inyecta **scripts** en páginas que se ejecutan en el navegador de **otros usuarios** (por ejemplo, para robar cookies de sesión). La **inyección SQL** mete código SQL en entradas no validadas para atacar la base de datos. MITM y *spoofing* no dependen de inyectar código en una web."
+  },
+  {
+   "id": "31",
+   "tema": 29,
+   "enunciado": "¿Cómo se denomina el phishing dirigido específicamente a directivos de una organización?",
+   "opciones": [
+    "*Smishing*",
+    "*Vishing*",
+    "*Pharming*",
+    "*Whaling*"
+   ],
+   "correcta": 3,
+   "explicacion": "El **whaling** («caza de ballenas») es el phishing **dirigido a directivos**. El **smishing** usa SMS, el **vishing** la voz, y el *pharming* redirige al usuario a una web falsa manipulando el DNS."
+  },
+  {
+   "id": "32",
+   "tema": 29,
+   "enunciado": "¿Qué catálogo clasifica los tipos de debilidad del software, frente a CVE, que identifica vulnerabilidades concretas, y CVSS, que puntúa su gravedad?",
+   "opciones": [
+    "CVE",
+    "CVSS",
+    "CWE",
+    "CPSTIC"
+   ],
+   "correcta": 2,
+   "explicacion": "**CWE** es el **catálogo de tipos de debilidad** (por ejemplo, la inyección SQL como tipo). **CVE** identifica cada vulnerabilidad concreta (CVE-año-número) y **CVSS** la puntúa de 0 a 10. CPSTIC es el catálogo de productos de seguridad cualificados del CCN."
+  },
+  {
+   "id": "33",
+   "tema": 29,
+   "enunciado": "¿Qué protección de seguridad física se aplica frente a las emanaciones electromagnéticas de los equipos?",
+   "opciones": [
+    "TEMPEST",
+    "Las esclusas (*mantrap*)",
+    "La detección por aspiración tipo VESDA",
+    "El SAI on-line"
+   ],
+   "correcta": 0,
+   "explicacion": "La protección **TEMPEST** (jaulas de Faraday, equipos certificados) evita que se capte información a partir de las **emanaciones electromagnéticas**. Las esclusas controlan el acceso de personas, VESDA detecta humo y el SAI protege frente a fallos eléctricos."
+  },
+  {
+   "id": "34",
+   "tema": 29,
+   "enunciado": "Un organismo quiere que 10 usuarios puedan comunicarse por parejas con criptografía simétrica, con una clave distinta para cada pareja. ¿Cuántas claves necesita?",
+   "opciones": [
+    "20",
+    "45",
+    "90",
+    "100"
+   ],
+   "correcta": 1,
+   "explicacion": "Con criptografía simétrica hacen falta **n(n−1)/2** claves: 10 × 9 / 2 = **45**. **20** serían las claves de la asimétrica (**2n**: un par por usuario), y 90 resulta de olvidar dividir entre 2. Por eso la distribución de claves es el gran problema de la simétrica."
+  },
+  {
+   "id": "35",
+   "tema": 29,
+   "enunciado": "¿Qué modo de operación de los cifradores de bloque es inseguro porque bloques de texto iguales producen bloques cifrados iguales?",
+   "opciones": [
+    "ECB",
+    "CBC",
+    "CTR",
+    "GCM"
+   ],
+   "correcta": 0,
+   "explicacion": "En **ECB** cada bloque se cifra por separado, así que **bloques iguales dan cifrados iguales** y se notan los patrones. CBC encadena los bloques con un vector de inicialización, CTR usa un contador y **GCM** añade autenticación (cifrado autenticado **AEAD**), por eso es el preferido."
+  },
+  {
+   "id": "36",
+   "tema": 29,
+   "enunciado": "¿Qué algoritmo asimétrico se usa solo para el acuerdo de claves, sin cifrar ni firmar?",
+   "opciones": [
+    "RSA",
+    "DSA",
+    "Diffie-Hellman",
+    "AES"
+   ],
+   "correcta": 2,
+   "explicacion": "**Diffie-Hellman** (y su variante con curvas elípticas, ECDH) sirve para **acordar una clave** secreta compartida, pero **no cifra ni firma**. RSA cifra y firma, DSA solo firma y AES es un algoritmo **simétrico**."
+  },
+  {
+   "id": "37",
+   "tema": 29,
+   "enunciado": "Según la equivalencia habitual, una clave ECC de 256 bits ofrece una seguridad parecida a una clave RSA de:",
+   "opciones": [
+    "1024 bits",
+    "2048 bits",
+    "3072 bits",
+    "15360 bits"
+   ],
+   "correcta": 2,
+   "explicacion": "**256 bits ECC ≈ 3072 bits RSA**: las curvas elípticas dan la **misma seguridad con claves mucho más cortas**, lo que ahorra cálculo y ancho de banda. 2048 bits es el mínimo habitual para RSA, pero ofrece algo menos de seguridad."
+  },
+  {
+   "id": "38",
+   "tema": 29,
+   "enunciado": "Un HMAC proporciona:",
+   "opciones": [
+    "Confidencialidad e integridad del mensaje",
+    "Integridad, autenticidad y no repudio",
+    "Solo la confidencialidad del mensaje",
+    "Integridad y autenticidad del origen, pero no no repudio"
+   ],
+   "correcta": 3,
+   "explicacion": "El **HMAC** combina un hash con una **clave secreta compartida**: da **integridad y autenticidad del origen**, pero **no no repudio**, porque las dos partes tienen la misma clave y cualquiera de ellas pudo generarlo. No cifra, así que no da confidencialidad. El no repudio exige firma digital."
+  },
+  {
+   "id": "39",
+   "tema": 29,
+   "enunciado": "¿Cuál es la forma adecuada de almacenar las contraseñas de los usuarios de una aplicación?",
+   "opciones": [
+    "Con sal y una función lenta como bcrypt, scrypt, Argon2 o PBKDF2",
+    "Con un hash MD5 sin sal",
+    "Cifradas con AES para poder recuperarlas si se olvidan",
+    "Con un hash SHA-256 simple, sin sal"
+   ],
+   "correcta": 0,
+   "explicacion": "Las contraseñas se guardan con **sal** y **funciones lentas** (**bcrypt, scrypt, Argon2, PBKDF2**), que encarecen los ataques de fuerza bruta y de tablas precalculadas. MD5 está roto, un SHA-256 simple sin sal es demasiado rápido, y cifrarlas de forma reversible permitiría recuperarlas a quien robe la clave."
+  },
+  {
+   "id": "40",
+   "tema": 29,
+   "enunciado": "¿Qué modo de IPsec encapsula el paquete IP completo dentro de un paquete nuevo y es el típico de las VPN entre sedes?",
+   "opciones": [
+    "Modo transporte",
+    "Modo túnel",
+    "Modo principal de IKE",
+    "Modo agresivo de IKE"
+   ],
+   "correcta": 1,
+   "explicacion": "El **modo túnel** **encapsula el paquete IP entero** en otro nuevo, por eso se usa en **VPN entre sedes** (*site-to-site*). El modo transporte solo protege la carga útil, de extremo a extremo entre equipos. Principal y agresivo son modos de negociación de IKE, no de protección de datos."
+  },
+  {
+   "id": "41",
+   "tema": 29,
+   "enunciado": "¿Qué proporciona DNSSEC?",
+   "opciones": [
+    "Confidencialidad de las consultas DNS",
+    "Integridad y autenticidad de las respuestas DNS, sin confidencialidad",
+    "Cifrado de los ficheros de zona en el servidor",
+    "Protección de la disponibilidad frente a ataques DDoS"
+   ],
+   "correcta": 1,
+   "explicacion": "**DNSSEC firma** las respuestas DNS, así que da **integridad y autenticidad**, pero **no confidencialidad**: las consultas siguen viajando en claro. Para cifrarlas existen otros mecanismos (DNS sobre TLS o HTTPS), y DNSSEC tampoco protege frente a DDoS."
+  },
+  {
+   "id": "42",
+   "tema": 29,
+   "enunciado": "¿Qué estándar poscuántico publicado por el NIST en 2024 (FIPS 203) se usa para el encapsulado de claves?",
+   "opciones": [
+    "ML-DSA",
+    "SLH-DSA",
+    "ML-KEM",
+    "ECDH"
+   ],
+   "correcta": 2,
+   "explicacion": "**ML-KEM** (FIPS 203, antes Kyber) es el estándar de **encapsulado de claves**. **ML-DSA** (FIPS 204, antes Dilithium) y **SLH-DSA** (FIPS 205) son de **firma**. ECDH es clásico y un ordenador cuántico lo rompería con el algoritmo de Shor."
+  },
+  {
+   "id": "43",
+   "tema": 29,
+   "enunciado": "Para verificar una firma digital, el receptor calcula el hash del documento recibido y lo compara con el que obtiene al descifrar la firma con:",
+   "opciones": [
+    "Su propia clave privada",
+    "La clave pública del emisor",
+    "La clave privada del emisor",
+    "La clave de sesión simétrica"
+   ],
+   "correcta": 1,
+   "explicacion": "La firma se genera con la **clave privada del emisor** y se verifica con su **clave pública**, tomada de su certificado. Si los dos hash coinciden, el documento es íntegro y lo firmó el titular. La clave privada del emisor solo la tiene él, y la del receptor no interviene en la firma."
+  },
+  {
+   "id": "44",
+   "tema": 29,
+   "enunciado": "Sobre la firma digital, señale la afirmación INCORRECTA:",
+   "opciones": [
+    "Garantiza la autenticidad del firmante",
+    "Garantiza la integridad del documento firmado",
+    "Permite el no repudio por parte del firmante",
+    "Proporciona por sí misma la confidencialidad del documento"
+   ],
+   "correcta": 3,
+   "explicacion": "Es falso: la firma digital **no da confidencialidad** por sí misma, porque cualquiera con la clave pública del firmante puede leer el documento. Da **autenticidad, integridad y no repudio**; para la confidencialidad hay que cifrar además con la clave pública del receptor."
+  },
+  {
+   "id": "45",
+   "tema": 29,
+   "enunciado": "En una PKI, ¿qué componente comprueba la identidad del solicitante antes de que se emita su certificado?",
+   "opciones": [
+    "La autoridad de certificación (CA)",
+    "La autoridad de validación (VA)",
+    "La autoridad de sellado de tiempo (TSA)",
+    "La autoridad de registro (RA)"
+   ],
+   "correcta": 3,
+   "explicacion": "La **autoridad de registro (RA)** **comprueba la identidad** del solicitante; después la **CA** emite y firma el certificado. La VA informa del estado de los certificados (OCSP) y la TSA certifica la fecha y hora de un dato."
+  },
+  {
+   "id": "46",
+   "tema": 29,
+   "enunciado": "¿Qué formato de fichero contiene un certificado junto con su clave privada, protegido por contraseña?",
+   "opciones": [
+    "`.cer` / `.crt`",
+    "`.p7b` (PKCS#7)",
+    "`.csr` (PKCS#10)",
+    "`.p12` / `.pfx` (PKCS#12)"
+   ],
+   "correcta": 3,
+   "explicacion": "El **.p12/.pfx (PKCS#12)** guarda el certificado **con su clave privada**, protegido por contraseña: es el que se usa para hacer copia o mover un certificado personal. El .cer/.crt solo lleva el certificado, el .p7b la cadena sin clave privada y el .csr es la solicitud a la CA."
+  },
+  {
+   "id": "47",
+   "tema": 29,
+   "enunciado": "¿Qué formato de firma de ETSI se basa en XML-DSig y se usa, por ejemplo, en las facturas electrónicas Facturae?",
+   "opciones": [
+    "CAdES",
+    "XAdES",
+    "PAdES",
+    "JAdES"
+   ],
+   "correcta": 1,
+   "explicacion": "**XAdES** se basa en **XML-DSig** y se usa en documentos XML como **Facturae**. **CAdES** se basa en CMS/PKCS#7 y sirve para ficheros de cualquier tipo, **PAdES** firma dentro del PDF y **JAdES** usa JSON. Truco: la letra del medio da el formato (C de CMS, X de XML, P de PDF, J de JSON)."
+  },
+  {
+   "id": "48",
+   "tema": 29,
+   "enunciado": "¿Qué servicio web de la Administración española permite validar firmas electrónicas y certificados?",
+   "opciones": [
+    "AutoFirma",
+    "Cl@ve",
+    "VALIDe",
+    "TS@"
+   ],
+   "correcta": 2,
+   "explicacion": "**VALIDe** es el servicio web para **validar firmas y certificados**. **AutoFirma** es la aplicación de escritorio para firmar, **Cl@ve** el sistema de identificación con claves concertadas y **TS@** la plataforma de sellado de tiempo de la AGE."
+  },
+  {
+   "id": "49",
+   "tema": 29,
+   "enunciado": "¿Cuánto mide una unidad de rack (1 U)?",
+   "opciones": [
+    "1,75 pulgadas (44,45 mm)",
+    "1 pulgada (25,4 mm)",
+    "2 pulgadas (50,8 mm)",
+    "19 pulgadas (482,6 mm)"
+   ],
+   "correcta": 0,
+   "explicacion": "**1 U = 1,75 pulgadas = 44,45 mm** de altura; un rack típico de 42 U mide unos 1,87 m útiles. Las **19 pulgadas** son la **anchura** normalizada del rack, no la altura de una unidad."
+  },
+  {
+   "id": "50",
+   "tema": 29,
+   "enunciado": "Un CPD consume en total 1.500 kW, de los que 1.000 kW corresponden a los equipos TI. ¿Cuál es su PUE?",
+   "opciones": [
+    "0,67",
+    "1,5",
+    "2,5",
+    "500"
+   ],
+   "correcta": 1,
+   "explicacion": "**PUE = energía total / energía TI = 1.500 / 1.000 = 1,5**. El 0,67 es el **DCiE** (1/PUE, es decir, el 67 %), 2,5 resulta de sumar en lugar de dividir y 500 kW es el consumo que no va a TI (clima, pérdidas, iluminación)."
+  },
+  {
+   "id": "51",
+   "tema": 29,
+   "enunciado": "Una sala necesita 3 equipos de climatización para su carga y se instalan 4. ¿Qué nivel de redundancia tiene?",
+   "opciones": [
+    "N",
+    "2N",
+    "N+1",
+    "2(N+1)"
+   ],
+   "correcta": 2,
+   "explicacion": "Hay **un componente de reserva** sobre los necesarios: **N+1** (N = 3, más 1). **2N** serían dos sistemas completos e independientes (6 equipos) y **2(N+1)** dos sistemas con su propia reserva cada uno (8 equipos)."
+  },
+  {
+   "id": "52",
+   "tema": 29,
+   "enunciado": "¿Qué disponibilidad de referencia corresponde a un CPD Tier IV, tolerante a fallos?",
+   "opciones": [
+    "99,671 %",
+    "99,741 %",
+    "99,982 %",
+    "99,995 %"
+   ],
+   "correcta": 3,
+   "explicacion": "**Tier IV = 99,995 %**, unos **26 minutos** de parada al año. 99,671 % es el Tier I (28,8 h), 99,741 % el Tier II (22,7 h) y 99,982 % el Tier III (1,6 h). Son valores de referencia, no requisitos certificables."
+  },
+  {
+   "id": "53",
+   "tema": 29,
+   "enunciado": "En la disposición de pasillos fríos y calientes de un CPD, el pasillo frío es:",
+   "opciones": [
+    "El que queda entre los frontales de los racks, por donde los equipos aspiran el aire",
+    "El que queda entre las traseras de los racks, por donde expulsan el aire",
+    "El falso techo por donde retorna el aire hacia los equipos de clima",
+    "El espacio bajo el suelo técnico por donde pasa el cableado"
+   ],
+   "correcta": 0,
+   "explicacion": "Los racks se enfrentan por el **frontal** para formar el **pasillo frío**, por donde **aspiran** el aire, y por la trasera para formar el **pasillo caliente**, por donde lo expulsan. El falso techo sirve para el retorno del aire caliente; con confinamiento se evita que los dos flujos se mezclen."
+  },
+  {
+   "id": "54",
+   "tema": 29,
+   "enunciado": "¿Qué sistema de detección de incendios toma muestras continuas del aire y permite una detección muy precoz en un CPD?",
+   "opciones": [
+    "La detección por aspiración, tipo VESDA",
+    "Los detectores térmicos",
+    "Los rociadores de preacción",
+    "Los extintores portátiles de CO₂"
+   ],
+   "correcta": 0,
+   "explicacion": "La **detección por aspiración (tipo VESDA)** analiza continuamente muestras de aire y detecta el humo **muy pronto**. Los detectores térmicos reaccionan más tarde, al subir la temperatura, y los rociadores y extintores son medios de **extinción**, no de detección."
+  },
+  {
+   "id": "55",
+   "tema": 29,
+   "enunciado": "Según ITIL, un problema cuya causa se ha identificado y que tiene documentada una solución temporal (*workaround*) es:",
+   "opciones": [
+    "Una incidencia",
+    "Un problema",
+    "Un error conocido",
+    "Una petición de servicio"
+   ],
+   "correcta": 2,
+   "explicacion": "Es un **error conocido**: problema con **causa identificada** y **solución temporal**, que se documenta en la base de conocimiento (KEDB). Un **problema** es la causa raíz de uno o varios incidentes, aún sin diagnosticar; una incidencia es la interrupción del servicio, y una petición de servicio es una solicitud estándar."
+  },
+  {
+   "id": "56",
+   "tema": 29,
+   "enunciado": "El técnico de primer nivel del CAU no puede resolver una incidencia por falta de conocimientos y la pasa al equipo de segundo nivel. ¿Qué tipo de escalado ha hecho?",
+   "opciones": [
+    "Escalado funcional",
+    "Escalado jerárquico",
+    "Gestión de cambios",
+    "Cierre de la incidencia"
+   ],
+   "correcta": 0,
+   "explicacion": "Pasar la incidencia a un nivel con **más conocimiento** (N1 → N2 → N3 o fabricante) es **escalado funcional**. El **escalado jerárquico** es avisar a los responsables, por impacto o por incumplimiento de plazos. Truco: funcional = más saber; jerárquico = más mando."
+  },
+  {
+   "id": "57",
+   "tema": 29,
+   "enunciado": "En la gestión de un ciberincidente según la guía CCN-STIC 817, ¿qué fase sigue a la contención?",
+   "opciones": [
+    "Detección, análisis e identificación",
+    "Erradicación",
+    "Preparación",
+    "Actividad post-incidente"
+   ],
+   "correcta": 1,
+   "explicacion": "El orden es **preparación → detección y análisis → contención → erradicación → recuperación → actividad post-incidente**. Tras limitar la propagación (contención) se **elimina la causa** (**erradicación**: malware, cuentas comprometidas, vulnerabilidad). Las lecciones aprendidas van al final."
+  },
+  {
+   "id": "58",
+   "tema": 29,
+   "enunciado": "¿Qué CERT es el de referencia para los ciudadanos y las entidades privadas en España?",
+   "opciones": [
+    "CCN-CERT",
+    "ESPDEF-CERT",
+    "INCIBE-CERT",
+    "CERT-EU"
+   ],
+   "correcta": 2,
+   "explicacion": "**INCIBE-CERT** atiende a **ciudadanos y entidades privadas** (y a operadores críticos privados, junto con la Oficina de Coordinación de Ciberseguridad). El **CCN-CERT** es el del **sector público**, ESPDEF-CERT el de **Defensa** y CERT-EU el de las instituciones europeas."
+  },
+  {
+   "id": "59",
+   "tema": 29,
+   "enunciado": "¿Qué protocolo utiliza VNC para el control remoto de escritorios?",
+   "opciones": [
+    "RDP",
+    "ICA",
+    "SSH",
+    "RFB"
+   ],
+   "correcta": 3,
+   "explicacion": "VNC usa el protocolo **RFB** (*Remote Framebuffer*) en el **TCP 5900** (+ número de pantalla); algunas implementaciones no cifran, así que se tunelizan por SSH. **RDP** es el protocolo de Microsoft (3389) e **ICA/HDX** el de Citrix."
+  },
+  {
+   "id": "60",
+   "tema": 29,
+   "enunciado": "¿Cuál es la medida adecuada para que los técnicos del CAU accedan por escritorio remoto a los puestos desde fuera de la organización?",
+   "opciones": [
+    "Publicar el puerto 3389 en Internet y exigir contraseñas robustas",
+    "Usar VNC sin cifrar, porque es multiplataforma",
+    "Dejar que cada técnico elija la herramienta de control remoto que prefiera",
+    "Acceder por VPN o por una pasarela RD Gateway, con autenticación fuerte y registro de las sesiones"
+   ],
+   "correcta": 3,
+   "explicacion": "RDP o VNC **nunca deben exponerse directamente a Internet**: se accede por **VPN** o **pasarela** (RD Gateway), con **autenticación fuerte**, cifrado y **registro** de sesiones, y avisando al usuario. Las herramientas no autorizadas son un vector habitual de los fraudes de «falso soporte técnico»."
+  }
+ ]
 }
